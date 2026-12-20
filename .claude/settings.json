@@ -4,9 +4,7 @@
   "permissions": {
     "allow": [
       "Grep",
-      "Read",
-      "Write",
-      "Bash"
+      "Read"
     ]
   },
   "statusLine": {

@@ -2,15 +2,80 @@
 
 A training coach powered by Claude Code. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
 
-## Quick Start
+## Setup in Ubuntu 24.04 on WSL
 
-1. Clone this repo
-2. Open the directory in [Claude Code](https://claude.ai/code)
-3. Run `/onboard` to set up your athlete profile
-4. Start coaching:
-   - `/plan-week` — generate your next training week
-   - `/review-session` — analyze a recent workout
-   - `/review-week` — summarize your past week
+Use Python 3, Make, Git and Claude Code in Ubuntu. The status line uses jq.
+Run these commands in Bash.
+
+```bash
+cd /mnt/c/repos/escoto/Coach-Claudio
+umask 077
+install -d -m 700 ~/.coach-claudio ~/.coach-claudio/imports
+make test
+```
+
+Keep your profile, imports, plans and reviews in `~/.coach-claudio/`.
+In Windows Explorer, use `\\wsl.localhost\Ubuntu-24.04\home\<linux-user>\.coach-claudio`.
+Use your Ubuntu user name. Run Claude Code in WSL for the same home directory.
+The profile is `athlete-profile.md`. The files in `plans/` and `reviews/` use
+the Monday date as the file name, for example `2026-04-06.md`.
+Claude Code can send data that it reads to the model. Use only data you agree to share.
+Git ignore rules do not protect files that Git already tracks.
+Check `git status --short`. Stage only named code files before you use `make push`.
+
+## Copy old files if necessary
+
+Run this block from the project directory after setup. It keeps the originals.
+It copies old folders and CSV files to a new private backup with their paths.
+
+```bash
+backup=$(mktemp -d "$HOME/.coach-claudio/legacy.XXXXXXXX") && (
+  for dir in .claude/memory athlete_plan; do
+    if [ -d "$dir" ]; then cp -R --parents "$dir" "$backup/"; fi
+  done
+  find . -path ./.git -prune -o -type f -iname '*.csv' -exec cp --parents -t "$backup" -- {} +
+  echo "$backup"
+)
+```
+
+Copy selected CSV files from the backup to `imports/`. Use /onboard to check
+and approve your old profile. Check the dates in each old plan and log.
+For each week, select one review from the log or ledger. Ask Claude to preview
+each selected record and save it with your approval for the correct Monday.
+
+## First session test
+
+Use a separate temporary home for the sample. This can require a new Claude sign-in.
+Run this block in the same Bash window. The subshell restores your usual home on exit.
+
+```bash
+(
+  set -e
+  HOME=$(mktemp -d)
+  export HOME
+  mkdir -p "$HOME/.coach-claudio/imports"
+  printf 'date,type,duration_min,distance_km,rpe\n2026-04-07,run,30,5,4\n' > "$HOME/.coach-claudio/imports/sample.csv"
+  python3 coach.py activities sample.csv 2026-04-06
+  claude
+)
+```
+
+1. Run `/onboard`. Use a sample runner with one year of experience.
+   Select general fitness, three 30-minute runs per week, outdoor routes,
+   CSV only, no injuries, good sleep and low stress. Answer the other questions.
+   Check the profile. Say "I approve creation of this profile."
+2. Run `/plan-week 2026-04-06`. Ask for a sample plan for April 6 to 12 with
+   an easy run on Tuesday. Give a sample energy score of 4 out of 5.
+   Check all seven days. Say "I approve creation of this plan."
+3. Run `/review-session 2026-04-07`. Select sample.csv. Check the 30-minute
+   run against Tuesday. The session review stays in the conversation.
+4. Run `/review-week 2026-04-06`. Select sample.csv. Confirm one run and no
+   other sessions. Answer the rating questions. Check the dates and total.
+   Say "I approve creation of this review."
+5. Run `/review-week 2026-04-06` again. Decline replacement. Check that the
+   original review remains. Exit Claude with `/exit`. The temporary files remain
+   in the temporary directory. For real training, run `claude` again and start
+   with `/onboard`. Use your own data and dates.
 
 ## Skills
 
@@ -25,19 +90,9 @@ A training coach powered by Claude Code. Works for triathletes, runners, cyclist
 
 Coach Claudio works with whatever data you have:
 
-### Option 1: MCP Server (automatic)
-If you have a fitness MCP server registered (Garmin, Strava, etc.), the coach detects it automatically and pulls data directly. No CSV needed.
-
-To register a Garmin MCP server:
-```bash
-claude mcp add garmin -e GARMIN_EMAIL="you@email.com" -e GARMIN_PASSWORD="yourpass" -- node /path/to/garmin-connect-mcp/build/index.js
-```
-
-### Option 2: CSV Files
-Export your training data as CSV and place it in the repo. See [[csv-import-guide]] for the format spec and export instructions for Garmin, Strava, and Apple Health.
-
-### Option 3: Manual
-Describe your sessions in plain text. The coach works with whatever you give it.
+Use a connected fitness provider with read-only access, a CSV file in
+`~/.coach-claudio/imports/`, or a manual description. See the
+[CSV guide](templates/csv-import-guide.md). Keep credentials outside the project.
 
 ## Directory Structure
 
@@ -45,7 +100,7 @@ Describe your sessions in plain text. The coach works with whatever you give it.
 Coach-Claudio/
   CLAUDE.md              # Coaching persona and operational instructions
   coach-knowledge/       # Training science knowledge base (Obsidian-compatible)
-    _index.md            # Map of Content
+    index.md            # Map of Content
     thresholds.md        # All hard numerical guardrails
     periodization.md     # Mesocycles, progression, session sequencing
     recovery-monitoring.md # HRV, readiness, sleep, ACWR, deload triggers
@@ -55,16 +110,13 @@ Coach-Claudio/
     nutrition.md         # Fueling, event nutrition, weight management
   .claude/
     skills/              # The 4 coaching skills
-    memory/              # Your athlete profile (gitignored)
   templates/             # Output format references and CSV guide
-  athlete_plan/          # Generated plans and logs (gitignored)
 ```
 
-Your personal data (athlete profile, training plans, weekly logs) is gitignored by default. If you fork this repo and push to your own GitHub, your training stays private.
 
 ## Knowledge Base
 
-The `coach-knowledge/` directory contains training science, recovery protocols, and sport-specific guidance as individual Markdown files with Obsidian-compatible linking. Open the [[_index|Map of Content]] for a map of all topics. You can browse and extend this knowledge base using [Obsidian](https://obsidian.md) if desired.
+The `coach-knowledge/` directory contains training science, recovery protocols, and sport-specific guidance as individual Markdown files with Obsidian-compatible linking. Open the [knowledge index](coach-knowledge/index.md) for a map of all topics. You can browse and extend this knowledge base using [Obsidian](https://obsidian.md) if desired.
 
 | Knowledge File | Covers |
 |---------------|--------|

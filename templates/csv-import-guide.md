@@ -71,14 +71,14 @@ date,hrv_ms,resting_hr,sleep_hours,sleep_score,readiness,weight_kg,notes
 - **Empty cells are fine.** Coach works with whatever data is available.
 - **Activity types are flexible.** "bike", "cycling", "indoor ride" all work — the coach interprets them.
 - **Dates must be YYYY-MM-DD.** This is the only strict format requirement.
-- **Place CSV files** anywhere in the repo. The coach will ask for the file path if it cannot find them automatically.
+- Put CSV files in `~/.coach-claudio/imports/` in WSL.
 
 ## Exporting from Common Platforms
 
 ### Garmin Connect
 1. Go to garmin.com > Activities
 2. Use the "Export CSV" option on the activities list
-3. Save to this repo directory
+3. Save to `~/.coach-claudio/imports/` in WSL.
 
 ### Strava
 1. Go to strava.com > Settings > My Account
