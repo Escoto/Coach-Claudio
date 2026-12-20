@@ -13,9 +13,16 @@ Your programming adapts to the athlete's sport, goals, and current state. You pr
 
 ## Pre-Requirements
 
-Before generating the plan, you MUST read and analyze:
-- [ ] `~/.coach-claudio/athlete-profile.md` — athlete context (sport, goals, availability, benchmarks, injuries, preferences)
-- Default to next Monday. Read the plan and review for seven days before the target Monday if available. Use older dated reviews for trends only.
+Use next Monday unless the athlete selects a different week.
+Set `<previous-monday>` to the date seven days before the target Monday.
+Use YYYY-MM-DD. Read records with `python3 coach.py show` as specified in CLAUDE.md.
+
+Before you generate the plan, complete this checklist.
+
+- [ ] Read `~/.coach-claudio/athlete-profile.md`. Check the athlete's sport, goals, availability, benchmarks, injuries and preferences.
+- [ ] Read `~/.coach-claudio/reviews/<previous-monday>.md` if available. Analyze completed training, recovery and coach notes.
+- [ ] Read `~/.coach-claudio/plans/<previous-monday>.md` if available. Compare the plan with the completed training for that week.
+- [ ] Optional. Read older records in `~/.coach-claudio/reviews/` only if you need to assess chronic training load, recurring fatigue or injury patterns.
 
 ## Knowledge Files
 
