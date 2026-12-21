@@ -34,6 +34,7 @@ Each workflow is a skill in `.claude/skills/<name>/SKILL.md`. In Claude Code, st
 | `plan-week` | Generate next week's training plan |
 | `review-session` | Analyze a single training session |
 | `review-week` | Summarize and analyze the full previous week |
+| `visualize-plan` | Show the latest (or a named) weekly plan as an HTML page |
 
 ## Training Knowledge Base
 

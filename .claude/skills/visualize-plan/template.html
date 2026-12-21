@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5b6675;--line:#e3e7ee;--acc:#1f6feb;--rest:#8a94a3;--gate:#fff4e0;--gateb:#f0b44c}
+@media(prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b212a;--ink:#e6ebf2;--mute:#9aa6b6;--line:#2b3340;--acc:#5aa2ff;--rest:#6b7686;--gate:#33290f;--gateb:#a87a1f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,Segoe UI,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:24px;margin:0 0 2px}.sub{color:var(--mute);margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.card h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:0 0 8px}
+.day{border-left:5px solid var(--acc)}.day.rest{border-left-color:var(--rest)}
+.day header{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;justify-content:space-between}
+.day h3{margin:0;font-size:17px}.date{color:var(--mute);font-size:13px}
+.tag{font-size:12px;font-weight:600;background:var(--acc);color:#fff;border-radius:99px;padding:2px 10px}
+.rest .tag{background:var(--rest)}
+ul{margin:6px 0 0;padding-left:20px}li{margin:3px 0}
+.gate{background:var(--gate);border:1px solid var(--gateb);border-radius:8px;padding:8px 12px;margin:10px 0;list-style:none}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;overflow:auto;font:13px/1.5 ui-monospace,Consolas,monospace;margin:10px 0 0}
+main{max-width:1280px}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:18px}
+.col{border-right:1px solid var(--line);display:flex;flex-direction:column}.col:last-child{border-right:0}
+.dh{padding:8px 10px;font-size:13px;color:var(--mute);background:var(--bg);border-bottom:1px solid var(--line)}
+.wc{margin:10px;padding:10px;border:1px solid var(--line);border-radius:8px;flex:1;display:flex;flex-direction:column;gap:4px;font-size:13px}
+.wc b{font-size:14px;line-height:1.3}.wc p{margin:0;color:var(--mute);font-size:12.5px;line-height:1.4;flex:1}
+.ic{font-size:20px}.du{font-weight:700;font-variant-numeric:tabular-nums}
+.bars{display:flex;align-items:flex-end;gap:2px;height:36px;margin-top:6px}.bars i{flex:1;background:var(--line);border-radius:2px 2px 0 0;display:block}
+.wc.s{border-top:3px solid #8957e5}.wc.b{border-top:3px solid #bf8700}.wc.w{border-top:3px solid #0a9db5}.wc.u{border-top:3px solid #2da44e}.wc.r{border-top:3px solid var(--rest)}
+@media(max-width:900px){.strip{grid-template-columns:1fr}.col{border-right:0;border-bottom:1px solid var(--line)}}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-weight:600;width:30%}
+</style></head><body><main>
+<h1>{{HEADING}}</h1>
+<div class="sub">{{SUBTITLE}}</div>
+
+<div class="strip">
+{{STRIP_COLUMNS}}
+</div>
+
+<section class="card"><h2>Coach's Rationale</h2>
+{{RATIONALE_PARAGRAPHS}}</section>
+
+{{DAY_CARDS}}
+
+<section class="card"><h2>Week Summary Targets</h2><table>
+{{SUMMARY_ROWS}}</table></section>
+
+<section class="card"><h2>Key Rules This Week</h2><ul>
+{{RULES_ITEMS}}</ul></section>
+</main></body></html>
