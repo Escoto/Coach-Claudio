@@ -41,7 +41,7 @@ Evidence shelf — only consulted when justification is needed. Each topic maps 
 
 ## How This Knowledge Base Works
 
-Skills in `.claude/skills/` reference specific knowledge files when they need domain expertise. The [[thresholds]] file is the single source of truth for all numerical guardrails — other files link to it rather than duplicating values.
+Skills in `skills/` reference specific knowledge files when they need domain expertise. The [[thresholds]] file is the single source of truth for all numerical guardrails — other files link to it rather than duplicating values.
 
 | Skill | Core Knowledge | Sport File | Research | Protocols |
 |-------|---------------|------------|----------|-----------|

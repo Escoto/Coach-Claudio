@@ -124,8 +124,9 @@ Coach-Claudio/
     sport-adaptations.md # Endurance, strength, hybrid guidance
     injury-prevention.md # Load management, red/yellow flags
     nutrition.md         # Fueling, event nutrition, weight management
-  .claude/
-    skills/              # The 4 coaching skills
+  skills/                # Coaching and research skills, shared by every agent
+  .claude/skills/        # Pointer files so Claude Code finds the skills
+  .agents/skills/        # Pointer files so Codex finds the skills
   templates/             # Output format references and CSV guide
 ```
 
