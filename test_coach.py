@@ -119,3 +119,18 @@ class CoachTest(unittest.TestCase):
             if payload == [row]:
                 self.assertEqual(json.loads(output), payload)
         self.assertFalse(self.root.exists())
+
+
+class SkillPointerTest(unittest.TestCase):
+    def test_pointer_files_match_skills(self):
+        repo = Path(__file__).resolve().parent
+        skills = sorted(d.name for d in (repo / "skills").iterdir() if d.is_dir())
+        self.assertTrue(skills)
+        for base in (".claude/skills", ".agents/skills"):
+            pointers = sorted(d.name for d in (repo / base).iterdir() if d.is_dir())
+            self.assertEqual(pointers, skills, base)
+            for name in skills:
+                source = (repo / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
+                pointer = (repo / base / name / "SKILL.md").read_text(encoding="utf-8")
+                self.assertEqual(pointer.split("\n---\n")[0], source.split("\n---\n")[0], f"{base}/{name}")
+                self.assertIn(f"`skills/{name}/SKILL.md`", pointer, f"{base}/{name}")

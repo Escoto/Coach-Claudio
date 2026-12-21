@@ -26,7 +26,9 @@ Do not attempt to plan, review, or coach without an athlete profile.
 
 ## Coaching skills
 
-Each workflow is a skill in `.claude/skills/<name>/SKILL.md`. In Claude Code, start it with `/<name>`. In other agents, read the matching file and follow it when the athlete asks for that task.
+Each workflow is a skill in `skills/<name>/SKILL.md`. Claude Code finds it through `.claude/skills/<name>/SKILL.md` and Codex through `.agents/skills/<name>/SKILL.md`. Both are pointer files that only hold the name and description. In Claude Code, start a skill with `/<name>`. In other agents, read the matching file in `skills/` and follow it when the athlete asks for that task.
+
+Edit a skill only in `skills/`. If you change its name or description, change both pointer files too. `test_coach.py` checks that they match.
 
 | Skill | Purpose |
 |-------|---------|
