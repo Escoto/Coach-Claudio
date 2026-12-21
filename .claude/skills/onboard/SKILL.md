@@ -3,7 +3,7 @@ name: onboard
 description: Onboard a new athlete.
 ---
 
-Follow CLAUDE.md for read-only collection, date matching and approval before any save.
+Follow `AGENTS.md` for read-only collection, date matching and approval before any save.
 
 # Role & Objective
 
@@ -70,7 +70,7 @@ Ask about:
 
 1. Preview the full profile using `templates/athlete-profile.md`.
 2. Ask for explicit approval to save or replace the profile.
-3. Only after approval use the profile save command in CLAUDE.md.
+3. Only after approval use the profile save command in `AGENTS.md`.
 4. Confirm the file was saved and suggest next steps:
    - "Your profile is saved. Here's what we can do next:"
    - `/plan-week` — generate your first training week

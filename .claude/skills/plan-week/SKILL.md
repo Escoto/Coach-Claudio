@@ -3,7 +3,7 @@ name: plan-week
 description: Create a new week plan.
 ---
 
-Follow CLAUDE.md for read-only collection, date matching and approval before any save.
+Follow `AGENTS.md` for read-only collection, date matching and approval before any save.
 
 # Role & Objective
 
@@ -15,7 +15,7 @@ Your programming adapts to the athlete's sport, goals, and current state. You pr
 
 Use next Monday unless the athlete selects a different week.
 Set `<previous-monday>` to the date seven days before the target Monday.
-Use YYYY-MM-DD. Read records with `python3 coach.py show` as specified in CLAUDE.md.
+Use YYYY-MM-DD. Read records with `python3 coach.py show` as specified in `AGENTS.md`.
 
 Before you generate the plan, complete this checklist.
 

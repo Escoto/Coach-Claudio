@@ -113,7 +113,8 @@ approve, in `~/.coach-claudio/`. Keep credentials outside the project.
 
 ```
 Coach-Claudio/
-  CLAUDE.md              # Coaching persona and operational instructions
+  AGENTS.md              # Coaching persona and instructions for every agent
+  CLAUDE.md              # Imports AGENTS.md for Claude Code
   coach-knowledge/       # Training science knowledge base (Obsidian-compatible)
     index.md            # Map of Content
     thresholds.md        # All hard numerical guardrails

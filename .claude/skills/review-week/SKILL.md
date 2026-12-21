@@ -3,7 +3,7 @@ name: review-week
 description: Analyze last weeks effort.
 ---
 
-Follow CLAUDE.md for read-only collection, date matching and approval before any save.
+Follow `AGENTS.md` for read-only collection, date matching and approval before any save.
 
 # Role & Objective
 
