@@ -78,8 +78,11 @@ For missing, invalid or unavailable data, explain the gap and ask for correction
 | /review-session | `activities DATE`, then `activity ID --compact` for the selected session, and `recovery DATE` |
 | /review-week | `activities MON SUN`, `recovery MON SUN` and `performance SUN --compact` |
 
+The last N days end on `today` and start N − 1 days earlier. For example, the last 28 days on 2026-12-21 are 2026-11-24 to 2026-12-21. Label a summary with its actual day count and dates.
+
 - For activities in one Monday to Sunday week, pipe the query output directly into Coach: `GARMIN_PYTHON GARMIN_QUERY activities START END | python3 coach.py activities - START`. Never copy provider JSON into a command or a here-document. If the pipe fails, run the Garmin query alone to see its exit code.
 - Read the other query results directly. Map the fields with the [Garmin section of the CSV guide](templates/csv-import-guide.md#garmin-connect-skill). Use `morning_readiness` for readiness gates. If it is missing, report it as missing. Do not use the later `readiness` value in its place.
+- `performance --compact` gives Garmin's overall `vo2_max` with `vo2_max_sport`, the sport it comes from, and the separate `cycling_vo2_max`. Name the sport from `vo2_max_sport`. Call it a running value only when that is `running`.
 - A field in `errors` is an access error for that day, not a missing measurement.
 - Exit code 5 means Garmin is limiting requests, and 6 means the connection or Garmin failed. Report the failure. Use another source only if the athlete agrees.
 
