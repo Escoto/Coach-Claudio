@@ -1,11 +1,14 @@
 import json
 import os
+import platform
 import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
+
+import coach
 
 
 class CoachTest(unittest.TestCase):
@@ -19,7 +22,7 @@ class CoachTest(unittest.TestCase):
         result = subprocess.run(
             [sys.executable, "coach.py", *args.split()],
             input=data, text=True, capture_output=True,
-            env=dict(os.environ, HOME=str(self.home)),
+            env=dict(os.environ, HOME=str(self.home), USERPROFILE=str(self.home)),
         )
         self.assertEqual(result.returncode == 0, ok, result.stderr)
         return result.stdout.strip() if ok else result.stderr
@@ -28,6 +31,52 @@ class CoachTest(unittest.TestCase):
         for target in ["profile", "plan 2026-04-06", "review 2026-04-06"]:
             self.assertIn("Approval required", self.cli("save " + target, "draft", False))
         self.assertFalse(self.root.exists())
+
+    def test_setup_snapshot_omits_account_data(self):
+        report = {
+            "system": {"os": platform.system(), "shell": "posix"},
+            "python": {"executable": sys.executable, "version_ok": True,
+                       "pip_version": "25.1", "pip_available": True},
+            "garminconnect": {"version": "0.3.22", "usable": True},
+            "token_folder": {"login_saved": True, "path": "OMIT_THIS"},
+            "commands": {"sign_in": "OMIT_THIS"},
+            "next_step": "ready",
+        }
+        with patch.object(coach, "LOCAL", self.home / "local"), \
+                patch.object(sys, "prefix", str(self.home / "test env")), \
+                patch.object(coach.json, "load", return_value=report):
+            coach.environment("save")
+            text = coach.environment_file().read_text(encoding="utf-8")
+            for value in (sys.executable, sys.prefix, "25.1", "0.3.22"):
+                self.assertIn(value, text)
+            self.assertNotIn("OMIT_THIS", text)
+            self.assertNotIn("login_saved", text)
+            self.assertIn("[x] Usable for Garmin queries", text)
+            report["next_step"] = "install_library"
+            coach.environment("save")
+            self.assertIn("[ ] Setup incomplete: next step `install_library`", coach.environment_file().read_text(encoding="utf-8"))
+            report["next_step"] = "`rm -rf ~`"
+            with self.assertRaises(ValueError):
+                coach.environment("save")
+            report["next_step"] = "ready"
+            coach.environment("save")
+            text = coach.environment_file().read_text(encoding="utf-8")
+            report["python"]["executable"] = "different"
+            with self.assertRaises(ValueError):
+                coach.environment("save")
+            self.assertEqual(coach.environment_file().read_text(encoding="utf-8"), text)
+
+    def test_missing_setup_notes_are_explained(self):
+        with patch.object(coach, "LOCAL", self.home / "local"):
+            with self.assertRaisesRegex(ValueError, "No Garmin setup is saved"):
+                coach.environment("show")
+
+    def test_host_files_are_separate(self):
+        with patch.object(platform, "system", return_value="Linux"), \
+                patch.object(platform, "release", return_value="microsoft-standard-WSL2"):
+            self.assertEqual(coach.environment_file().name, "environment-wsl.md")
+        with patch.object(platform, "system", return_value="Windows"):
+            self.assertEqual(coach.environment_file().name, "environment-windows.md")
 
     def test_wrong_week(self):
         self.cli("save plan 2025-12-29 --approved create", "first")

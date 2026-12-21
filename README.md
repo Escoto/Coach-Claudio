@@ -1,5 +1,11 @@
 # Coach Claudio
 
+## Garmin setup
+
+Ask your agent to check Garmin access. Coach uses the installed Garmin setup skill. It checks Python, pip, the Garmin library and the active virtual environment. Coach saves these software details in a Git-ignored Markdown file under `.coach-claudio/` in this checkout. Each host has a separate file. Windows and Ubuntu in WSL use different home folders. Sign in on the host that runs your queries.
+
+The checker can send its JSON directly to `coach.py environment save` on standard input. Use the same interpreter for both commands. Use `coach.py environment show` to see the last check. It says whether the setup is usable, or which setup step comes next. This file contains local paths. Keep it private.
+
 A training coach powered by Claude Code. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
 
 ## Setup in Ubuntu 24.04 on WSL
