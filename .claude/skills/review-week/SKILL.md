@@ -3,7 +3,7 @@ name: review-week
 description: Analyze last weeks effort.
 ---
 
-Follow CLAUDE.md for read-only collection, date matching and approval before any save.
+Follow `AGENTS.md` for read-only collection, date matching and approval before any save.
 
 # Role & Objective
 
@@ -30,7 +30,7 @@ Calculate the exact weeks remaining from today's date to each target event liste
 
 ## Data Gathering
 
-Follow the **Data Source Protocol** in `CLAUDE.md` to obtain data for the selected Monday through Sunday.
+Follow the **Data source protocol** in `AGENTS.md` to obtain data for the selected Monday through Sunday.
 
 **Activity data:**
 - All training sessions: type, duration, distance per discipline

@@ -3,7 +3,7 @@ name: review-session
 description: Do a session review. Analyze a session effort.
 ---
 
-Follow CLAUDE.md for read-only collection, date matching and approval before any save.
+Follow `AGENTS.md` for read-only collection, date matching and approval before any save.
 
 # Role & Objective
 
@@ -28,7 +28,7 @@ Before analyzing, read:
 
 ## Data Gathering
 
-Follow the **Data Source Protocol** in `CLAUDE.md` to obtain:
+Follow the **Data source protocol** in `AGENTS.md` to obtain:
 
 **Required:**
 - Activity data for the target session: type, duration, distance (if applicable)

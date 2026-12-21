@@ -3,7 +3,7 @@ name: plan-week
 description: Create a new week plan.
 ---
 
-Follow CLAUDE.md for read-only collection, date matching and approval before any save.
+Follow `AGENTS.md` for read-only collection, date matching and approval before any save.
 
 # Role & Objective
 
@@ -15,7 +15,7 @@ Your programming adapts to the athlete's sport, goals, and current state. You pr
 
 Use next Monday unless the athlete selects a different week.
 Set `<previous-monday>` to the date seven days before the target Monday.
-Use YYYY-MM-DD. Read records with `python3 coach.py show` as specified in CLAUDE.md.
+Use YYYY-MM-DD. Read records with `python3 coach.py show` as specified in `AGENTS.md`.
 
 Before you generate the plan, complete this checklist.
 
@@ -35,7 +35,7 @@ Before generating the plan, read these knowledge files from `coach-knowledge/`:
 
 ## Data Gathering
 
-Follow the **Data Source Protocol** in `CLAUDE.md` to obtain:
+Follow the **Data source protocol** in `AGENTS.md` to obtain:
 - Current recovery metrics (today's HRV, readiness, sleep) — for setting this week's tone
 - Last week's training load summary (if not already captured in the previous review)
 

@@ -1,12 +1,19 @@
 # Coach Claudio
 
+A training coach powered by Claude Code. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
+
 ## Garmin setup
 
-Ask your agent to check Garmin access. Coach uses the installed Garmin setup skill. It checks Python, pip, the Garmin library and the active virtual environment. Coach saves these software details in a Git-ignored Markdown file under `.coach-claudio/` in this checkout. Each host has a separate file. Windows and Ubuntu in WSL use different home folders. Sign in on the host that runs your queries.
+Coach reads Garmin Connect through the [garmin-connect plugin](https://github.com/Escoto/python-garminconnect-skill). Its access is read-only. This project declares the plugin in `.claude/settings.json`, so Claude Code offers to install it when you trust this folder. To install it yourself:
 
-The checker can send its JSON directly to `coach.py environment save` on standard input. Use the same interpreter for both commands. Use `coach.py environment show` to see the last check. It says whether the setup is usable, or which setup step comes next. This file contains local paths. Keep it private.
+```text
+claude plugin marketplace add Escoto/python-garminconnect-skill
+claude plugin install garmin-connect@python-garminconnect-skill
+```
 
-A training coach powered by Claude Code. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
+For Codex, see the plugin README. Then ask Coach to check Garmin access. The plugin's setup skill checks Python, pip, the `garminconnect` library and the virtual environment, step by step. You sign in to Garmin once, in your own terminal.
+
+Coach saves the software details in a Git-ignored Markdown file under `.coach-claudio/` in this checkout, one file for each host. Windows and Ubuntu in WSL use different home folders. Sign in on the host that runs your queries. Use `coach.py environment show` to see the last check. This file contains local paths. Keep it private.
 
 ## Setup in Ubuntu 24.04 on WSL
 
@@ -96,15 +103,18 @@ Run this block in the same Bash window. The subshell restores your usual home on
 
 Coach Claudio works with whatever data you have:
 
-Use a connected fitness provider with read-only access, a CSV file in
-`~/.coach-claudio/imports/`, or a manual description. See the
-[CSV guide](templates/csv-import-guide.md). Keep credentials outside the project.
+Use Garmin Connect through the garmin-connect plugin (see [Garmin setup](#garmin-setup)),
+a CSV file in `~/.coach-claudio/imports/`, or a manual description. See the
+[CSV guide](templates/csv-import-guide.md). Coach fetches Garmin data fresh for each
+task and does not store it. It saves only the profile, plans and reviews that you
+approve, in `~/.coach-claudio/`. Keep credentials outside the project.
 
 ## Directory Structure
 
 ```
 Coach-Claudio/
-  CLAUDE.md              # Coaching persona and operational instructions
+  AGENTS.md              # Coaching persona and instructions for every agent
+  CLAUDE.md              # Imports AGENTS.md for Claude Code
   coach-knowledge/       # Training science knowledge base (Obsidian-compatible)
     index.md            # Map of Content
     thresholds.md        # All hard numerical guardrails
@@ -137,7 +147,7 @@ The `coach-knowledge/` directory contains training science, recovery protocols, 
 ## Customization
 
 - **Athlete profile:** Run [[onboard|/onboard]] again to update any section
-- **MCP servers:** Add your fitness platform MCP in `.claude/settings.local.json`
+- **Data source:** Garmin Connect through the garmin-connect plugin, declared in `.claude/settings.json`
 - **Model:** Set your preferred Claude model in `.claude/settings.json`
 
 ## License
