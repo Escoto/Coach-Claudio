@@ -46,7 +46,10 @@ Ask about:
 - Where they are in their training cycle (building up, maintaining, coming back from a break)
 - How they track training: connected fitness platform (Garmin, Strava, Whoop, Oura), CSV exports, manual logging
 
-**Data source detection:** While discussing this block, check if any MCP fitness tools are available in the current session. If found, note the platform in the profile. If not, note whatever method the athlete describes.
+**Data source detection:** If the athlete uses Garmin Connect, check that the `garmin-connect` skill is installed.
+- If it is installed, offer to check Garmin access with the Garmin setup checklist in `AGENTS.md`. When access works, use the /onboard queries from the **Data source protocol** in `AGENTS.md` to suggest current volume and benchmarks. Show the values and their dates. Use them only after the athlete confirms them.
+- If it is not installed, tell the athlete that the README explains how to install it. Continue with the method they describe.
+- Note the data source in the profile: Garmin only when access works, otherwise CSV or manual.
 
 ### Block 4 — Health & Injury
 Ask about:

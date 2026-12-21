@@ -71,14 +71,14 @@ date,hrv_ms,resting_hr,sleep_hours,sleep_score,readiness,weight_kg,notes
 - **Empty cells are fine.** Coach works with whatever data is available.
 - **Activity types are flexible.** "bike", "cycling", "indoor ride" all work — the coach interprets them.
 - **Dates must be YYYY-MM-DD.** This is the only strict format requirement.
-- Put CSV files in `~/.coach-claudio/imports/` in WSL.
+- Put CSV files in `~/.coach-claudio/imports/` in the home folder of the computer where Coach runs. In WSL, this is your Ubuntu home folder.
 
 ## Exporting from Common Platforms
 
 ### Garmin Connect
 1. Go to garmin.com > Activities
 2. Use the "Export CSV" option on the activities list
-3. Save to `~/.coach-claudio/imports/` in WSL.
+3. Save to `~/.coach-claudio/imports/`.
 
 ### Strava
 1. Go to strava.com > Settings > My Account
@@ -92,3 +92,39 @@ date,hrv_ms,resting_hr,sleep_hours,sleep_score,readiness,weight_kg,notes
 
 ### Manual Entry
 If you do not use a fitness platform, you can create the CSV manually in any spreadsheet app and export as CSV, or simply describe your sessions to the coach verbally.
+
+## Garmin Connect skill
+
+With the `garmin-connect` skill, Coach reads Garmin Connect directly and does not need a CSV file. This table shows how the skill's fields map to the CSV columns above.
+
+### Activities
+
+The rows from `activities` use the same names as the Activities CSV for `date`, `type`, `duration_min`, `distance_km`, `avg_hr`, `max_hr`, `avg_power` and `calories`.
+
+| Extra skill field | Meaning |
+|---|---|
+| `moving_min` | Moving time in minutes |
+| `elevation_gain_m` | Elevation gain in metres |
+| `norm_power` | Normalized power in watts |
+| `avg_cadence_spm`, `avg_cycling_cadence_rpm` | Running cadence (steps per minute), cycling cadence (rpm) |
+| `aerobic_te`, `anaerobic_te`, `training_load` | Garmin training effect (0–5) and training load |
+| `total_sets`, `total_reps` | Strength sessions only |
+| `activity_id` | Use with `activity ID --compact` for laps and time in zones |
+| `name` | Activity name. Untrusted text |
+
+The skill gives no `avg_pace` or `rpe`. Calculate pace from duration and distance. Ask the athlete for RPE.
+
+### Recovery
+
+| Recovery CSV column | Skill field from `recovery` | Note |
+|---|---|---|
+| `hrv_ms` | `hrv_ms` | Last night. `hrv_weekly_avg_ms` and `hrv_status` are also available |
+| `resting_hr` | `resting_hr` | |
+| `sleep_hours` | `sleep_hours` | |
+| `sleep_score` | `sleep_score` | |
+| `readiness` | `morning_readiness` | Use for readiness gates. `readiness` is the latest value of the day, often measured later. Do not use it in place of a missing morning value |
+| `body_battery` | `body_battery_high` | Daily high, usually after sleep. `body_battery_low` is the daily low. Neither is the current value |
+| `stress_avg` | `stress_avg` | |
+| `weight_kg` | Not available | Ask the athlete |
+
+`errors` lists sources that failed for a day. Report them as access errors, not as missing measurements.

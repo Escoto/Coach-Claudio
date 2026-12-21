@@ -35,7 +35,7 @@ Before generating the plan, read these knowledge files from `coach-knowledge/`:
 
 ## Data Gathering
 
-Follow the **Data Source Protocol** in `CLAUDE.md` to obtain:
+Follow the **Data source protocol** in `AGENTS.md` to obtain:
 - Current recovery metrics (today's HRV, readiness, sleep) — for setting this week's tone
 - Last week's training load summary (if not already captured in the previous review)
 
