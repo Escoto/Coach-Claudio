@@ -9,3 +9,8 @@ athlete_plan/*.md
 /_*.md
 
 *.pdf
+*.[cC][sS][vV]
+.claude/memory/
+athlete_plan/
+.coach-claudio/
+__pycache__/

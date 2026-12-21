@@ -1,4 +1,4 @@
-.PHONY: pull push squash
+.PHONY: pull push squash test
 
 pull:
 	git fetch
@@ -8,7 +8,6 @@ push:
 ifndef m
 	$(error Usage: make push m="commit message")
 endif
-	git add .
 	git commit -m "$(m)"
 	git push
 
@@ -19,3 +18,6 @@ endif
 	git reset --soft $$(git merge-base HEAD main)
 	git commit -m "$(m)"
 	git push --force
+
+test:
+	python3 -B -m unittest -v
