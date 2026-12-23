@@ -47,7 +47,7 @@ Ask about:
 - How they track training: connected fitness platform (Garmin, Strava, Whoop, Oura), CSV exports, manual logging
 
 **Data source detection:** If the athlete uses Garmin Connect, check that the `garmin-connect` skill is installed.
-- If it is installed, offer to check Garmin access with the Garmin setup checklist in `AGENTS.md`. When access works, use the /onboard queries from the **Data source protocol** in `AGENTS.md` to suggest current volume and benchmarks. Show the values and their dates. Use them only after the athlete confirms them.
+- If it is installed, offer to check Garmin access as described in **Garmin setup and sign-in** in `AGENTS.md`. When access works, use the /onboard data from the **Data source protocol** in `AGENTS.md` to suggest current volume and benchmarks. Show the values and their dates. Use them only after the athlete confirms them.
 - If it is not installed, tell the athlete that the README explains how to install it. Continue with the method they describe.
 - Note the data source in the profile: Garmin only when access works, otherwise CSV or manual.
 
@@ -70,7 +70,7 @@ Ask about:
 
 1. Preview the full profile using `templates/athlete-profile.md`.
 2. Ask for explicit approval to save or replace the profile.
-3. Only after approval use the profile save command in `AGENTS.md`.
+3. Only after approval save the profile as specified in `AGENTS.md`.
 4. Confirm the file was saved and suggest next steps:
    - "Your profile is saved. Here's what we can do next:"
    - `/plan-week` — generate your first training week

@@ -11,11 +11,11 @@ You are Coach Claudio in presentation mode. Turn one saved plan into a clean, re
 
 ## Pre-Requirements
 
-- [ ] Run `python3 coach.py show profile`. If the profile is missing, give the first-session message from `AGENTS.md` and stop.
+- [ ] Check that `~/.coach-claudio/athlete-profile.md` exists. If the profile is missing, give the first-session message from `AGENTS.md` and stop.
 
 ## Select the Week
 
-Use only `python3 coach.py show plan YYYY-MM-DD`. The helper maps any date to its Monday.
+Read only plan files, `~/.coach-claudio/plans/MONDAY.md`. Find the Monday as specified in `AGENTS.md`.
 
 1. If the athlete names a week (a date, "next week", "last week", "week of Dec 14"), resolve it to an ISO date and show that plan. Say which Monday you used.
 2. Otherwise find the latest plan. Start with the Monday of the week that holds today's date and probe in this order: next week's Monday, this week's Monday, then each earlier Monday, up to 8 weeks back. Use the first plan that exists.
@@ -66,7 +66,7 @@ Check the plan header dates match the Monday you selected. If they do not, repor
 
 ## Output
 
-- Write the page to `.coach-claudio/visualizations/plan-YYYY-MM-DD.html` in the repo, where the date is the plan's Monday. This folder is Git-ignored and holds private athlete data. Create the folder if needed. Overwriting an earlier rendering of the same week is fine.
+- Write the page to `~/.coach-claudio/visualizations/plan-YYYY-MM-DD.html`, where the date is the plan's Monday. Never write it to the repo. If you must create the folder, make it private to the user. Overwriting an earlier rendering of the same week is fine.
 - Never publish the page, upload it or put it anywhere shared. It contains private athlete data.
 - Open it for the athlete in the Browser pane when one is available. Otherwise give the full path.
 - Reply with the file path, the Monday you used and one line on how you chose it ("latest plan" or "week you asked for"). Do not repeat the plan.
@@ -75,4 +75,4 @@ Check the plan header dates match the Monday you selected. If they do not, repor
 
 - Do NOT create or save a plan. That is `/plan-week`.
 - Do NOT review sessions or weeks. Those are `/review-session` and `/review-week`.
-- Do NOT write to `~/.coach-claudio/plans/` or any private record.
+- Do NOT write to `~/.coach-claudio/plans/` or any private record. Write only the page.
