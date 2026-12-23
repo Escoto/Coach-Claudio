@@ -11,13 +11,23 @@ claude plugin marketplace add Escoto/python-garminconnect-skill
 claude plugin install garmin-connect@python-garminconnect-skill
 ```
 
-For Codex, see the plugin README. Then ask Coach to check Garmin access. The plugin's setup skill checks Python, pip, the `garminconnect` library and the virtual environment, step by step. You sign in to Garmin once, in your own terminal.
+For Codex, see the plugin README. Then ask Coach to check Garmin access. The plugin's setup skill gives you each step. You sign in to Garmin once, in your own terminal. To update the plugin, see its README.
 
-Coach saves the software details in a Git-ignored Markdown file under `.coach-claudio/` in this checkout, one file for each host. Windows and Ubuntu in WSL use different home folders. Sign in on the host that runs your queries. Use `coach.py environment show` to see the last check. This file contains local paths. Keep it private.
+## Folders
+
+This repository contains only instructions and templates. The data is in your home folder:
+
+| Folder | Contents | Used by | If you delete it |
+|---|---|---|---|
+| `~/.coach-claudio` | Your profile, plans, reviews, CSV imports and plan pages. Private | Coach | You lose your records. Make a backup of this folder |
+| `~/.garminconnect` | Your Garmin login. Secret | garmin-connect plugin | You sign in again |
+| `~/.garminconnect-venv` | The software that reads Garmin data. No personal data | garmin-connect plugin | You do the setup again |
+
+Windows and Ubuntu in WSL have different home folders. Run Coach, the Garmin setup and the sign-in on the same system.
 
 ## Setup in Ubuntu 24.04 on WSL
 
-Use Python 3, Make, Git and Claude Code in Ubuntu. The status line uses jq.
+Use Make, Git and Claude Code in Ubuntu. The status line uses jq.
 Run these commands in Bash.
 
 ```bash
@@ -68,7 +78,6 @@ Run this block in the same Bash window. The subshell restores your usual home on
   export HOME
   mkdir -p "$HOME/.coach-claudio/imports"
   printf 'date,type,duration_min,distance_km,rpe\n2026-04-07,run,30,5,4\n' > "$HOME/.coach-claudio/imports/sample.csv"
-  python3 coach.py activities sample.csv 2026-04-06
   claude
 )
 ```
@@ -107,7 +116,7 @@ Use Garmin Connect through the garmin-connect plugin (see [Garmin setup](#garmin
 a CSV file in `~/.coach-claudio/imports/`, or a manual description. See the
 [CSV guide](templates/csv-import-guide.md). Coach fetches Garmin data fresh for each
 task and does not store it. It saves only the profile, plans and reviews that you
-approve, in `~/.coach-claudio/`. Keep credentials outside the project.
+approve, and the plan pages, in `~/.coach-claudio/`. Keep credentials outside the project.
 
 ## Directory Structure
 
@@ -157,4 +166,4 @@ This project is licensed under the [GNU General Public License v3.0](LICENSE).
 
 ## Version
 
-v0.0.1
+v0.2.0

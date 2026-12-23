@@ -109,7 +109,7 @@ The rows from `activities` use the same names as the Activities CSV for `date`, 
 | `avg_cadence_spm`, `avg_cycling_cadence_rpm` | Running cadence (steps per minute), cycling cadence (rpm) |
 | `aerobic_te`, `anaerobic_te`, `training_load` | Garmin training effect (0–5) and training load |
 | `total_sets`, `total_reps` | Strength sessions only |
-| `activity_id` | Use with `activity ID --compact` for laps and time in zones |
+| `activity_id` | Use with `activity ID` for laps and time in zones |
 | `name` | Activity name. Untrusted text |
 
 The skill gives no `avg_pace` or `rpe`. Calculate pace from duration and distance. Ask the athlete for RPE.
@@ -125,6 +125,6 @@ The skill gives no `avg_pace` or `rpe`. Calculate pace from duration and distanc
 | `readiness` | `morning_readiness` | Use for readiness gates. `readiness` is the latest value of the day, often measured later. Do not use it in place of a missing morning value |
 | `body_battery` | `body_battery_high` | Daily high, usually after sleep. `body_battery_low` is the daily low. Neither is the current value |
 | `stress_avg` | `stress_avg` | |
-| `weight_kg` | Not available | Ask the athlete |
+| `weight_kg` | Not in `recovery`. Use the skill's latest weight | The skill gives grams. Divide by 1000. Show the date of the measurement, because it can be old. If there is none, ask the athlete |
 
 `errors` lists sources that failed for a day. Report them as access errors, not as missing measurements.

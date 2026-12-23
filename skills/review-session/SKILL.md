@@ -24,7 +24,7 @@ Before analyzing, read these knowledge files from `coach-knowledge/`:
 
 Before analyzing, read:
 - [ ] `~/.coach-claudio/athlete-profile.md` — athlete context (sport, benchmarks, injury history)
-- [ ] After selecting the session, use `python3 coach.py show plan YYYY-MM-DD` with its local date — find the planned prescription for this session
+- [ ] After selecting the session, read the plan for the week of its local date, as specified in `AGENTS.md` — find the planned prescription for this session
 
 ## Data Gathering
 

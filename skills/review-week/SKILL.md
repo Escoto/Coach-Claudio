@@ -22,7 +22,7 @@ Before generating the weekly summary, read these knowledge files from `coach-kno
 
 Before generating the log, read:
 - [ ] `~/.coach-claudio/athlete-profile.md` — athlete context, target events, sport type
-- Default to the previous complete week. Use show plan and show review for the selected Monday. Report a missing plan and omit comparisons.
+- Default to the previous complete week. Read the plan and the review for the selected Monday. Report a missing plan and omit comparisons.
 
 ## Timeline Calculation
 
@@ -74,7 +74,7 @@ Report current values for any available performance metrics. Note trends (improv
 
 Preview the full review with ISO dates. Ask for approval to save it.
 If a review exists, keep it unless the athlete explicitly approves replacement.
-Use only the review save command for that Monday. Never append a duplicate.
+Save only the review file for that Monday, as specified in `AGENTS.md`. Never append a duplicate.
 
 ## Output Format
 
