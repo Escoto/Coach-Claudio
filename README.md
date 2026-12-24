@@ -1,6 +1,8 @@
 # Coach Claudio
 
-A training coach powered by Claude Code. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
+A training coach for AI agents such as Claude Code and Codex. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
+
+This repository is only the coach. It contains instructions, training knowledge and templates, and no code. It reads Garmin data through the [garmin-connect skill](https://github.com/Escoto/python-garminconnect-skill), a separate project.
 
 ## Garmin setup
 
@@ -15,7 +17,7 @@ For Codex, see the plugin README. Then ask Coach to check Garmin access. The plu
 
 ## Folders
 
-This repository contains only instructions and templates. The data is in your home folder:
+Your data is in your home folder, not in this repository:
 
 | Folder | Contents | Used by | If you delete it |
 |---|---|---|---|
@@ -31,7 +33,7 @@ Use Make, Git and Claude Code in Ubuntu. The status line uses jq.
 Run these commands in Bash.
 
 ```bash
-cd /mnt/c/repos/escoto/Coach-Claudio
+cd path/to/Coach-Claudio
 umask 077
 install -d -m 700 ~/.coach-claudio ~/.coach-claudio/imports
 make test
@@ -107,6 +109,9 @@ Run this block in the same Bash window. The subshell restores your usual home on
 | `/plan-week` | Generates a Monday-Sunday training plan with [[readiness gates\|readiness gates]], [[intensity-zones\|intensity targets]], and [[periodization\|progression guardrails]]. See [[plan-week]]. |
 | `/review-session` | Deep analysis of a single training session — plan vs execution, [[intensity-zones\|intensity zones]], coaching observations. See [[review-session]]. |
 | `/review-week` | Full weekly summary — volume, [[recovery-monitoring\|recovery trends]], execution vs plan, flags, and a primer for next week. See [[review-week]]. |
+| `/visualize-plan` | Shows a saved weekly plan as an HTML page with a 7-day strip and day cards. |
+
+Two more skills maintain the [knowledge base](#knowledge-base): `/research-finder` finds research papers for a topic, and `/knowledge-builder` updates the knowledge files from them.
 
 ## Data Sources
 
