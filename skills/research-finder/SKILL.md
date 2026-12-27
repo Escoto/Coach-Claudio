@@ -11,25 +11,21 @@ You do NOT create or update knowledge files — that is `/knowledge-builder`. Yo
 
 ## Input
 
-The user provides a **topic** that maps to a core knowledge file in `coach-knowledge/`. Examples:
-- `periodization` → supports `coach-knowledge/periodization.md`
-- `recovery-monitoring` → supports `coach-knowledge/recovery-monitoring.md`
-- `intensity-zones` → supports `coach-knowledge/intensity-zones.md`
+The user provides a **topic**: a folder of cards, `coach-knowledge/*/cards/{topic}/`. Examples: `periodization`, `recovery-monitoring`, `intensity-zones`.
 
-If the topic doesn't match an existing core file, confirm with the user before proceeding.
+If the topic has no cards, confirm with the user before you continue.
 
 ## Pre-Check
 
-1. Read `coach-knowledge/{topic}.md` to understand what claims need evidence.
-2. Read `coach-knowledge/thresholds.md` to identify numerical guardrails that reference this topic.
-3. Check if `coach-knowledge/research/papers/{topic}/` already exists.
-   - **If it exists:** Read `index.md` and list existing papers. Ask: "You already have N papers on this topic. Want me to find additional papers, or start fresh?"
-   - **If it doesn't exist:** Create the directory.
+1. Read the cards of the topic to find the claims that need evidence.
+2. Read the `thresholds.*` cards (`coach-knowledge/training/cards/thresholds/`) for related guardrails.
+3. Check `coach-knowledge/research/{topic}.md` and the `sources:` lines of the cards.
+   - **If there are papers:** list them. Ask: "You already have N papers on this topic. Want me to find additional papers, or start fresh?"
 
 ## Search Strategy
 
 ### Step 1 — Identify claims that need evidence
-Read the core knowledge file and extract specific claims, thresholds, or protocols that should be backed by research. List them as search targets. Example:
+Read the topic cards and extract specific claims, thresholds, or protocols that should be backed by research. List them as search targets. Example:
 - "10% weekly volume cap" → search for volume progression and injury
 - "ACWR 0.8-1.3 optimal" → search for acute:chronic workload ratio studies
 
@@ -76,7 +72,7 @@ After the table, provide:
 
 ### Papers you need to download manually
 PMC blocks automated PDF downloads. Open each link in your browser and save as PDF to:
-`coach-knowledge/research/papers/{topic}/`
+`coach-knowledge/research/pdfs/{topic}/`
 
 Naming convention: `{PMCID} ({Author} {Year}) - {Short Title}.pdf`
 
@@ -96,7 +92,7 @@ Run `/knowledge-builder {topic}` to read the papers and update the knowledge bas
 ## Boundaries
 
 - Do NOT read full papers. Abstract only for relevance checking.
-- Do NOT create or update `index.md` — that is `/knowledge-builder`.
-- Do NOT modify any `coach-knowledge/*.md` files.
+- Do NOT create or update files in `coach-knowledge/research/` other than folders for PDFs — that is `/knowledge-builder`.
+- Do NOT modify any card or page in `coach-knowledge/`.
 - Do NOT download PDFs (PMC blocks automated downloads). Provide links for manual download.
 - Do NOT fabricate citations. Every paper must have a real PMID confirmed via PubMed.

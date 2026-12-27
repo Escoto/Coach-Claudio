@@ -26,12 +26,14 @@ Before you generate the plan, complete this checklist.
 
 ## Knowledge Files
 
-Before generating the plan, read these knowledge files from `coach-knowledge/`:
-- [ ] `coach-knowledge/thresholds.md` — all numerical guardrails for programming decisions
-- [ ] `coach-knowledge/periodization.md` — mesocycle structure, progression rules, session sequencing
-- [ ] `coach-knowledge/intensity-zones.md` — zone definitions, RPE scales, polarized distribution
-- [ ] `coach-knowledge/recovery-monitoring.md` — readiness interpretation, deload triggers
-- [ ] `coach-knowledge/sport-adaptations.md` — sport-specific programming guidance
+Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to search for more.
+- [ ] `safety.red-flags`
+- [ ] All `thresholds.*` cards — numerical guardrails
+- [ ] All `periodization.*` cards — structure, progression, sequencing
+- [ ] `intensity-zones.polarized-model`, `intensity-zones.rpe-scale`
+- [ ] `recovery-monitoring.readiness`, `recovery-monitoring.deload-triggers`
+- [ ] The `sport-adaptations.*` card for the athlete's sport
+- [ ] The nutrition or injury shelf, if the athlete mentions food, an event or pain
 
 ## Data Gathering
 
@@ -55,23 +57,23 @@ Based on goal dates from the athlete profile and current training state:
 - **General (no event):** no specific target. Focus: balanced development based on goals.
 
 ### 2. Progression Guardrails
-Apply the progression rules from `coach-knowledge/periodization.md` and thresholds from `coach-knowledge/thresholds.md`. Key points:
+Apply the progression rules from the `periodization.progressive-overload` and `thresholds.load-progression` cards. Key points:
 - Max +10% weekly volume vs. previous executed week.
 - No "catch-up" after bad weeks. Maintain or reduce.
 - Post-deload: resume at volume of last full training week.
 - Respect injury flags from the weekly log. If a body part was flagged, reduce load on it or substitute.
 
 ### 3. Session Distribution
-Apply sport-specific guidance from `coach-knowledge/sport-adaptations.md` and session sequencing from `coach-knowledge/periodization.md`. Allocate based on athlete's sport, available days, and training phase:
+Apply sport-specific guidance from the `sport-adaptations.*` card and session sequencing from `periodization.session-sequencing`. Allocate based on athlete's sport, available days, and training phase:
 
 **Endurance athletes:** 1-2 key sessions max, remaining Z2 volume, 1-2 rest days, 1-2 complementary strength sessions.
 
 **Strength athletes:** organized by movement pattern or muscle group split per athlete preference. 1-2 rest days. Optional 1-2 easy cardio sessions for health/recovery.
 
-**Hybrid athletes:** identify week's priority modality, protect priority sessions on high-readiness days, separate conflicting session types per spacing rules in `coach-knowledge/thresholds.md`.
+**Hybrid athletes:** identify week's priority modality, protect priority sessions on high-readiness days, separate conflicting session types per spacing rules in `thresholds.session-spacing`.
 
 ### 4. Readiness Gates
-Apply readiness bands from `coach-knowledge/thresholds.md` and gate logic from `coach-knowledge/periodization.md`. Every session gets a gate:
+Apply readiness bands from `thresholds.readiness` and gate logic from `periodization.readiness-gates`. Every session gets a gate:
 - **Key/hard sessions:** "Gate: if morning readiness < 60 (or subjective energy < 3/5), replace with [specific easy alternative]."
 - **Easy/moderate sessions:** "Gate: if readiness < 40, take a full rest day."
 - **Strength sessions:** "Gate: if readiness < 50, reduce working sets by 30% and keep RPE < 7."

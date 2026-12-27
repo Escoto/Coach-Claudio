@@ -15,20 +15,19 @@ last_updated: YYYY-MM-DD
 ### [Topic/Claim]
 - [Finding with effect size or magnitude] -- (Author et al., Year)
 - [Qualifying or contradicting finding] -- (Author et al., Year)
-- **Applied as:** [[thresholds#Section]] value of X
+- **Applied as:** [thresholds.name](#thresholds.name) value of X
 
 ## Practical Ranges
 
 | Parameter | Evidence Range | Coach Claudio Uses | Source |
 |-----------|---------------|-------------------|--------|
-| [param]   | [from literature] | [[thresholds#section]] | (Author, Year) |
+| [param]   | [from literature] | [thresholds.name](#thresholds.name) | (Author, Year) |
 
 ## Sources
 
-1. Author A et al. (Year). "Title." *Journal*, Vol(Issue), Pages. PMID: XXXXX
-2. Author B et al. (Year). "Title." *Journal*. DOI: XX.XXXX/XXXXX
+One file for each paper in `sources/`, named `pmid-NNNNNNNN.md` or `pmc-NNNNNNN.md`.
+List them here, and add each file to the `toctree` below the list.
 
 ## Links
 
-Supports: [[file#Section]], [[file#Section]]
-See also: [[related-research-file]]
+Supports: [topic.card](#topic.card)

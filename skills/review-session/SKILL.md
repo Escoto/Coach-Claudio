@@ -15,10 +15,12 @@ The athlete asks to review a specific session. Default to the most recent activi
 
 ## Knowledge Files
 
-Before analyzing, read these knowledge files from `coach-knowledge/`:
-- [ ] `coach-knowledge/thresholds.md` — numerical guardrails for flagging deviations
-- [ ] `coach-knowledge/intensity-zones.md` — zone definitions, cardiac drift thresholds, recovery estimation
-- [ ] `coach-knowledge/recovery-monitoring.md` — readiness context for the session day
+Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to search for more.
+- [ ] `safety.red-flags`, `injury-prevention.yellow-flags`
+- [ ] `thresholds.session-analysis`, `thresholds.recovery-times`, `thresholds.readiness`
+- [ ] `intensity-zones.cardiac-drift`, `intensity-zones.session-analysis`
+- [ ] `recovery-monitoring.readiness`, `recovery-monitoring.sleep`
+- [ ] The `sport-adaptations.*` card for the athlete's sport
 
 ## Pre-Requirements
 
@@ -57,7 +59,7 @@ Apply the analysis that fits the session type:
 - **Interval sessions:** Work/rest ratio execution, power/pace consistency across intervals, fade pattern (did later intervals drop off significantly?).
 
 ### 3. Flags
-Apply flag thresholds from `coach-knowledge/thresholds.md#Session Analysis` and cardiac drift guidance from `coach-knowledge/intensity-zones.md#Cardiac Drift`. Check for and call out:
+Apply the `thresholds.session-analysis` and `intensity-zones.cardiac-drift` cards. Check for and call out:
 - Cardiac drift > 5% (endurance sessions)
 - Max HR > 5 bpm above expected for the session type
 - Session cut short without explanation
@@ -66,7 +68,7 @@ Apply flag thresholds from `coach-knowledge/thresholds.md#Session Analysis` and 
 - Any data suggesting injury risk (asymmetric metrics, sudden performance drops)
 
 ### 4. Recovery Impact
-Use recovery time estimates from `coach-knowledge/thresholds.md#Recovery Time Estimates` and `coach-knowledge/intensity-zones.md#Recovery Time Estimation`. Adjust based on athlete's recovery profile from their onboarding data.
+Use the `thresholds.recovery-times` card. Adjust based on athlete's recovery profile from their onboarding data.
 
 ## Output
 
