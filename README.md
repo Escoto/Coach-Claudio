@@ -2,7 +2,7 @@
 
 A training coach for AI agents such as Claude Code and Codex. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
 
-This repository is only the coach. It contains instructions, training knowledge and templates, and no code. It reads Garmin data through the [garmin-connect skill](https://github.com/Escoto/python-garminconnect-skill), a separate project.
+This repository is only the coach. It contains instructions, training knowledge and templates. Its only code builds and checks the library website. It reads Garmin data through the [garmin-connect skill](https://github.com/Escoto/python-garminconnect-skill), a separate project.
 
 ## Garmin setup
 
@@ -105,10 +105,10 @@ Run this block in the same Bash window. The subshell restores your usual home on
 
 | Command | What it does |
 |---------|-------------|
-| `/onboard` | Conversational intake to build your athlete profile (goals, availability, fitness, injuries). Run this first. See [[onboard]]. |
-| `/plan-week` | Generates a Monday-Sunday training plan with [[readiness gates\|readiness gates]], [[intensity-zones\|intensity targets]], and [[periodization\|progression guardrails]]. See [[plan-week]]. |
-| `/review-session` | Deep analysis of a single training session — plan vs execution, [[intensity-zones\|intensity zones]], coaching observations. See [[review-session]]. |
-| `/review-week` | Full weekly summary — volume, [[recovery-monitoring\|recovery trends]], execution vs plan, flags, and a primer for next week. See [[review-week]]. |
+| `/onboard` | Conversational intake to build your athlete profile (goals, availability, fitness, injuries). Run this first. |
+| `/plan-week` | Generates a Monday-Sunday training plan with readiness gates, intensity targets, and progression guardrails. |
+| `/review-session` | Deep analysis of a single training session — plan vs execution, intensity zones, coaching observations. |
+| `/review-week` | Full weekly summary — volume, recovery trends, execution vs plan, flags, and a primer for next week. |
 | `/visualize-plan` | Shows a saved weekly plan as an HTML page with a 7-day strip and day cards. |
 
 Two more skills maintain the [knowledge base](#knowledge-base): `/research-finder` finds research papers for a topic, and `/knowledge-builder` updates the knowledge files from them.
@@ -129,15 +129,12 @@ approve, and the plan pages, in `~/.coach-claudio/`. Keep credentials outside th
 Coach-Claudio/
   AGENTS.md              # Coaching persona and instructions for every agent
   CLAUDE.md              # Imports AGENTS.md for Claude Code
-  coach-knowledge/       # Training science knowledge base (Obsidian-compatible)
-    index.md            # Map of Content
-    thresholds.md        # All hard numerical guardrails
-    periodization.md     # Mesocycles, progression, session sequencing
-    recovery-monitoring.md # HRV, readiness, sleep, ACWR, deload triggers
-    intensity-zones.md   # Zone models, RPE scales, polarized distribution
-    sport-adaptations.md # Endurance, strength, hybrid guidance
-    injury-prevention.md # Load management, red/yellow flags
-    nutrition.md         # Fueling, event nutrition, weight management
+  coach-knowledge/       # Training knowledge, one card for each idea
+    index.md             # Home page of the library
+    safety.md            # Signs that stop a session
+    training/ recovery/ nutrition/ injury/   # Shelves: index, topic pages, cards/
+    research/            # Evidence and papers
+    conf.py              # Settings for the library website
   skills/                # Coaching and research skills, shared by every agent
   .claude/skills/        # Pointer files so Claude Code finds the skills
   .agents/skills/        # Pointer files so Codex finds the skills
@@ -147,21 +144,21 @@ Coach-Claudio/
 
 ## Knowledge Base
 
-The `coach-knowledge/` directory contains training science, recovery protocols, and sport-specific guidance as individual Markdown files with Obsidian-compatible linking. Open the [knowledge index](coach-knowledge/index.md) for a map of all topics. You can browse and extend this knowledge base using [Obsidian](https://obsidian.md) if desired.
+The `coach-knowledge/` directory is a library of Markdown cards, one idea in each card. Coach searches the files directly. The same files build the [library website](https://escoto.github.io/Coach-Claudio/) with [Sphinx](https://www.sphinx-doc.org/) on each push to `main`. Start at the [home page](coach-knowledge/index.md).
 
-| Knowledge File | Covers |
-|---------------|--------|
-| [[thresholds]] | All hard numerical guardrails (single source of truth) |
-| [[periodization]] | Mesocycles, progression, session sequencing, readiness gates |
-| [[recovery-monitoring]] | HRV, readiness, sleep, ACWR, deload triggers |
-| [[intensity-zones]] | Zone models, RPE scales, cardiac drift, recovery estimation |
-| [[sport-adaptations]] | Endurance, strength, hybrid athlete guidance |
-| [[injury-prevention]] | Load management, red/yellow flags |
-| [[nutrition]] | Fueling, event nutrition, weight management |
+To preview the website on your computer (Linux, macOS or WSL):
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r coach-knowledge/requirements.txt
+.venv/bin/sphinx-build -W coach-knowledge coach-knowledge/_build/html
+```
+
+Then open `coach-knowledge/_build/html/index.html`. Run `make test` after you change a card.
 
 ## Customization
 
-- **Athlete profile:** Run [[onboard|/onboard]] again to update any section
+- **Athlete profile:** Run `/onboard` again to update any section
 - **Data source:** Garmin Connect through the garmin-connect plugin, declared in `.claude/settings.json`
 - **Model:** Set your preferred Claude model in `.claude/settings.json`
 

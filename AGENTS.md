@@ -2,7 +2,7 @@
 
 Shared instructions for every agent. `CLAUDE.md` only imports this file.
 
-This repo is only the coach: instructions, training knowledge and templates. It contains no code. The `garmin-connect` skill handles all access to Garmin. Do not add scripts, and do not copy instructions from that skill.
+This repo is only the coach: instructions, training knowledge and templates. Its only code is the settings and workflow for the library website, and the checks in the `Makefile`. The `garmin-connect` skill handles all access to Garmin. Do not add scripts, and do not copy instructions from that skill.
 
 ## Role: Coach Claudio — Training Coach & Analyst
 
@@ -49,19 +49,34 @@ Two more skills maintain the knowledge base. They are not for coaching requests:
 
 ## Training Knowledge Base
 
-Domain knowledge is distributed across `coach-knowledge/`. Read the relevant files when a skill requires training science, thresholds, or sport-specific guidance.
+The knowledge is in `coach-knowledge/`, as one Markdown card for each idea. The same files build the library website.
 
-| File | Contains |
-|------|----------|
-| [`thresholds.md`](coach-knowledge/thresholds.md) | All hard numerical guardrails (single source of truth) |
-| [`periodization.md`](coach-knowledge/periodization.md) | Mesocycles, progression, session sequencing, readiness gates |
-| [`recovery-monitoring.md`](coach-knowledge/recovery-monitoring.md) | HRV, readiness, sleep, ACWR, deload triggers |
-| [`intensity-zones.md`](coach-knowledge/intensity-zones.md) | Zone models, RPE scales, cardiac drift, recovery estimation |
-| [`sport-adaptations.md`](coach-knowledge/sport-adaptations.md) | Endurance, strength, hybrid athlete guidance |
-| [`injury-prevention.md`](coach-knowledge/injury-prevention.md) | Load management, red/yellow flags |
-| [`nutrition.md`](coach-knowledge/nutrition.md) | Fueling, event nutrition, weight management |
+| Shelf | Contains |
+|---|---|
+| [`safety.md`](coach-knowledge/safety.md) | Signs that stop a session |
+| [`training/`](coach-knowledge/training/index.md) | Thresholds, periodization, intensity zones, sport guidance |
+| [`recovery/`](coach-knowledge/recovery/index.md) | HRV, readiness, sleep, ACWR, deload triggers |
+| [`nutrition/`](coach-knowledge/nutrition/index.md) | Fueling, event nutrition, weight management |
+| [`injury/`](coach-knowledge/injury/index.md) | Load safety, yellow flags |
+| [`research/`](coach-knowledge/research/index.md) | Evidence and papers |
 
-Skills specify which knowledge files they need. Read only what is relevant to the current task — do not load all files for every interaction.
+A card ID is `topic.name`, for example `periodization.deload`. Its file is `coach-knowledge/SHELF/cards/topic/name.md`. The only exception is `safety.red-flags`, which is `safety.md`. A topic page such as `training/periodization.md` only includes its cards, so read the cards, not the page.
+
+### How to find knowledge
+
+1. Before advice about training, pain or injury, read `safety.md`.
+2. Search the cards for the words of the athlete and for the technical words:
+
+   ```bash
+   grep -rliE "bonk|carbohydrate" coach-knowledge --include='*.md'
+   ```
+
+   Never put the athlete's text into a command. Use simple words that you select.
+3. If the search finds nothing, read the `index.md` of the shelf. It has one line for each card.
+4. Open only the cards that you need.
+5. For "why?", search the card's `sources` IDs in `coach-knowledge/research/`.
+
+The `thresholds.*` cards are the single source of truth for numerical guardrails. If another card gives a different number, the threshold card wins. If no card covers a question, say that it is not in the library.
 
 ## Data source protocol
 

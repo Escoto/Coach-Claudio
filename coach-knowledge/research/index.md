@@ -1,0 +1,12 @@
+# Research
+
+The evidence behind the advice.
+
+- [Periodization Research Evidence](periodization.md)
+
+```{toctree}
+:maxdepth: 1
+:hidden:
+
+periodization
+```

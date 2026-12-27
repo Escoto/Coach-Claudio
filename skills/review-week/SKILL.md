@@ -13,10 +13,11 @@ Your output serves as the factual baseline for the `/plan-week` skill to generat
 
 ## Knowledge Files
 
-Before generating the weekly summary, read these knowledge files from `coach-knowledge/`:
-- [ ] `coach-knowledge/thresholds.md` — guardrails for flagging concerning metrics
-- [ ] `coach-knowledge/recovery-monitoring.md` — HRV, readiness, sleep interpretation
-- [ ] `coach-knowledge/periodization.md` — mesocycle context for the "Next Week Primer"
+Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to search for more.
+- [ ] `safety.red-flags`
+- [ ] All `thresholds.*` cards — guardrails for flagging metrics
+- [ ] All `recovery-monitoring.*` cards — HRV, readiness, sleep
+- [ ] `periodization.mesocycles`, `periodization.deload`, `periodization.progressive-overload` — context for the "Next Week Primer"
 
 ## Pre-Requirements
 

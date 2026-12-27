@@ -1,0 +1,46 @@
+name: Library site
+
+on:
+  push:
+    branches: [main]
+    paths: ["coach-knowledge/**", "Makefile", ".github/workflows/docs.yml"]
+  pull_request:
+    paths: ["coach-knowledge/**", "Makefile", ".github/workflows/docs.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: make library-test
+      - run: pip install -r coach-knowledge/requirements.txt
+      - run: sphinx-build -W --keep-going coach-knowledge _site
+      - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
