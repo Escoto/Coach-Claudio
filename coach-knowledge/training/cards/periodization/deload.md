@@ -12,14 +12,15 @@ sources: pmid-37730925
 Deloading is a period of reduced training stress designed to dissipate accumulated fatigue while preserving fitness. It is not rest — it is strategic under-loading.
 
 ### Volume and Intensity
-- **Reduce volume by 40-50%**, maintain intensity. Cutting intensity instead is less effective — the neuromuscular stimulus needs to be preserved; it's the accumulated volume that drives fatigue.
-- For strength athletes: reduce working sets by ~50%, keep loads at or near training weights. A deload is not a light week of high reps — it's fewer sets at meaningful loads.
+- **Reduce volume by 40-50%** with fewer sets, reps, days or kilometres. All expert coaches in our source reduce volume, but they give no percentage. The 40-50% is our own coaching number.
+- **Our default is to keep the intensity.** This keeps the training signal while fatigue goes down. Coaches also accept lower intensity, and no study shows that one way is better. Reduce intensity too if the athlete is very tired, has sore joints, or needs a mental break.
+- For strength athletes: reduce working sets by ~50% and keep loads at or near training weights. If you also reduce effort, use lighter loads or stop further from failure (more reps in reserve).
 - For endurance athletes: cut total duration/distance by 40-50%, keep key sessions (e.g., one threshold session) but shorten them.
 
 ### Planned vs Reactive
-- **Planned deloads** (every 3rd or 4th week) are the default. They work because fatigue accumulates predictably in structured programs.
+- **Planned deloads** (every 3rd or 4th week) are our default, because they are easy to schedule. Strength coaches usually deload every 4-6 weeks. There is no proof that a fixed schedule is better than a deload when the athlete needs it.
 - **Reactive deloads** trigger when readiness metrics decline: 2+ consecutive poor sleep nights, resting HR elevated ≥5 bpm for 2+ days, 3 consecutive low HRV readings, or subjective readiness consistently <60. See [Training Thresholds & Guardrails: Recovery & Readiness](#thresholds.readiness).
 - If reactive signals fire mid-build (e.g., Week 2 of a 3:1 cycle), take the deload early and restart the build cycle. Do not try to "finish the block" through deteriorating readiness.
 
 ### Strength Sport Taper
-For powerlifting, weightlifting, or strength-focused peaking: the final deload before competition is a taper of approximately 7 days. Reduce volume while maintaining or slightly reducing intensity. The final training session should be 3-5 days before competition day.
+For powerlifting, weightlifting, or strength-focused peaking: the final deload before competition is a taper of approximately 7 days. Reduce volume while maintaining or slightly reducing intensity. The final training session is usually about 4 days before competition day (range 2-6 days).

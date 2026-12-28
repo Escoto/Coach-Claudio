@@ -1,37 +1,65 @@
 # Periodization Research Evidence
 
-> **Bottom line:** Progressive loading within 10% weekly caps and 3:1/4:1 mesocycles is supported by coaching consensus and the ACWR injury model. The specific 10% number has weak direct evidence — the real guardrail is avoiding spikes >30% while maintaining adequate chronic load.
+> **Bottom line:** Build load slowly, avoid large jumps, and plan lighter weeks. The research supports these ideas, but it does not prove our exact numbers. The 10% weekly limit, the ACWR zones and the 40-50% deload are careful coaching rules.
+
+We read all seven papers in full. Each paper has its own page with a summary, the main findings and the limits.
 
 ## Key Findings
 
 ### 10% Weekly Volume Rule
-- Systematic review of 31 studies found **conflicting results** on volume-injury relationships; impossible to identify which training errors cause running injuries -- (Nielsen et al., 2012)
-- Runners increasing weekly distance **>30% had HR 1.59** (95% CI: 0.96-2.66) vs <10% increase. No difference between 10% and 24% increase (HR=0.8, 95% CI: 0.6-1.3). Very limited evidence overall (only 4 studies met criteria) -- (Damsted et al., 2018)
-- **Applied as:** [Training Thresholds & Guardrails: Load Progression](#thresholds.load-progression) max weekly volume increase of +10% — conservative proxy supported by Damsted's <10% safe zone
 
-### Training-Injury Prevention Paradox
-- Higher chronic workloads are **protective** against injury. Non-contact injuries caused by inappropriate programming (rapid load spikes), not training per se. ACWR is the best practice predictor of training-related injuries -- (Gabbett, 2016)
-- Marathon runners <30 km/week had **RR 2.02** (95% CI: 1.26-3.24) for injury vs 30-60 km/week. No significant difference between >60 km/week and 30-60 km/week (RR=1.13, p=0.80) — under-training is itself a risk factor -- (Rasmussen et al., 2013)
-- ACWR ≥1.3 in juniors and ≥1.5 in adults identified as **strongest extrinsic injury predictor** in tennis. 4-week ramp-up strategies reduced injury incidence by 21%; core stability + eccentric rotator cuff training reduced overuse by 26% -- (Amor-Salamanca et al., 2025)
-- **Applied as:** [Training Thresholds: Workload Ratio](#thresholds.acwr) ACWR 0.8-1.3 optimal; the coach enforces progression caps AND ensures adequate chronic load
+**Evidence: limited**
+
+- A review of four studies found **no evidence for the 10% rule**. Growth of more than 30% a week had a higher injury risk than growth below 10%, but the result is not certain (HR 1.59, 95% CI 0.96-2.66) -- (Damsted et al., 2018)
+- In a trial with novice runners, plans that grew by 10% and by 24% a week had no clear difference in injuries (HR 0.8, 95% CI 0.6-1.3) -- (Damsted et al., 2018)
+- A review of 30 studies found **conflicting results** for training volume and injury. It could not say which training errors cause injuries -- (Nielsen et al., 2012)
+- The advice to stay below 10% comes from rugby league. Increases of 15% or more had an injury risk of 21-49%, but these data were not published -- (Gabbett, 2016)
+- One tennis study limited the increase to 15% a week and had 21% fewer injuries -- (Amor-Salamanca et al., 2025)
+- **Applied as:** [Training Thresholds & Guardrails: Load Progression](#thresholds.load-progression) +10% a week, as a careful coaching rule
+
+### Workload Ratio (ACWR)
+
+**Evidence: disputed**
+
+- In team sports, an ACWR of 0.8-1.3 had a low injury risk, and 1.5 or more had a high risk. The author asks for caution in individual sports -- (Gabbett, 2016)
+- In tennis, the injury risk was 1.6 times higher above 1.3 in juniors. Above 1.5 in adults, the hazard ratio was up to 2.8. All of these studies are observational -- (Amor-Salamanca et al., 2025)
+- **Challenges:** a [trial with 482 young footballers](https://pubmed.ncbi.nlm.nih.gov/33036995/) found no benefit from ACWR planning, and a [2020 critique](https://pubmed.ncbi.nlm.nih.gov/32502973/) found no evidence for its use to reduce injuries. We read only the abstracts of these two.
+- **Applied as:** [Training Thresholds: Workload Ratio](#thresholds.acwr) 0.8-1.3, as a warning sign and never as the only reason for a decision
+
+### Too Little Training
+
+**Evidence: limited**
+
+- Athletes who are used to high loads often have fewer injuries. Fast increases are the larger problem -- (Gabbett, 2016)
+- Marathon runners with less than 30 km a week had about twice the injury risk of runners with 30-60 km (RR 2.02, 95% CI 1.26-3.24). More than 60 km showed no clear difference (RR 1.13, p = 0.80). This was one race, with data that the runners reported -- (Rasmussen et al., 2013)
+- **Applied as:** [The Training-Injury Prevention Paradox](#periodization.load-paradox) build enough base, and build it slowly
 
 ### Deload Protocols
-- Delphi consensus (34 coaches, 3 rounds): deloading is "a period of reduced training stress designed to mitigate physiological and psychological fatigue, promote recovery, and enhance preparedness." Ubiquitous in practice yet **under-researched**. Continuous challenging training without enough recovery can lead to NFOR or OTS. Tapering in strength sports: ~7 days, volume reduction while maintaining/slightly reducing intensity -- (Bell et al., 2023)
-- **Applied as:** [Training Thresholds & Guardrails: Load Progression](#thresholds.load-progression) deload volume reduction 40-50%, maintain intensity; [Periodization & Programming: Mesocycle Structure](#periodization.mesocycles)
+
+**Evidence: coaching practice**
+
+- Of 34 expert coaches, 21 finished all three rounds. All of them agreed that a deload reduces volume. Intensity can go down, or stay the same if volume drops -- (Bell et al., 2023)
+- The paper gives **no percentage** and says that there is no standard method. It is not clear if deloads are necessary -- (Bell et al., 2023)
+- Strength coaches usually deload every 4-6 weeks for about 7 days -- (Bell et al., 2023)
+- **Applied as:** [Deload Programming](#periodization.deload) 40-50% less volume with the same intensity, as our default
 
 ### Periodized Carbohydrate Restriction
-- Meta-analysis of 9 studies in trained athletes (VO2max ≥55/60 ml·kg⁻¹·min⁻¹): periodized CHO restriction showed **no overall performance effect** vs normal high-CHO training (SMD = 0.17, P = 0.29). Chronic LCHF diets impair high-intensity capacity. However, acute exercise with low glycogen does stimulate mitochondrial biogenesis -- (Gejl & Nybo, 2021)
-- **Applied as:** [Nutrition: Fueling the Work](#nutrition.fueling) train-low sessions may have adaptive value but do not replace high-CHO availability for competition and high-intensity work
+
+**Evidence: moderate for "no clear benefit"**
+
+- Nine studies of well-trained athletes found **no overall effect on performance** (SMD 0.17, 95% CI -0.15 to 0.49, p = 0.29). They took only 1-4 weeks -- (Gejl & Nybo, 2021)
+- Two studies with the "sleep low" method found times about 3% faster, but other causes are possible -- (Gejl & Nybo, 2021)
+- **Applied as:** [Periodized Nutrition](#periodization.periodized-nutrition) eat carbohydrate for hard sessions and races, and use train-low only for easy sessions
 
 ## Practical Ranges
 
-| Parameter | Evidence Range | Coach Claudio Uses | Source |
+| Parameter | What the evidence shows | Coach Claudio uses | Evidence |
 |-----------|---------------|-------------------|--------|
-| Weekly volume increase cap | <10% safe, 10-24% grey, >30% risky | [Training Thresholds & Guardrails: Load Progression](#thresholds.load-progression) +10% max | (Damsted et al., 2018) |
-| Minimum chronic load (marathon) | <30 km/wk = RR 2.02 for injury | Ensure adequate base volume | (Rasmussen et al., 2013) |
-| ACWR optimal zone | 0.8-1.3 protective; ≥1.5 danger | [Training Thresholds: Workload Ratio](#thresholds.acwr) 0.8-1.3 | (Gabbett, 2016; Amor-Salamanca, 2025) |
-| Deload design | Reduce volume, maintain intensity; ~7 days for strength taper | [Training Thresholds & Guardrails: Load Progression](#thresholds.load-progression) 40-50% vol reduction | (Bell et al., 2023) |
-| Train-low CHO | No performance benefit vs high-CHO (SMD 0.17) | Selective use only; high-CHO for competition | (Gejl & Nybo, 2021) |
+| Weekly volume increase | 10% and 24% not clearly different. More than 30% looks risky. | [+10% max](#thresholds.load-progression) | Limited |
+| ACWR | 0.8-1.3 low risk and 1.5 or more high risk, mostly in team sports | [0.8-1.3](#thresholds.acwr) as a warning sign | Disputed |
+| Base before a marathon | Below 30 km a week: RR 2.02 | [Build at least 30 km a week](#periodization.load-paradox) | Limited |
+| Deload | Less volume. No percentage in the study. | [40-50% less volume](#thresholds.load-progression) | Coaching practice |
+| Train low | No clear benefit (SMD 0.17) | [Easy sessions only](#periodization.periodized-nutrition) | Moderate |
 
 ## Sources
 
