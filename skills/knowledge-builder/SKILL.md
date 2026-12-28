@@ -70,7 +70,7 @@ Write or update `coach-knowledge/research/{topic}.md` with the format in `resear
 - Group findings by coaching claim, not by paper.
 - Give an effect size, confidence interval or concrete magnitude where there is one.
 - The "Applied as" line links to the card that the finding supports.
-- Save each paper as one file in `research/sources/`: the citation with its PMID or PMC ID, and a link. List it under Sources and in the page's `toctree`.
+- Save each paper as one file in `research/sources/`: the citation with its PMID or PMC ID, a link to the paper, and a link that downloads the PDF: `https://pmc.ncbi.nlm.nih.gov/articles/PMCNNNNNNN/pdf/`. If there is no free PDF, write "No free PDF". Then add the sections At a glance, Summary, Main findings, Limits, and What the Coach takes from it, as in `sources/pmid-37730925.md`. Write in your own words. Do not copy the abstract, because many papers do not permit it. In "Read by us", write "Full text" or "Abstract only". List it under Sources and in the page's `toctree`.
 - If a paper contradicts a card, flag it: "**Challenges:** [topic.name](#topic.name)".
 - A new evidence page needs a line in the list and `toctree` of `research/index.md`.
 
