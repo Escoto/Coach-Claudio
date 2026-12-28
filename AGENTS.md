@@ -40,13 +40,6 @@ Edit a skill only in `skills/`. If you change its name or description, change bo
 | `review-week` | Summarize and analyze the full previous week |
 | `visualize-plan` | Show the latest (or a named) weekly plan as an HTML page |
 
-Two more skills maintain the knowledge base. They are not for coaching requests:
-
-| Skill | Purpose |
-|-------|---------|
-| `research-finder` | Find research papers for a topic |
-| `knowledge-builder` | Update the knowledge files from downloaded papers |
-
 ## Training Knowledge Base
 
 The knowledge is in `coach-knowledge/`, as one Markdown card for each idea. The same files build the library website.

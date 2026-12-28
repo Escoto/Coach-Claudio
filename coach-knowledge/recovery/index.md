@@ -8,7 +8,7 @@ HRV, readiness, sleep, workload and deload signals.
 
 - [recovery-monitoring.hrv](#recovery-monitoring.hrv): How to read HRV.
 - [recovery-monitoring.readiness](#recovery-monitoring.readiness): Use readiness to control intensity.
-- [recovery-monitoring.sleep](#recovery-monitoring.sleep): Sleep needed for adaptation.
+- [recovery-monitoring.sleep](#recovery-monitoring.sleep): How to use sleep data, and what to do after short nights.
 - [recovery-monitoring.acwr](#recovery-monitoring.acwr): How to read the workload ratio.
 - [recovery-monitoring.deload-triggers](#recovery-monitoring.deload-triggers): Signals that start a deload.
 
