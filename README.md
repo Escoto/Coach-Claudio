@@ -111,8 +111,6 @@ Run this block in the same Bash window. The subshell restores your usual home on
 | `/review-week` | Full weekly summary — volume, recovery trends, execution vs plan, flags, and a primer for next week. |
 | `/visualize-plan` | Shows a saved weekly plan as an HTML page with a 7-day strip and day cards. |
 
-Two more skills maintain the [knowledge base](#knowledge-base): `/research-finder` finds research papers for a topic, and `/knowledge-builder` updates the knowledge files from them.
-
 ## Data Sources
 
 Coach Claudio works with whatever data you have:
@@ -135,7 +133,7 @@ Coach-Claudio/
     training/ recovery/ nutrition/ injury/   # Shelves: index, topic pages, cards/
     research/            # Evidence and papers
     conf.py              # Settings for the library website
-  skills/                # Coaching and research skills, shared by every agent
+  skills/                # Coaching skills, shared by every agent
   .claude/skills/        # Pointer files so Claude Code finds the skills
   .agents/skills/        # Pointer files so Codex finds the skills
   templates/             # Output format references and CSV guide
