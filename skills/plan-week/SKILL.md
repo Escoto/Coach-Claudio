@@ -32,7 +32,7 @@ Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to
 - [ ] All `periodization.*` cards — structure, progression, sequencing
 - [ ] `intensity-zones.polarized-model`, for endurance and hybrid athletes
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.deload-triggers`
-- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For a hybrid athlete, read all three topics
+- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For strength work, also the `strength-goals.*` card of the goal and the `strength-sets.*` cards. For a hybrid athlete, read all three topics
 - [ ] The nutrition or injury shelf, if the athlete mentions food, an event or pain
 
 ## Data Gathering

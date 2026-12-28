@@ -20,7 +20,7 @@ Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to
 - [ ] `thresholds.session-analysis`, `thresholds.recovery-times`, `thresholds.readiness`
 - [ ] The analysis cards for the session: `strength.session-analysis`, or `intensity-zones.session-analysis` and `intensity-zones.cardiac-drift`
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.sleep`
-- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For a hybrid athlete, read all three topics
+- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For strength work, also the `strength-goals.*` card of the goal and the `strength-sets.*` cards. For a hybrid athlete, read all three topics
 
 ## Pre-Requirements
 

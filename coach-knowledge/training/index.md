@@ -41,6 +41,23 @@ Load, periodization, strength, endurance and how to combine them.
 - [strength.effort](#strength.effort): How to use reps in reserve (RIR).
 - [strength.session-analysis](#strength.session-analysis): What to check in a strength session.
 
+### Goals: Muscle, Strength, Power
+
+[Open the page](strength-goals.md)
+
+- [strength-goals.muscle](#strength-goals.muscle): How to train for muscle growth.
+- [strength-goals.strength](#strength-goals.strength): How to train for maximum strength.
+- [strength-goals.power](#strength-goals.power): How to train for power, jumps and fast force.
+
+### Reps, Load, Tempo & Rest
+
+[Open the page](strength-sets.md)
+
+- [strength-sets.reps-and-load](#strength-sets.reps-and-load): When to use low, moderate or high reps.
+- [strength-sets.weekly-sets](#strength-sets.weekly-sets): How many sets a week for each muscle or lift.
+- [strength-sets.tempo](#strength-sets.tempo): When to lift or lower fast or slowly.
+- [strength-sets.rest](#strength-sets.rest): How long to rest between sets.
+
 ## Endurance Training
 
 ### Endurance Basics
@@ -80,6 +97,8 @@ periodization
 :caption: Strength Training
 
 strength
+strength-goals
+strength-sets
 ```
 
 ```{toctree}
