@@ -47,7 +47,7 @@ The knowledge is in `coach-knowledge/`, as one Markdown card for each idea. The 
 | Shelf | Contains |
 |---|---|
 | [`safety.md`](coach-knowledge/safety.md) | Signs that stop a session |
-| [`training/`](coach-knowledge/training/index.md) | Thresholds, periodization, intensity zones, sport guidance |
+| [`training/`](coach-knowledge/training/index.md) | Thresholds, periodization, strength, endurance and hybrid training |
 | [`recovery/`](coach-knowledge/recovery/index.md) | HRV, readiness, sleep, ACWR, deload triggers |
 | [`nutrition/`](coach-knowledge/nutrition/index.md) | Fueling, event nutrition, weight management |
 | [`injury/`](coach-knowledge/injury/index.md) | Load safety, yellow flags |

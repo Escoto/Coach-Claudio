@@ -9,5 +9,5 @@ also: 80/20, polarized
 ## Intensity Distribution
 
 - **Endurance athletes:** 80/20 polarized — 80% below VT1/Z2, 20% above VT2/threshold. The middle zone (tempo/Z3) is used sparingly and with specific purpose (e.g., race-pace practice, lactate clearance work). See [Intensity Zones & Distribution](/training/intensity-zones.md).
-- **Strength athletes:** RPE-based autoregulation. Programmed intensity (% of 1RM or RPE target) with built-in adjustment based on daily readiness. Build phase RPE 7-8; test/peak RPE 9-10 only.
-- **Hybrid athletes:** Prioritize the limiting factor. If aerobic base is weak, endurance volume takes priority. If strength is the limiter, protect strength sessions. See [Sport-Specific Adaptations](/training/sport-adaptations.md).
+- **Strength athletes:** RIR-based autoregulation. Programmed intensity (% of 1RM or RIR target) with built-in adjustment based on daily readiness. Build phase RIR 2-3; test/peak RIR 0-1 only. See [Effort in Strength Training](#strength.effort).
+- **Hybrid athletes:** Prioritize the limiting factor. If aerobic base is weak, endurance volume takes priority. If strength is the limiter, protect strength sessions. See [Strength and Endurance Together](/training/hybrid.md).

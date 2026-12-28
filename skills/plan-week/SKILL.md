@@ -30,9 +30,9 @@ Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to
 - [ ] `safety.red-flags`
 - [ ] All `thresholds.*` cards — numerical guardrails
 - [ ] All `periodization.*` cards — structure, progression, sequencing
-- [ ] `intensity-zones.polarized-model`, `intensity-zones.rpe-scale`
+- [ ] `intensity-zones.polarized-model`, for endurance and hybrid athletes
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.deload-triggers`
-- [ ] The `sport-adaptations.*` card for the athlete's sport
+- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For a hybrid athlete, read all three topics
 - [ ] The nutrition or injury shelf, if the athlete mentions food, an event or pain
 
 ## Data Gathering
@@ -64,7 +64,7 @@ Apply the progression rules from the `periodization.progressive-overload` and `t
 - Respect injury flags from the weekly log. If a body part was flagged, reduce load on it or substitute.
 
 ### 3. Session Distribution
-Apply sport-specific guidance from the `sport-adaptations.*` card and session sequencing from `periodization.session-sequencing`. Allocate based on athlete's sport, available days, and training phase:
+Apply sport-specific guidance from the `strength.*`, `endurance.*` or `hybrid.*` cards and session sequencing from `periodization.session-sequencing`. Allocate based on athlete's sport, available days, and training phase:
 
 **Endurance athletes:** 1-2 key sessions max, remaining Z2 volume, 1-2 rest days, 1-2 complementary strength sessions.
 
@@ -76,7 +76,7 @@ Apply sport-specific guidance from the `sport-adaptations.*` card and session se
 Apply readiness bands from `thresholds.readiness` and gate logic from `periodization.readiness-gates`. Every session gets a gate:
 - **Key/hard sessions:** "Gate: if morning readiness < 60 (or subjective energy < 3/5), replace with [specific easy alternative]."
 - **Easy/moderate sessions:** "Gate: if readiness < 40, take a full rest day."
-- **Strength sessions:** "Gate: if readiness < 50, reduce working sets by 30% and keep RPE < 7."
+- **Strength sessions:** "Gate: if readiness < 50, reduce working sets by 30% and stay above RIR 3."
 
 The alternative must be specific — not "take it easy" but "30 min Z1 spin" or "20 min easy walk."
 
@@ -100,7 +100,7 @@ Preview the full plan with ISO dates. Ask for approval before saving or replacin
 
 ### Expectations
 - Gate: [readiness gate with specific alternative]
-- [Intensity targets: HR zones, power/pace targets, RPE, rep ranges — whatever is sport-appropriate]
+- [Intensity targets: HR zones, power/pace targets, RPE, RIR, rep ranges — whatever is sport-appropriate]
 - [Any warnings or constraints]
 
 ### Details
@@ -121,7 +121,7 @@ Repeat for each day Monday through Sunday.
 
 **Endurance sessions:** prescribe in HR zones, power zones (% FTP), or pace zones. Include warmup and cooldown. Specify cadence targets if relevant.
 
-**Strength sessions:** prescribe exercise, sets x reps, load guidance (RPE or % 1RM), rest periods. Group as supersets or circuits if appropriate.
+**Strength sessions:** prescribe exercise, sets x reps, load guidance (RIR or % 1RM), rest periods. Group as supersets or circuits if appropriate.
 
 **Interval sessions:** use the block format:
 ```
@@ -140,4 +140,4 @@ TOTAL: 57 min
 - Do NOT analyze past training in detail. That is `/review-week` and `/review-session`.
 - Do NOT modify the reviews.
 - If the athlete profile or weekly log raises questions (unclear injury status, ambiguous goals), ask before prescribing. Do not guess.
-- If you lack data to make a confident prescription (e.g., no FTP, no race times, no 1RM), prescribe by RPE and explain what benchmark test the athlete should do to enable more precise programming.
+- If you lack data to make a confident prescription (e.g., no FTP, no race times, no 1RM), prescribe by RPE (RIR for strength) and explain what benchmark test the athlete should do to enable more precise programming.

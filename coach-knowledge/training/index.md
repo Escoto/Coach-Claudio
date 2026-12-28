@@ -1,8 +1,10 @@
 # Training
 
-Load, periodization, intensity and sport guidance.
+Load, periodization, strength, endurance and how to combine them.
 
-## Training Thresholds & Guardrails
+## General Training
+
+### Training Thresholds & Guardrails
 
 [Open the page](thresholds.md)
 
@@ -15,7 +17,7 @@ Load, periodization, intensity and sport guidance.
 - [thresholds.session-analysis](#thresholds.session-analysis): Values that flag a problem in a session review.
 - [thresholds.recovery-times](#thresholds.recovery-times): Recovery window for each type of session.
 
-## Periodization & Programming
+### Periodization & Programming
 
 [Open the page](periodization.md)
 
@@ -29,29 +31,70 @@ Load, periodization, intensity and sport guidance.
 - [periodization.readiness-gates](#periodization.readiness-gates): The easy alternative for each planned session.
 - [periodization.post-spike](#periodization.post-spike): Return to training after a race or a load spike.
 
-## Intensity Zones & Distribution
+## Strength Training
+
+### Strength Basics
+
+[Open the page](strength.md)
+
+- [strength.basics](#strength.basics): Guidance for strength athletes.
+- [strength.effort](#strength.effort): How to use reps in reserve (RIR).
+- [strength.session-analysis](#strength.session-analysis): What to check in a strength session.
+
+## Endurance Training
+
+### Endurance Basics
+
+[Open the page](endurance.md)
+
+- [endurance.basics](#endurance.basics): Guidance for endurance athletes.
+
+### Intensity Zones & Distribution
 
 [Open the page](intensity-zones.md)
 
 - [intensity-zones.polarized-model](#intensity-zones.polarized-model): Most work easy, a small part hard.
-- [intensity-zones.rpe-scale](#intensity-zones.rpe-scale): The meaning of RPE 7 to 10.
 - [intensity-zones.cardiac-drift](#intensity-zones.cardiac-drift): Heart rate that rises at constant effort.
-- [intensity-zones.session-analysis](#intensity-zones.session-analysis): What to check for each type of session.
+- [intensity-zones.session-analysis](#intensity-zones.session-analysis): What to check in an endurance or interval session.
 
-## Sport-Specific Adaptations
+## Hybrid Training
 
-[Open the page](sport-adaptations.md)
+### Strength and Endurance Together
 
-- [sport-adaptations.endurance](#sport-adaptations.endurance): Guidance for endurance athletes.
-- [sport-adaptations.strength](#sport-adaptations.strength): Guidance for strength athletes.
-- [sport-adaptations.hybrid](#sport-adaptations.hybrid): Guidance for hybrid athletes.
+[Open the page](hybrid.md)
+
+- [hybrid.basics](#hybrid.basics): Guidance for hybrid athletes.
 
 ```{toctree}
 :maxdepth: 1
 :hidden:
+:caption: General Training
 
 thresholds
 periodization
+```
+
+```{toctree}
+:maxdepth: 1
+:hidden:
+:caption: Strength Training
+
+strength
+```
+
+```{toctree}
+:maxdepth: 1
+:hidden:
+:caption: Endurance Training
+
+endurance
 intensity-zones
-sport-adaptations
+```
+
+```{toctree}
+:maxdepth: 1
+:hidden:
+:caption: Hybrid Training
+
+hybrid
 ```
