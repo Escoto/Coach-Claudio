@@ -1,11 +1,11 @@
 ---
-id: sport-adaptations.endurance
+id: endurance.basics
 summary: Guidance for endurance athletes.
 also: running, cycling, swimming, triathlon, brick
 ---
 <!-- card -->
 
-(sport-adaptations.endurance)=
+(endurance.basics)=
 ## Endurance Athletes (Runners, Cyclists, Triathletes, Swimmers)
 
 - Aerobic base is the foundation. Z2 volume is never wasted. See [Intensity Zones & Distribution: Polarized Training Model (Endurance)](#intensity-zones.polarized-model).

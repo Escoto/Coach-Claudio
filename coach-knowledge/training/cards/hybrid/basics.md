@@ -1,11 +1,11 @@
 ---
-id: sport-adaptations.hybrid
+id: hybrid.basics
 summary: Guidance for hybrid athletes.
 also: crossfit, lift and run, interference
 ---
 <!-- card -->
 
-(sport-adaptations.hybrid)=
+(hybrid.basics)=
 ## Hybrid Athletes (CrossFit, OCR, Triathlon + Strength)
 
 - Interference effect is real. Concurrent endurance and strength training requires careful session ordering and recovery management.

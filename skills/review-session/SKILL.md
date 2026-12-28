@@ -18,9 +18,9 @@ The athlete asks to review a specific session. Default to the most recent activi
 Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to search for more.
 - [ ] `safety.red-flags`, `injury-prevention.yellow-flags`
 - [ ] `thresholds.session-analysis`, `thresholds.recovery-times`, `thresholds.readiness`
-- [ ] `intensity-zones.cardiac-drift`, `intensity-zones.session-analysis`
+- [ ] The analysis cards for the session: `strength.session-analysis`, or `intensity-zones.session-analysis` and `intensity-zones.cardiac-drift`
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.sleep`
-- [ ] The `sport-adaptations.*` card for the athlete's sport
+- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For a hybrid athlete, read all three topics
 
 ## Pre-Requirements
 
@@ -55,7 +55,7 @@ Work with whatever the athlete provides — even a verbal description like "I ra
 ### 2. Intensity Analysis (sport-appropriate)
 Apply the analysis that fits the session type:
 - **Endurance (run/bike/swim):** HR zone distribution, pace/power relative to thresholds, cardiac drift (HR rising at constant effort = fatigue/heat/dehydration).
-- **Strength:** Volume (sets x reps), load relative to benchmarks, RPE accuracy.
+- **Strength:** Volume (sets x reps), load relative to benchmarks, RIR accuracy.
 - **Interval sessions:** Work/rest ratio execution, power/pace consistency across intervals, fade pattern (did later intervals drop off significantly?).
 
 ### 3. Flags

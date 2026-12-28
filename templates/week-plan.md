@@ -14,11 +14,11 @@
 
 ### Expectations
 - **Gate:** If morning readiness < [X], do [alternative] instead.
-- [Actionable intensity/HR/power/RPE targets or constraints.]
+- [Actionable intensity/HR/power/RPE/RIR targets or constraints.]
 
 ### Details
 ```
-[Interval structure, sets/reps, watts, HR zones, or RPE — only if specific prescription is needed.]
+[Interval structure, sets/reps, watts, HR zones, RPE or RIR — only if specific prescription is needed.]
 ```
 
 ---

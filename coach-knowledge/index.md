@@ -5,7 +5,7 @@ The training knowledge that Coach Claudio uses. One card holds one idea.
 - [Safety](safety.md)\
   Signs that stop a session.
 - [Training](training/index.md)\
-  Load, periodization, intensity and sport guidance.
+  Load, periodization, strength, endurance and how to combine them.
 - [Recovery](recovery/index.md)\
   HRV, readiness, sleep, workload and deload signals.
 - [Nutrition](nutrition/index.md)\
