@@ -2,7 +2,7 @@
 project = "Coach Claudio"
 author = "Coach Claudio"
 
-extensions = ["myst_parser"]
+extensions = ["myst_parser", "sphinx_sitemap", "sphinxext.opengraph"]
 
 # Cards are shown inside their topic pages, so Sphinx does not build them alone.
 exclude_patterns = ["_build", "*/cards", "research/template.md"]
@@ -39,3 +39,12 @@ html_theme_options["logo"] = {
 html_context["default_mode"] = "light"
 html_theme_options["navbar_end"] = ["navbar-icon-links"]
 html_js_files = ["force-light.js"]
+
+# Search engines and link previews. A page without its own description in
+# its header gets one from its first text.
+html_baseurl = "https://coach-claudio.com/"
+ogp_site_url = html_baseurl
+html_extra_path = ["robots.txt"]
+# Without this, the sitemap adds "en/" to each address, and those pages do not exist.
+sitemap_url_scheme = "{link}"
+sitemap_excludes = ["search.html", "genindex.html"]

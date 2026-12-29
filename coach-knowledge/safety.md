@@ -2,6 +2,10 @@
 id: safety.red-flags
 summary: Signs that stop a session. Read before any advice about pain or hard training.
 also: sharp pain, numb, tingling, weakness, limping, hurts, injury
+myst:
+  html_meta:
+    description: &text "The warning signs that mean you must stop a training session, such as sharp pain, numbness, and pain that changes how you move."
+og:description: *text
 ---
 (safety.red-flags)=
 # Red Flags — Stop the Session Immediately

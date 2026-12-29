@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to read HRV, readiness, sleep data and the acute to chronic workload ratio (ACWR), and when to start a deload."
+og:description: *text
+---
 # Recovery Monitoring
 
 ```{include} cards/recovery-monitoring/hrv.md

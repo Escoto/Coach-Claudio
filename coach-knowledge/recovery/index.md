@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to use HRV, readiness, sleep, workload and deload signals to manage recovery from training."
+og:description: *text
+---
 # Recovery
 
 HRV, readiness, sleep, workload and deload signals.

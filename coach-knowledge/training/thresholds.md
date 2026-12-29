@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "The numbers that guide training: weekly load limits, ACWR zones, readiness, sleep and HRV limits, recovery times and nutrition targets."
+og:description: *text
+---
 # Training Thresholds & Guardrails
 
 All numerical thresholds used by Coach Claudio for programming, recovery, and safety decisions. This is the canonical source — other knowledge files link here rather than duplicating values.

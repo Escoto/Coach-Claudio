@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to split easy and hard endurance training, read cardiac drift, and check an endurance or interval session."
+og:description: *text
+---
 # Intensity Zones & Distribution
 
 ```{include} cards/intensity-zones/polarized-model.md

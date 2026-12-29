@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to choose reps, load, weekly sets, lifting tempo and rest between sets for strength training."
+og:description: *text
+---
 # Reps, Load, Tempo & Rest
 
 ```{include} cards/strength-sets/reps-and-load.md
