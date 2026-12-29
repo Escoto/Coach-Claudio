@@ -12,19 +12,17 @@ html_title = "Coach Claudio"
 html_theme_options = {
     "navbar_align": "left",
     "show_toc_level": 1,
-    "use_edit_page_button": True,
     "icon_links": [{
         "name": "GitHub",
         "url": "https://github.com/Escoto/Coach-Claudio",
         "icon": "fa-brands fa-github",
     }],
 }
-html_context = {
-    "github_user": "Escoto",
-    "github_repo": "Coach-Claudio",
-    "github_version": "main",
-    "doc_path": "coach-knowledge",
-}
+html_context = {}
+
+# No "Show Source" link, and no raw Markdown files on the website.
+html_show_sourcelink = False
+html_copy_source = False
 
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
