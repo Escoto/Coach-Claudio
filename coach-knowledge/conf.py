@@ -20,6 +20,10 @@ html_theme_options = {
 }
 html_context = {}
 
+# No "Show Source" link, and no raw Markdown files on the website.
+html_show_sourcelink = False
+html_copy_source = False
+
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 html_theme_options["logo"] = {
