@@ -15,11 +15,11 @@ RIR means reps in reserve: how many more reps the athlete could do at the end of
 |-----|-----|-------------|-------------|
 | 3 | 7 | Could do 3 more reps | Standard working sets in build phase |
 | 2 | 8 | Could do 2 more reps | Hard working sets in build phase |
-| 1 | 9 | Could do 1 more rep | Peak/test phase only |
-| 0 | 10 | Maximum effort | Testing or competition only |
+| 1 | 9 | Could do 1 more rep | Testing, peaking, or a last safe set for growth |
+| 0 | 10 | Maximum effort | Testing, competition, or a last safe set for growth |
 
 - RIR-based autoregulation: programmed intensity (% of 1RM or RIR target) with built-in adjustment based on daily readiness.
-- Build phase default: RIR 2-3. RIR 0-1 is reserved for testing or peaking. These limits are careful coaching rules. See [Training Thresholds: Intensity Distribution](#thresholds.intensity-distribution).
+- Build phase default: RIR 2-3. RIR 0-1 is for testing or peaking. For muscle growth, an experienced lifter can also use it in the last set of a safe machine or single-joint exercise. Beginners do not need it. These limits are careful coaching rules. See [Training Thresholds: Intensity Distribution](#thresholds.intensity-distribution).
 
 **What the research says**
 - **For strength,** closeness to failure makes almost no difference.

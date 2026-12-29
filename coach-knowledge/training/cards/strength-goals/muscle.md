@@ -15,7 +15,7 @@ sources: pmid-41843416, pmid-33433148, pmid-33671664, pmid-35291645, pmid-413430
 |---|---|---|
 | Reps | 6-15 | Lower or higher, if the sets are hard. See [Reps and Load](#strength-sets.reps-and-load) |
 | Weekly sets | See [Training Thresholds: Intensity Distribution](#thresholds.intensity-distribution) | Fewer for a beginner or a busy athlete. See [Weekly Sets](#strength-sets.weekly-sets) |
-| Effort | RIR 2-3 | See [Effort in Strength Training](#strength.effort) |
+| Effort | RIR 2-3 | RIR 0-1 in the last set of a safe exercise, for experienced lifters. See [Effort in Strength Training](#strength.effort) |
 | Rest | More than 1 minute | Shorter if time is short. See [Rest Between Sets](#strength-sets.rest) |
 | Tempo | Controlled down, faster up | See [Tempo](#strength-sets.tempo) |
 

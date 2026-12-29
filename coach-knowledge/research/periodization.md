@@ -14,7 +14,6 @@ We read all seven papers in full. Each paper has its own page with a summary, th
 - In a trial with novice runners, plans that grew by 10% and by 24% a week had no clear difference in injuries (HR 0.8, 95% CI 0.6-1.3) -- (Damsted et al., 2018)
 - A review of 30 studies found **conflicting results** for training volume and injury. It could not say which training errors cause injuries -- (Nielsen et al., 2012)
 - The advice to stay below 10% comes from rugby league. Increases of 15% or more had an injury risk of 21-49%, but these data were not published -- (Gabbett, 2016)
-- One tennis study limited the increase to 15% a week and had 21% fewer injuries -- (Amor-Salamanca et al., 2025)
 - **Applied as:** [Training Thresholds & Guardrails: Load Progression](#thresholds.load-progression) +10% a week, as a careful coaching rule
 
 ### Workload Ratio (ACWR)
@@ -22,7 +21,7 @@ We read all seven papers in full. Each paper has its own page with a summary, th
 **Evidence: disputed**
 
 - In team sports, an ACWR of 0.8-1.3 had a low injury risk, and 1.5 or more had a high risk. The author asks for caution in individual sports -- (Gabbett, 2016)
-- In tennis, the injury risk was 1.6 times higher above 1.3 in juniors. Above 1.5 in adults, the hazard ratio was up to 2.8. All of these studies are observational -- (Amor-Salamanca et al., 2025)
+- In junior tennis players, the injury risk was 1.6 times higher above 1.3. This comes from observational data -- (Amor-Salamanca et al., 2025)
 - **Challenges:** a [trial with 482 young footballers](https://pubmed.ncbi.nlm.nih.gov/33036995/) found no benefit from ACWR planning, and a [2020 critique](https://pubmed.ncbi.nlm.nih.gov/32502973/) found no evidence for its use to reduce injuries. We read only the abstracts of these two.
 - **Applied as:** [Training Thresholds: Workload Ratio](#thresholds.acwr) 0.8-1.3, as a warning sign and never as the only reason for a decision
 

@@ -46,7 +46,7 @@ This page covers the choices inside a set. Training frequency, exercise choice, 
 - **Challenges:** true failure did not build clearly more muscle than an earlier stop (0.12, 95% CI -0.13 to 0.37) -- (Refalo et al., 2023)
 - The American College of Sports Medicine suggests about 2-3 RIR, but says that the evidence cannot set an exact target -- (Currier et al., 2026)
 - **Not supported:** no paper shows that RIR 0-1 must be kept only for testing.
-- **Applied as:** [Training Thresholds: Intensity Distribution](#thresholds.intensity-distribution) RIR 2-3 in build phases
+- **Applied as:** [Training Thresholds: Intensity Distribution](#thresholds.intensity-distribution) RIR 2-3 for most sets. RIR 0-1 for testing, peaking, or the last safe set of an experienced lifter who wants growth
 
 ### How Well People Judge Their RIR
 
@@ -83,7 +83,7 @@ This page covers the choices inside a set. Training frequency, exercise choice, 
 | Load for strength | 80% of 1RM or more | [3-6 reps](#thresholds.intensity-distribution) | Moderate |
 | Load for growth | From about 30% of 1RM, if the sets are hard | [Free choice, mostly 6-15 reps](#strength-sets.reps-and-load) | Moderate |
 | Weekly sets for growth | From about 4, with less extra gain for each set | [10-20](#thresholds.intensity-distribution) | Moderate for the direction |
-| Effort | Close to failure helps growth a little. It is not needed for strength. | [RIR 2-3](#thresholds.intensity-distribution) | Disputed |
+| Effort | Close to failure helps growth a little. It is not needed for strength. | [RIR 2-3 for most sets](#thresholds.intensity-distribution) | Disputed |
 | Tempo | Small or no difference, except for power and jumps | [Controlled down, fast up](#strength-sets.tempo) | Limited |
 | Rest | Over 60 seconds is slightly better for growth | [By goal](#strength-sets.rest) | Limited |
 
