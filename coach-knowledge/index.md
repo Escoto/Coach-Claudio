@@ -21,6 +21,23 @@ The training knowledge that Coach Claudio uses. One card holds one idea.
 - [Research](research/index.md)\
   The evidence behind the advice.
 
+## Where Our Papers Come From
+
+We search for papers in [PubMed](https://pubmed.ncbi.nlm.nih.gov/), the catalogue of the US National Library of Medicine. Then we read the full papers. We got them from these open archives:
+
+| Archive | What it is |
+|---|---|
+| [PubMed Central (PMC)](https://pmc.ncbi.nlm.nih.gov/) | The free full-text archive of the US National Library of Medicine. Most of our papers come from here. |
+| [SportRxiv](https://sportrxiv.org/) | Early versions (preprints) of sport and exercise studies |
+| [OSF](https://osf.io/) | An open platform for research, with preprints |
+| [HAL](https://hal.science/) | The open archive of French research |
+| [Norwegian Research Information Repository (NVA)](https://nva.sikt.no/) | The national archive of Norwegian research |
+| [University of Groningen](https://research.rug.nl/) | The research archive of the university, in the Netherlands |
+| [University of Granada (DIGIBUG)](https://digibug.ugr.es/) | The research archive of the university, in Spain |
+| [University of Jyväskylä (JYX)](https://jyx.jyu.fi/) | The research archive of the university, in Finland |
+
+We thank the authors and the archives that make this research free to read. They do not review or endorse this library. Each paper has its own page with a link to the original, under [Research](research/index.md).
+
 ```{toctree}
 :maxdepth: 1
 :hidden:

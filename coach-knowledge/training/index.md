@@ -36,6 +36,7 @@ Load, periodization, strength, endurance and how to combine them.
 - [periodization.session-sequencing](#periodization.session-sequencing): The order of sessions in a day and a week.
 - [periodization.readiness-gates](#periodization.readiness-gates): The easy alternative for each planned session.
 - [periodization.post-spike](#periodization.post-spike): Return to training after a race or a load spike.
+- [periodization.return-after-break](#periodization.return-after-break): How to start again after a break, and how to read the numbers in the first weeks.
 
 ## Strength Training
 
