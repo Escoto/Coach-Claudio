@@ -2,7 +2,7 @@
 id: periodization.return-after-break
 summary: How to start again after a break, and how to read the numbers in the first weeks.
 also: comeback, coming back, time off, vacation, holiday, detraining, low base, start again, restart, lost fitness
-sources: pmid-40623829, pmid-34052983, pmid-36017396, pmid-40010359, pmid-37418449, pmid-39364857, pmid-30991013, pmid-10966148, pmid-29746505
+sources: pmid-40623829, pmid-34052983, pmid-36017396, pmid-40010359, pmid-37418449, pmid-39364857, pmid-30991013, pmid-10966148, pmid-10999420, pmid-29746505
 ---
 <!-- card -->
 
@@ -17,9 +17,10 @@ For an athlete who comes back after two weeks or more with little or no training
 |---|---|
 | About 2 weeks | Normal strength can feel fine. Fast strength and the strength to brake a movement can be lower. |
 | Up to 30 days | VO2max is about 4% lower on average. Highly trained athletes can lose more. |
-| More than 30 days | VO2max is about 9% lower on average |
+| More than 30 days | VO2max is about 9% lower on average. Highly trained athletes can lose 6-20%. |
 | 5 weeks without swimming | Sprint swimmers were 1-4% slower over 50 m |
 | 10 weeks without the gym | Beginners lost about 5% in the leg press, and more muscle size than strength |
+| 8-12 weeks without the gym | Strength athletes lost 7-12% of their strength |
 
 These are averages from small studies. One athlete can lose much more or less.
 
@@ -43,8 +44,13 @@ After a break, the workload ratio (ACWR) goes up fast, because the usual load is
 - **Time until fitness is back:** after 2 weeks off, soccer players needed about 2 weeks for their endurance. For long breaks, we have no good study.
 - **Targets:** use new paces, power and weights. Test again, or start clearly below the old numbers.
 - **Sprints, jumps, downhill and heavy lowering:** add them slowly, also after only 2 weeks and also if normal lifts feel fine.
-- **Gym:** strength often returns fast. In one study with beginners, 5 weeks were enough after 10 weeks off. For experienced lifters, we do not know.
+- **Gym:** strength often returns fast. In one study with beginners, 5 weeks were enough after 10 weeks off. For experienced lifters, we do not know how fast it returns.
 
-**During a planned break,** some training is probably better than none. Soccer players who kept 3 hard sessions a week showed no clear loss in 2 weeks.
+**During a planned break**
+
+- **Keep the intensity and cut the volume.** The volume can go down by 60-90%.
+- **Keep most training days.** Athletes should cut them by at most 20-30%, and less trained people by up to 50%.
+- **What to expect:** this holds many adaptations for about 4 weeks. Race performance can still go down. For longer breaks, we do not know how little is enough.
+- **Another sport can help.** Trained athletes need one that is similar to their own. For less trained people, a different one can also work.
 
 **What we don't know:** only one small study that we use follows a group through the weeks after a break. No study tests a plan for the return, or shows how to come back from a long break. The actions and the build-up are mostly coaching judgement. For the studies, see [Return After a Break: Research Evidence](/research/return-after-break.md).

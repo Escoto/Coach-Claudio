@@ -2,7 +2,7 @@
 id: periodization.deload
 summary: How and when to deload or taper.
 also: easy week, taper
-sources: pmid-37730925
+sources: pmid-37730925, pmid-10999420
 ---
 <!-- card -->
 
@@ -13,7 +13,7 @@ Deloading is a period of reduced training stress designed to dissipate accumulat
 
 ### Volume and Intensity
 - **Reduce volume by 40-50%** with fewer sets, reps, days or kilometres. All expert coaches in our source reduce volume, but they give no percentage. The 40-50% is our own coaching number.
-- **Our default is to keep the intensity.** This keeps the training signal while fatigue goes down. Coaches also accept lower intensity, and no study shows that one way is better. Reduce intensity too if the athlete is very tired, has sore joints, or needs a mental break.
+- **Our default is to keep the intensity.** This keeps the training signal while fatigue goes down. Coaches also accept lower intensity, and no study shows that one way is better for a deload. Studies of reduced training point the same way as our default: fitness holds well when the volume goes down and the intensity stays. Reduce intensity too if the athlete is very tired, has sore joints, or needs a mental break.
 - For strength athletes: reduce working sets by ~50% and keep loads at or near training weights. If you also reduce effort, use lighter loads or stop further from failure (more reps in reserve).
 - For endurance athletes: cut total duration/distance by 40-50%, keep key sessions (e.g., one threshold session) but shorten them.
 
