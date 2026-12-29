@@ -28,7 +28,7 @@ We read all seven papers in full. Each paper has its own page with a summary, th
 
 - In team sports, an ACWR of 0.8-1.3 had a low injury risk, and 1.5 or more had a high risk. The author asks for caution in individual sports -- (Gabbett, 2016)
 - In junior tennis players, the injury risk was 1.6 times higher above 1.3. This comes from observational data -- (Amor-Salamanca et al., 2025)
-- **Challenges:** a [trial with 482 young footballers](https://pubmed.ncbi.nlm.nih.gov/33036995/) found no benefit from ACWR planning, and a [2020 critique](https://pubmed.ncbi.nlm.nih.gov/32502973/) found no evidence for its use to reduce injuries. We read only the abstracts of these two.
+- **Challenges:** a [trial with 482 young footballers](https://pubmed.ncbi.nlm.nih.gov/33036995/) found no benefit from ACWR planning, and a [2020 critique](https://pubmed.ncbi.nlm.nih.gov/32502973/) found no evidence for its use to reduce injuries. We read only the abstracts of these two. In [two studies of runners](/research/return-after-break.md), high values did not go with more injuries.
 - **Applied as:** [Training Thresholds: Workload Ratio](#thresholds.acwr) 0.8-1.3, as a warning sign and never as the only reason for a decision
 
 ### Too Little Training

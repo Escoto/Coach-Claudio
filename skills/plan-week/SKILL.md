@@ -61,6 +61,7 @@ Apply the progression rules from the `periodization.progressive-overload` and `t
 - Max +10% weekly volume vs. previous executed week.
 - No "catch-up" after bad weeks. Maintain or reduce.
 - Post-deload: resume at volume of last full training week.
+- Previous week was zero: ask the athlete where to start, and decide from their background. After a break of two weeks or more, follow the `periodization.return-after-break` card.
 - Respect injury flags from the weekly log. If a body part was flagged, reduce load on it or substitute.
 
 ### 3. Session Distribution

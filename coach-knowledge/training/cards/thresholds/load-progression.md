@@ -2,7 +2,7 @@
 id: thresholds.load-progression
 summary: Limits for weekly volume, mesocycles and deloads.
 also: ramp up, more km, deload size
-sources: pmid-30534459, pmid-37730925, pmid-26758673, pmc-12568103
+sources: pmid-30534459, pmid-37730925, pmid-26758673, pmc-12568103, pmid-40623829
 ---
 <!-- card -->
 
@@ -11,7 +11,8 @@ sources: pmid-30534459, pmid-37730925, pmid-26758673, pmc-12568103
 
 | Rule | Value | Context |
 |------|-------|---------|
-| Max weekly volume increase | +10% | Duration or distance over previous week |
+| Max weekly volume increase | +10% | Duration or distance over previous week. If the previous week was zero, ask the athlete where to start, and decide from their background. |
+| Longest run | +10% | At most, over the longest run of the last 30 days. Runners only. |
 | Mesocycle structure (standard) | 3:1 | 3 weeks build, 1 week deload |
 | Mesocycle structure (advanced) | 4:1 | 4 weeks build, 1 week deload |
 | Deload volume reduction | 40-50% | Reduce volume. Default: maintain intensity |
