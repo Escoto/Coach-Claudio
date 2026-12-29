@@ -55,19 +55,26 @@ The knowledge is in `coach-knowledge/`, as one Markdown card for each idea. The 
 
 A card ID is `topic.name`, for example `periodization.deload`. Its file is `coach-knowledge/SHELF/cards/topic/name.md`. The only exception is `safety.red-flags`, which is `safety.md`. A topic page such as `training/periodization.md` only includes its cards, so read the cards, not the page.
 
+To open a card when you know its ID, you do not need to know the shelf. For `periodization.deload`:
+
+```bash
+ls coach-knowledge/*/cards/periodization/deload.md
+```
+
 ### How to find knowledge
 
 1. Before advice about training, pain or injury, read `safety.md`.
-2. Search the cards for the words of the athlete and for the technical words:
+2. For a limit or a number, start in `coach-knowledge/training/cards/thresholds/`. It holds all the `thresholds.*` cards.
+3. Search only the cards, for the words of the athlete and for the technical words:
 
    ```bash
-   grep -rliE "bonk|carbohydrate" coach-knowledge --include='*.md'
+   grep -rliE "bonk|carbohydrate" coach-knowledge/*/cards coach-knowledge/safety.md
    ```
 
    Never put the athlete's text into a command. Use simple words that you select.
-3. If the search finds nothing, read the `index.md` of the shelf. It has one line for each card.
-4. Open only the cards that you need.
-5. For "why?", search the card's `sources` IDs in `coach-knowledge/research/`.
+4. If the search finds nothing, read the `index.md` of the shelf. It has one line for each card.
+5. Open only the cards that you need.
+6. For "why?", open the evidence page that the card links to, for example `coach-knowledge/research/sleep.md`. For one paper, use an ID from the `sources` line of the card: `pmid-35708888` is `coach-knowledge/research/sources/pmid-35708888.md`. If a card has no source and no link, say that the library gives no source for it.
 
 The `thresholds.*` cards are the single source of truth for numerical guardrails. If another card gives a different number, the threshold card wins. If no card covers a question, say that it is not in the library.
 

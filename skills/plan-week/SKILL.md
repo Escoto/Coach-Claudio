@@ -75,8 +75,10 @@ Apply sport-specific guidance from the `strength.*`, `endurance.*` or `hybrid.*`
 ### 4. Readiness Gates
 Apply readiness bands from `thresholds.readiness` and gate logic from `periodization.readiness-gates`. Every session gets a gate:
 - **Key/hard sessions:** "Gate: if morning readiness < 60 (or subjective energy < 3/5), replace with [specific easy alternative]."
-- **Easy/moderate sessions:** "Gate: if readiness < 40, take a full rest day."
-- **Strength sessions:** "Gate: if readiness < 50, reduce working sets by 30% and stay above RIR 3."
+- **Easy/moderate sessions:** "Gate: if readiness < 40, shorten to [specific short Z1 session] or rest."
+- **Strength sessions:** "Gate: if readiness < 50, reduce working sets by 30% and stay above RIR 3. If readiness < 40, replace with [specific easy alternative] or rest."
+
+Below 40, every session is easy at most.
 
 The alternative must be specific — not "take it easy" but "30 min Z1 spin" or "20 min easy walk."
 
