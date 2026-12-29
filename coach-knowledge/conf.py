@@ -1,4 +1,6 @@
 # Settings for the Coach Claudio library website (Sphinx).
+from pathlib import Path
+
 project = "Coach Claudio"
 author = "Coach Claudio"
 
@@ -7,11 +9,23 @@ extensions = ["myst_parser", "sphinx_sitemap", "sphinxext.opengraph"]
 # Cards are shown inside their topic pages, so Sphinx does not build them alone.
 exclude_patterns = ["_build", "*/cards", "research/template.md"]
 
+# The home page shows the number of cards for each training page.
+# They are counted at each build: {{ strength_goals }} is "3 cards".
+here = Path(__file__).parent
+myst_enable_extensions = ["substitution"]
+myst_substitutions = {}
+for topic in here.glob("training/cards/*"):
+    count = len(list(topic.glob("*.md")))
+    myst_substitutions[topic.name.replace("-", "_")] = f"{count} card" + ("s" if count != 1 else "")
+
 html_theme = "pydata_sphinx_theme"
 html_title = "Coach Claudio"
 html_theme_options = {
     "navbar_align": "left",
     "show_toc_level": 1,
+    "secondary_sidebar_items": {"**": ["page-toc"], "index": []},
+    "footer_start": ["site-footer"],
+    "footer_end": [],
     "icon_links": [{
         "name": "GitHub",
         "url": "https://github.com/Escoto/Coach-Claudio",
@@ -24,6 +38,7 @@ html_context = {}
 html_show_sourcelink = False
 html_copy_source = False
 
+templates_path = ["_templates"]
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 html_theme_options["logo"] = {
@@ -46,3 +61,27 @@ html_extra_path = ["robots.txt"]
 # Without this, the sitemap adds "en/" to each address, and those pages do not exist.
 sitemap_url_scheme = "{link}"
 sitemap_excludes = ["search.html", "genindex.html"]
+
+
+def no_links_with_home(app, pagename, templatename, context, doctree):
+    """No "Next" link on the home page, and no "Previous" link back to it."""
+    if pagename == "index":
+        context["next"] = None
+    if pagename == "safety":
+        context["prev"] = None
+
+
+# The readiness check on the home page uses these limits. If a card changes, the build stops:
+# then update index.md and _static/readiness.js too.
+for card, rows in {
+    "readiness": ["Readiness < 40 | Easy at most", "Readiness 40-60 | Reduce", "Readiness 60-80 | Execute", "Readiness > 80 | Key session"],
+    "acwr": ["< 0.8 | Undertrained", "0.8 - 1.3 | Optimal", "1.3 - 1.5 | Caution", "> 1.5 | Warning"],
+}.items():
+    text = (here / f"training/cards/thresholds/{card}.md").read_text(encoding="utf-8")
+    for row in rows:
+        if f"| {row} |" not in text:
+            raise ValueError(f"The readiness check on the home page no longer matches the {card} card: {row}")
+
+
+def setup(app):
+    app.connect("html-page-context", no_links_with_home)

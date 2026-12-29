@@ -4,6 +4,18 @@ A training coach for AI agents such as Claude Code and Codex. Works for triathle
 
 This repository is only the coach. It contains instructions, training knowledge and templates. Its only code builds and checks the library website. It reads Garmin data through the [garmin-connect skill](https://github.com/Escoto/python-garminconnect-skill), a separate project.
 
+## Quick start
+
+You need Git, and [Claude Code](https://code.claude.com/docs) or Codex.
+
+```bash
+git clone https://github.com/Escoto/Coach-Claudio.git
+cd Coach-Claudio
+claude
+```
+
+For Codex, open the same folder in Codex. Then follow [How to use](#how-to-use).
+
 ## Garmin setup
 
 Coach reads Garmin Connect through the [garmin-connect plugin](https://github.com/Escoto/python-garminconnect-skill). Its access is read-only. This project declares the plugin in `.claude/settings.json`, so Claude Code offers to install it when you trust this folder. To install it yourself:
@@ -27,79 +39,7 @@ Your data is in your home folder, not in this repository:
 
 Windows and Ubuntu in WSL have different home folders. Run Coach, the Garmin setup and the sign-in on the same system.
 
-## Setup in Ubuntu 24.04 on WSL
-
-Use Make, Git and Claude Code in Ubuntu. The status line uses jq.
-Run these commands in Bash.
-
-```bash
-cd path/to/Coach-Claudio
-umask 077
-install -d -m 700 ~/.coach-claudio ~/.coach-claudio/imports
-make test
-```
-
-Keep your profile, imports, plans and reviews in `~/.coach-claudio/`.
-In Windows Explorer, use `\\wsl.localhost\Ubuntu-24.04\home\<linux-user>\.coach-claudio`.
-Use your Ubuntu user name. Run Claude Code in WSL for the same home directory.
-The profile is `athlete-profile.md`. The files in `plans/` and `reviews/` use
-the Monday date as the file name, for example `2026-04-06.md`.
-Claude Code can send data that it reads to the model. Use only data you agree to share.
-Git ignore rules do not protect files that Git already tracks.
-Check `git status --short`. Stage only named code files before you use `make push`.
-
-## Copy old files if necessary
-
-Run this block from the project directory after setup. It keeps the originals.
-It copies old folders and CSV files to a new private backup with their paths.
-
-```bash
-backup=$(mktemp -d "$HOME/.coach-claudio/legacy.XXXXXXXX") && (
-  for dir in .claude/memory athlete_plan; do
-    if [ -d "$dir" ]; then cp -R --parents "$dir" "$backup/"; fi
-  done
-  find . -path ./.git -prune -o -type f -iname '*.csv' -exec cp --parents -t "$backup" -- {} +
-  echo "$backup"
-)
-```
-
-Copy selected CSV files from the backup to `imports/`. Use /onboard to check
-and approve your old profile. Check the dates in each old plan and log.
-For each week, select one review from the log or ledger. Ask Claude to preview
-each selected record and save it with your approval for the correct Monday.
-
-## First session test
-
-Use a separate temporary home for the sample. This can require a new Claude sign-in.
-Run this block in the same Bash window. The subshell restores your usual home on exit.
-
-```bash
-(
-  set -e
-  HOME=$(mktemp -d)
-  export HOME
-  mkdir -p "$HOME/.coach-claudio/imports"
-  printf 'date,type,duration_min,distance_km,rpe\n2026-04-07,run,30,5,4\n' > "$HOME/.coach-claudio/imports/sample.csv"
-  claude
-)
-```
-
-1. Run `/onboard`. Use a sample runner with one year of experience.
-   Select general fitness, three 30-minute runs per week, outdoor routes,
-   CSV only, no injuries, good sleep and low stress. Answer the other questions.
-   Check the profile. Say "I approve creation of this profile."
-2. Run `/plan-week 2026-04-06`. Ask for a sample plan for April 6 to 12 with
-   an easy run on Tuesday. Give a sample energy score of 4 out of 5.
-   Check all seven days. Say "I approve creation of this plan."
-3. Run `/review-session 2026-04-07`. Select sample.csv. Check the 30-minute
-   run against Tuesday. The session review stays in the conversation.
-4. Run `/review-week 2026-04-06`. Select sample.csv. Confirm one run and no
-   other sessions. Answer the rating questions. Check the dates and total.
-   Say "I approve creation of this review."
-5. Run `/review-week 2026-04-06` again. Decline replacement. Check that the
-   original review remains. Exit Claude with `/exit`. The temporary files remain
-   in the temporary directory. For real training, run `claude` again and start
-   with `/onboard`. Use your own data and dates.
+The AI assistant sends the data that it reads to its model. Use only data you agree to share.
 
 ## Skills
 
@@ -110,6 +50,16 @@ Run this block in the same Bash window. The subshell restores your usual home on
 | `/review-session` | Deep analysis of a single training session — plan vs execution, intensity zones, coaching observations. |
 | `/review-week` | Full weekly summary — volume, recovery trends, execution vs plan, flags, and a primer for next week. |
 | `/visualize-plan` | Shows a saved weekly plan as an HTML page with a 7-day strip and day cards. |
+
+## How to use
+
+Download the repo and open it in Claude Code or Codex (see [Quick start](#quick-start)). Then:
+
+1. **Set up your profile.** Run `/onboard`. Coach Claudio helps you create your athlete profile.
+2. **Plan your week.** Run `/plan-week` to plan your next week of training.
+3. **Review your training.** Ask "Review today's workout" or "Review yesterday's workout". If you connected Garmin, Coach gets the data itself. If not, put a CSV file in `~/.coach-claudio/imports/` or describe the workout. Save an Excel file as CSV first.
+
+In Codex, ask for the task in your own words, for example "Onboard me" or "Plan my next week".
 
 ## Data Sources
 
