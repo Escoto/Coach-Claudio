@@ -1,0 +1,29 @@
+<div class="site-footer">
+  <div>
+    <p class="site-footer__name">Coach Claudio <span>Library</span></p>
+    <p>Evidence-based training for endurance, strength and hybrid athletes: load, recovery, nutrition, injury prevention and the research behind it.</p>
+  </div>
+  <nav aria-labelledby="footer-library">
+    <p id="footer-library" class="site-footer__title">Library</p>
+    <ul>
+      <li><a href="{{ pathto('safety') }}">Safety</a></li>
+      {%- for shelf in ["training", "recovery", "nutrition", "injury", "research"] %}
+      <li><a href="{{ pathto(shelf + '/index') }}">{{ shelf | capitalize }}</a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  <nav aria-labelledby="footer-repository">
+    <p id="footer-repository" class="site-footer__title">Repository</p>
+    <ul>
+      <li><a href="https://github.com/Escoto/Coach-Claudio">GitHub repository</a></li>
+      <li><a href="https://github.com/Escoto/Coach-Claudio/blob/main/LICENSE">License (GPL-3.0)</a></li>
+    </ul>
+  </nav>
+  <nav aria-labelledby="footer-made-with">
+    <p id="footer-made-with" class="site-footer__title">Made with</p>
+    <ul>
+      <li><a href="https://www.sphinx-doc.org/">Sphinx</a></li>
+      <li><a href="https://pydata-sphinx-theme.readthedocs.io/">PyData Sphinx Theme</a></li>
+    </ul>
+  </nav>
+</div>
