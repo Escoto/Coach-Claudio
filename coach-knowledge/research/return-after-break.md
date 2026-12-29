@@ -6,9 +6,9 @@ og:description: *text
 ---
 # Return After a Break: Research Evidence
 
-> **Bottom line:** Fitness falls in a break, and strength lasts longer than muscle size. For runners, one run that is much longer than the recent ones is a better warning sign than a high workload ratio. No study that we read tests a plan for the weeks after a break.
+> **Bottom line:** Fitness falls in a break, and strength lasts longer than muscle size. For runners, one run that is much longer than the recent ones is a better warning sign than a high workload ratio. A higher heart rate during exercise can be normal in the first weeks. No study that we read tests a plan for the return.
 
-We read all seven papers in full. Each paper has its own page with a summary, the main findings and the limits. All of them are graded limited.
+We read all nine papers in full. Each paper has its own page with a summary, the main findings and the limits. All of them are graded limited.
 
 ## Key Findings
 
@@ -17,17 +17,35 @@ We read all seven papers in full. Each paper has its own page with a summary, th
 **Evidence: limited**
 
 - VO2max was 3.93% lower on average after breaks of up to 30 days, and 9.43% lower after longer breaks. The studies were small and very different -- (Zheng et al., 2022)
+- In breaks of less than 4 weeks, highly trained athletes lost 4 to 14%. A few studies found no loss -- (Mujika & Padilla, 2000)
 - Between 30-90 days and more than 90 days, the loss was not clearly different. This part comes from very few athletes -- (Zheng et al., 2022)
 - In breaks longer than 30 days, groups that kept some training lost less. They were all male soccer players -- (Zheng et al., 2022)
-- **Not supported:** the review does not say how fast fitness comes back.
+
+### Heart Rate After a Break
+
+**Evidence: limited**
+
+- After a short break, the heart rate of trained athletes was about 5 to 10% higher during exercise. The main reason is less blood volume. Several studies found this -- (Mujika & Padilla, 2000)
+- In one report, the **resting** heart rate of athletes had not changed after 10 days without training. In people who had only started to train, it went back to the old level -- (Mujika & Padilla, 2000)
+- **Applied as:** [Return After a Break](#periodization.return-after-break) a higher exercise heart rate alone is not an overload, but a higher resting heart rate is still a warning sign
+
+### How Fast Fitness Comes Back
+
+**Evidence: limited**
+
+- After two weeks off, soccer players ran about 750 m instead of about 890 m in a shuttle-run test. After two weeks of hard training, the result was no longer clearly different from the start -- (Joo, 2018)
+- Players who kept 3 hard sessions a week showed no clear loss in two weeks -- (Joo, 2018)
+- **Be careful:** the groups had 10 players each, and the statistics of this paper are doubtful.
+- **Not supported:** we have no good study of the return after a long break.
 
 ### Short Distance and Speed
 
 **Evidence: limited**
 
 - After two weeks off, 13 sprinters had 15.0% less slow eccentric knee strength, the strength to brake a movement. Slow normal strength did not clearly change -- (Yamashita et al., 2023)
+- An older review found the same pattern in strength athletes: no clear loss in the bench press and squat after two weeks, but 8 to 13% less eccentric force and muscle activity -- (Mujika & Padilla, 2000)
 - After five weeks off, sprint swimmers were slower over 50 m: 1.3% in 15 men and 3.8% in 9 women -- (Ruiz-Navarro et al., 2025)
-- **Not supported:** neither study shows more injuries after a break, or how long the return takes.
+- **Not supported:** these studies do not show more injuries after a break, or how long the return takes.
 
 ### Strength and Muscle
 
@@ -64,7 +82,9 @@ We read all seven papers in full. Each paper has its own page with a summary, th
 | Longest run | More injuries above 10% more than the longest run in 30 days | [At most 10% longer](#thresholds.load-progression) | Limited |
 | Workload ratio after a break | No clear danger in runners, not tested after a break | [Never the only reason](#recovery-monitoring.acwr) | Disputed |
 | Fitness after a break | 3.93% lower up to 30 days, 9.43% lower after that | [New targets](#periodization.return-after-break) | Limited |
-| Return to the old load | No study | [About 4 weeks](#periodization.load-paradox) | Coaching practice |
+| Heart rate during exercise | About 5 to 10% higher after a short break | [Can be normal, go by effort](#periodization.return-after-break) | Limited |
+| Time until endurance is back | About 2 weeks after 2 weeks off, in soccer players | [A weak guide for short breaks](#periodization.return-after-break) | Limited |
+| Return to the old load | No study | [Steps of 10%](#thresholds.load-progression) from a start that fits the athlete | Coaching practice |
 
 ## Sources
 
@@ -75,6 +95,8 @@ We read all seven papers in full. Each paper has its own page with a summary, th
 - [](/research/sources/pmid-37418449.md)
 - [](/research/sources/pmid-39364857.md)
 - [](/research/sources/pmid-30991013.md)
+- [](/research/sources/pmid-10966148.md)
+- [](/research/sources/pmid-29746505.md)
 
 ## Links
 
@@ -92,4 +114,6 @@ sources/pmid-40010359
 sources/pmid-37418449
 sources/pmid-39364857
 sources/pmid-30991013
+sources/pmid-10966148
+sources/pmid-29746505
 ```
