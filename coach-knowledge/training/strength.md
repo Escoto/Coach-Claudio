@@ -14,4 +14,4 @@
 
 ---
 
-See also: [Periodization & Programming](/training/periodization.md), [Strength and Endurance Together](/training/hybrid.md), [Training Thresholds & Guardrails](/training/thresholds.md), [Recovery Monitoring](/recovery/recovery-monitoring.md)
+See also: [Goals: Muscle, Strength, Power](/training/strength-goals.md), [Reps, Load, Tempo & Rest](/training/strength-sets.md), [Periodization & Programming](/training/periodization.md), [Strength and Endurance Together](/training/hybrid.md), [Training Thresholds & Guardrails](/training/thresholds.md), [Recovery Monitoring](/recovery/recovery-monitoring.md)
