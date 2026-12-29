@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to plan training load, periodization, strength and endurance work, and how to combine them as a hybrid athlete."
+og:description: *text
+---
 # Training
 
 Load, periodization, strength, endurance and how to combine them.

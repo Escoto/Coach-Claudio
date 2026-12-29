@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "What the research says about load, reps, sets, tempo, rest and training to failure for strength and muscle growth."
+og:description: *text
+---
 # Strength Research Evidence
 
 > **Bottom line:** There is no single best way to lift. For maximum strength, heavy loads are clearly better. For muscle growth, many ways work if the sets are hard and there are enough of them. Tempo, rest and failure make small differences. So the Coach chooses by goal, level, time, joints and what the athlete enjoys.

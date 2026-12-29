@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to build a training plan: progressive overload, mesocycles, deload weeks, tapering, session order and the return after a load spike."
+og:description: *text
+---
 # Periodization & Programming
 
 ```{include} cards/periodization/progressive-overload.md

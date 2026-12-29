@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "The research behind the training advice: evidence on periodization, sleep and strength, with a summary of each paper."
+og:description: *text
+---
 # Research
 
 The evidence behind the advice.

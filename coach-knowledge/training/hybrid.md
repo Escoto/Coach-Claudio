@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to combine strength and endurance training in one plan. Guidance for hybrid athletes."
+og:description: *text
+---
 # Strength and Endurance Together
 
 ```{include} cards/hybrid/basics.md

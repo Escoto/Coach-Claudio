@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "Training for runners, cyclists, triathletes and swimmers: aerobic base, threshold work, long sessions and brick sessions."
+og:description: *text
+---
 # Endurance Basics
 
 ```{include} cards/endurance/basics.md

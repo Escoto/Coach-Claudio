@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to train for muscle growth, maximum strength, or power, jumps and fast force."
+og:description: *text
+---
 # Goals: Muscle, Strength, Power
 
 ```{include} cards/strength-goals/muscle.md

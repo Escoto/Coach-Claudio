@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "What the research says about short sleep and athletic performance, and how far to trust the sleep data from a watch."
+og:description: *text
+---
 # Sleep Research Evidence
 
 > **Bottom line:** Short nights make the next day worse, and that is the best supported part. The research does not prove an exact limit of 7 hours, an effect of 48 hours, or a rule for two bad nights. Those are careful coaching rules. A watch often shows too much sleep.

@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How load spikes and new movements increase injury risk, and which warning signs mean that training must change."
+og:description: *text
+---
 # Injury Prevention
 
 ```{include} cards/injury-prevention/load-management.md

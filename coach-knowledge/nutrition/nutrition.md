@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "Calories and protein for training, carbohydrate and fluid for long efforts, and safe weight loss while you train."
+og:description: *text
+---
 # Nutrition Principles
 
 ```{include} cards/nutrition/fueling.md

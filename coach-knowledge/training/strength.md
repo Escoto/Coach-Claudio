@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "Strength training basics: how to use reps in reserve (RIR) to control effort, and what to check in a strength session."
+og:description: *text
+---
 # Strength Basics
 
 ```{include} cards/strength/basics.md

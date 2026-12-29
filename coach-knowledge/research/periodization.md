@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "What the research says about training load, the 10% rule, ACWR and deload weeks, and what it does not prove."
+og:description: *text
+---
 # Periodization Research Evidence
 
 > **Bottom line:** Build load slowly, avoid large jumps, and plan lighter weeks. The research supports these ideas, but it does not prove our exact numbers. The 10% weekly limit, the ACWR zones and the 40-50% deload are careful coaching rules.

@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "Nutrition for athletes: fueling for training, event nutrition and weight management."
+og:description: *text
+---
 # Nutrition
 
 Fueling, event nutrition and weight.

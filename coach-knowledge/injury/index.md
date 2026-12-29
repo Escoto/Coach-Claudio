@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: &text "How to lower injury risk in training: load safety, red flags and yellow flags."
+og:description: *text
+---
 # Injury
 
 Load safety, red flags and yellow flags.
