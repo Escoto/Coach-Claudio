@@ -142,7 +142,7 @@ Coach-Claudio/
 
 ## Knowledge Base
 
-The `coach-knowledge/` directory is a library of Markdown cards, one idea in each card. Coach searches the files directly. The same files build the [library website](https://escoto.github.io/Coach-Claudio/) with [Sphinx](https://www.sphinx-doc.org/) on each push to `main`. Start at the [home page](coach-knowledge/index.md).
+The `coach-knowledge/` directory is a library of Markdown cards, one idea in each card. Coach searches the files directly. The same files build the [library website](https://coach-claudio.com/) with [Sphinx](https://www.sphinx-doc.org/) on each push to `main`. Start at the [home page](coach-knowledge/index.md).
 
 To preview the website on your computer (Linux, macOS or WSL):
 
