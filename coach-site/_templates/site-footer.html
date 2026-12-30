@@ -6,9 +6,8 @@
   <nav aria-labelledby="footer-library">
     <p id="footer-library" class="site-footer__title">Library</p>
     <ul>
-      <li><a href="{{ pathto('safety') }}">Safety</a></li>
-      {%- for shelf in ["training", "recovery", "nutrition", "injury", "research"] %}
-      <li><a href="{{ pathto(shelf + '/index') }}">{{ shelf | capitalize }}</a></li>
+      {%- for shelf in ["training", "nutrition", "recovery", "safety", "injury", "research"] %}
+      <li><a href="{{ pathto('safety' if shelf == 'safety' else one_page_shelves.get(shelf, shelf + '/index')) }}">{{ shelf | capitalize }}</a></li>
       {%- endfor %}
     </ul>
   </nav>

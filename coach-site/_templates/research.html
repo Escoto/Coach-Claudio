@@ -1,0 +1,70 @@
+{# The Research page: index.md, and then the year chart, the meaning of its icons and the list of all papers.
+   The data comes from the paper pages, see read_papers in conf.py. #}
+{% extends "layout.html" %}
+
+{% macro icon(level) -%}
+<svg class="ev ev-{{ level.id }}" viewBox="0 0 24 24" aria-hidden="true"><use href="#ev-{{ level.id }}"/></svg>
+{%- endmacro %}
+
+{% block body %}
+{{ body }}
+<svg class="ev-symbols" aria-hidden="true">
+  <symbol id="ev-strong" viewBox="0 0 24 24"><path d="M1.500 12h21" stroke-width="2"/><g stroke="none"><rect x="6.900" y="3" width="2.500" height="18" rx="1"/><rect x="14.600" y="3" width="2.500" height="18" rx="1"/><rect x="3.700" y="3" width="2.500" height="18" rx="1"/><rect x="17.800" y="3" width="2.500" height="18" rx="1"/><rect x=".8" y="7.500" width="2.200" height="9" rx="1"/><rect x="21" y="7.500" width="2.200" height="9" rx="1"/></g></symbol>
+  <symbol id="ev-moderate" viewBox="0 0 24 24"><path d="M1.500 12h21" stroke-width="2"/><g stroke="none"><rect x="6.900" y="3" width="2.500" height="18" rx="1"/><rect x="14.600" y="3" width="2.500" height="18" rx="1"/><rect x="3.700" y="7" width="2.500" height="10" rx="1"/><rect x="17.800" y="7" width="2.500" height="10" rx="1"/></g></symbol>
+  <symbol id="ev-limited" viewBox="0 0 24 24"><path d="M1.500 12h21" stroke-width="2"/><g stroke="none"><rect x="6.200" y="7" width="2.700" height="10" rx="1"/><rect x="15.100" y="7" width="2.700" height="10" rx="1"/></g></symbol>
+  <symbol id="ev-disputed" viewBox="0 0 24 24"><g transform="rotate(-22 12 12)"><path d="M1.500 12h21" stroke-width="2"/><g stroke="none"><rect x="3" y="3.500" width="2.700" height="17" rx="1"/><rect x="6.600" y="6.500" width="2.500" height="11" rx="1"/><rect x="17" y="8.500" width="2.500" height="7" rx="1"/></g></g></symbol>
+  <symbol id="ev-practice" viewBox="0 0 24 24"><path fill-rule="evenodd" stroke="none" d="M9 7.500h13v4.200h-7.200A6.200 6.200 0 1 1 9 7.500zM9 11.500a2.200 2.200 0 1 0 0 4.400 2.200 2.200 0 0 0 0-4.400z"/><path fill="none" stroke-width="2" d="M8 4.500v-2M12 4.500l1-2M4.200 5.600 3 4"/></symbol>
+</svg>
+
+<div class="papers">
+  <h2 id="current-knowledge">Current Coach Claudio Knowledge</h2>
+  <div class="paper-chart" tabindex="0" role="region" aria-labelledby="current-knowledge">
+    <table>
+      <tbody>
+        {%- for topic in topics %}
+        <tr>
+          <th scope="row">{{ topic.name }}</th>
+          {%- for year in years %}
+          <td{% if not year %} class="gap"{% endif %}>
+            {%- for paper in papers if paper.year == year and paper.topic is sameas topic -%}
+            <a href="{{ pathto(paper.page) }}" title="{{ paper.authors }} ({{ paper.year }}): {{ paper.title }}. {{ paper.level.name }}." aria-label="{{ paper.authors }} ({{ paper.year }}): {{ paper.title }}. {{ paper.level.name }}.">{{ icon(paper.level) }}</a>
+            {%- endfor -%}
+          </td>
+          {%- endfor %}
+        </tr>
+        {%- endfor %}
+      </tbody>
+      <tfoot><tr><td></td>{% for year in years %}<th scope="col">{{ year or "…" }}</th>{% endfor %}</tr></tfoot>
+    </table>
+  </div>
+  <div class="paper-legend">
+    <p>Each icon is one paper. Point at it to see the title, or click it to open its page.</p>
+    <ul aria-label="What the icons mean">
+      {%- for level in levels %}
+      <li>{{ icon(level) }} <span><strong>{{ level.name }}</strong> {{ level.meaning }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+
+  <h2 id="all-papers">All Papers</h2>
+  <div class="library-tools pst-js-only">
+    <div class="who" role="radiogroup" aria-label="Show the papers about">
+      <input type="radio" name="topic" id="topic-all" value="" checked><label for="topic-all">All</label>
+      {%- for topic in topics %}
+      <input type="radio" name="topic" id="topic-{{ topic.id }}" value="{{ topic.id }}"><label for="topic-{{ topic.id }}">{{ topic.name }}</label>
+      {%- endfor %}
+    </div>
+    <input type="search" class="paper-search" placeholder="Filter by author, year, title or evidence" aria-label="Filter the papers by author, year, title or evidence">
+  </div>
+  <ul class="paper-list">
+    {%- for paper in papers %}
+    <li data-topic="{{ paper.topic.id }}"><a href="{{ pathto(paper.page) }}">
+      <strong>{{ paper.authors }}</strong> <span class="paper-year">{{ paper.year }}</span> <span class="paper-title">{{ paper.title }}</span>
+      <span class="paper-topic">{{ paper.topic.name }}</span> <span class="paper-level">{{ icon(paper.level) }} {{ paper.level.name }}</span>
+    </a></li>
+    {%- endfor %}
+  </ul>
+  <p class="paper-none" role="status" hidden>No papers match. Try another word or topic.</p>
+  <script src="{{ pathto('_static/papers.js', 1) }}" defer></script>
+</div>
+{% endblock %}

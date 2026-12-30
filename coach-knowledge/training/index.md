@@ -10,9 +10,7 @@ Load, periodization, strength, endurance and how to combine them.
 
 ## General Training
 
-### Training Thresholds & Guardrails
-
-[Open the page](thresholds.md)
+### [Training Thresholds & Guardrails](thresholds.md)
 
 - [thresholds.load-progression](#thresholds.load-progression): Limits for weekly volume, mesocycles and deloads.
 - [thresholds.intensity-distribution](#thresholds.intensity-distribution): Easy and hard split, RPE and repetition ranges.
@@ -23,9 +21,7 @@ Load, periodization, strength, endurance and how to combine them.
 - [thresholds.session-analysis](#thresholds.session-analysis): Values that flag a problem in a session review.
 - [thresholds.recovery-times](#thresholds.recovery-times): Recovery window for each type of session.
 
-### Periodization & Programming
-
-[Open the page](periodization.md)
+### [Periodization & Programming](periodization.md)
 
 - [periodization.progressive-overload](#periodization.progressive-overload): How fast to add training load.
 - [periodization.load-paradox](#periodization.load-paradox): Too little training is also an injury risk.
@@ -40,25 +36,19 @@ Load, periodization, strength, endurance and how to combine them.
 
 ## Strength Training
 
-### Strength Basics
-
-[Open the page](strength.md)
+### [Strength Basics](strength.md)
 
 - [strength.basics](#strength.basics): Guidance for strength athletes.
 - [strength.effort](#strength.effort): How to use reps in reserve (RIR).
 - [strength.session-analysis](#strength.session-analysis): What to check in a strength session.
 
-### Goals: Muscle, Strength, Power
-
-[Open the page](strength-goals.md)
+### [Goals: Muscle, Strength, Power](strength-goals.md)
 
 - [strength-goals.muscle](#strength-goals.muscle): How to train for muscle growth.
 - [strength-goals.strength](#strength-goals.strength): How to train for maximum strength.
 - [strength-goals.power](#strength-goals.power): How to train for power, jumps and fast force.
 
-### Reps, Load, Tempo & Rest
-
-[Open the page](strength-sets.md)
+### [Reps, Load, Tempo & Rest](strength-sets.md)
 
 - [strength-sets.reps-and-load](#strength-sets.reps-and-load): When to use low, moderate or high reps.
 - [strength-sets.weekly-sets](#strength-sets.weekly-sets): How many sets a week for each muscle or lift.
@@ -67,15 +57,11 @@ Load, periodization, strength, endurance and how to combine them.
 
 ## Endurance Training
 
-### Endurance Basics
-
-[Open the page](endurance.md)
+### [Endurance Basics](endurance.md)
 
 - [endurance.basics](#endurance.basics): Guidance for endurance athletes.
 
-### Intensity Zones & Distribution
-
-[Open the page](intensity-zones.md)
+### [Intensity Zones & Distribution](intensity-zones.md)
 
 - [intensity-zones.polarized-model](#intensity-zones.polarized-model): Most work easy, a small part hard.
 - [intensity-zones.cardiac-drift](#intensity-zones.cardiac-drift): Heart rate that rises at constant effort.
@@ -83,9 +69,7 @@ Load, periodization, strength, endurance and how to combine them.
 
 ## Hybrid Training
 
-### Strength and Endurance Together
-
-[Open the page](hybrid.md)
+### [Strength and Endurance Together](hybrid.md)
 
 - [hybrid.basics](#hybrid.basics): Guidance for hybrid athletes.
 
