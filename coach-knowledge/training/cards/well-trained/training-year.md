@@ -2,7 +2,7 @@
 id: well-trained.training-year
 summary: How hours grow over the years and change through a season.
 also: annual plan, hours a year, hours a week, base, build, peak, season, how many hours, off-season, volume
-sources: pmid-25019608, pmid-29326603, pmid-35362850, pmid-40278987
+sources: pmid-25019608, pmid-29326603, pmid-35362850, pmid-40278987, pmid-34021488, pmid-41269444
 ---
 <!-- card -->
 
@@ -14,13 +14,14 @@ sources: pmid-25019608, pmid-29326603, pmid-35362850, pmid-40278987
 ```
 
 ### Over the Years
-Build slowly, and mostly with easy training. The most successful female cross-country skier went from 522 hours a year at age 20 to 940 at age 35. Nearly all of the growth was easy work.
+Build slowly, and mostly with easy training. The most successful female cross-country skier went from 522 hours a year at age 20 to 940 at age 35. Nearly all of the growth was easy work. Six champion skiers added about 60% on average from junior to world-class level, mostly with more easy sessions and not with longer ones.
 
 What the best athletes do in a year:
 
 | Athletes | Hours a year |
 |---|---|
 | Track runners (5000 and 10,000 m) | 450-600 |
+| 800 m and 1500 m runners | 500-600. Some 800 m runners less than 400. |
 | Marathon runners | 500-700 |
 | Skiers and biathletes, in the year of their gold medal | 770 on average |
 | Triathletes, as reported by two coaches | About 1400 |
@@ -29,6 +30,7 @@ Runners do fewer hours than other athletes. The coaches explain this mainly with
 
 ### Through the Season
 - **First volume, then race-specific work.** The hours are highest in the base phase and go down as the races come closer.
+- **In the race season, middle-distance runners train 30-40% fewer hours** than at the peak of their preparation.
 - **When the volume goes down, make the easy sessions shorter first.** Keep the number of sessions and the key sessions.
 - **After a rest period, start lower.** Elite runners start at 40-60% of their highest week and build for 8-12 weeks. Our limit of +10% a week stays.
 - **Keep some strength work all year.** Champions do about two or three short strength or sprint sessions a week in preparation, and one or none in the race season.

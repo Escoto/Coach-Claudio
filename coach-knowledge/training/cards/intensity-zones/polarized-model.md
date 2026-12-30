@@ -2,7 +2,7 @@
 id: intensity-zones.polarized-model
 summary: Most work easy, a small part hard.
 also: zone 2, easy pace, 80/20, polarized, pyramidal, threshold
-sources: pmid-25019608, pmid-29326603, pmid-35362850, pmid-40278987, pmid-38717713
+sources: pmid-25019608, pmid-29326603, pmid-35362850, pmid-40278987, pmid-38717713, pmid-34021488
 ---
 <!-- card -->
 
@@ -18,6 +18,8 @@ The default for endurance athletes is about 8 of 10 sessions easy, and 2 of 10 h
 **Count sessions, not minutes.** Hard sessions have a lot of easy time in them. In two studies of champions, 76-77% of the sessions were easy, but 91-92% of the time.
 
 **Polarized or threshold?** Polarized training means easy and very hard work, with little in between. In 17 studies it was not better than other plans for time trials. It is one good option, not the only one.
+
+**Short events are different.** In events of a few minutes, a larger part of the sessions is hard: about 30-40% for world-class 800 m runners, but only about 20% for 1500 m runners.
 
 **Newer athletes** can use the same split, as long as they have no pain or injury. With few sessions a week, one hard session is enough. Runners also follow the [longest-run rule](#periodization.progressive-overload).
 

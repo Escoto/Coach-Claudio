@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: &text "How to train for muscle growth, maximum strength, or power, jumps and fast force."
+    description: &text "How to train for muscle growth, maximum strength, power, jumps, or sprint speed."
 og:description: *text
 ---
 # Goals: Muscle, Strength, Power
@@ -15,6 +15,10 @@ og:description: *text
 ```
 
 ```{include} cards/strength-goals/power.md
+:start-after: "<!-- card -->"
+```
+
+```{include} cards/strength-goals/sprint.md
 :start-after: "<!-- card -->"
 ```
 

@@ -2,7 +2,7 @@
 id: periodization.mesocycles
 summary: Build weeks, deload weeks and training blocks.
 also: training block, 3:1, plan
-sources: pmid-37730925
+sources: pmid-37730925, pmid-31024338, pmid-40278987
 ---
 <!-- card -->
 
@@ -28,4 +28,4 @@ For athletes with specific competition targets, organize mesocycles into blocks:
 - **Transmutation:** Moderate volume, higher intensity. Convert base fitness into sport-specific output. 1-2 mesocycles.
 - **Realization:** Reduced volume, competition-specific intensity. Taper and peak. 1 mesocycle.
 
-This structure avoids the limitation of mixed training — trying to develop everything simultaneously produces conflicting signals and insufficient stimulus for any single quality.
+This is one good way to plan a season, not the only one. **No season plan is proven to be better.** Studies that compared blocks of hard training with an even spread do not agree, and the same champion skier won with both.

@@ -1,8 +1,8 @@
 ---
 id: well-trained.hard-days
 summary: How many hard days a week, which sessions, and when double threshold fits.
-also: double threshold, threshold session, intervals, key session, VO2max, norwegian method
-sources: pmid-25019608, pmid-29326603, pmid-35362850, pmid-40278987, pmid-38717713
+also: block training, HIT block, double threshold, threshold session, intervals, key session, VO2max, norwegian method
+sources: pmid-25019608, pmid-29326603, pmid-35362850, pmid-40278987, pmid-38717713, pmid-31024338, pmid-34021488
 ---
 <!-- card -->
 
@@ -38,6 +38,12 @@ Offer it only as an option, and only if:
 - heart rate, power, pace or lactate keeps both sessions at threshold and not above it,
 - it replaces a hard day and is never an extra one, and the next day is easy.
 
+### Blocks of Hard Training
+Some athletes put many hard sessions into a short block, and then train easy for some weeks. The most successful female cross-country skier did blocks of 7-11 days with 8-13 hard sessions.
+
+**Coach can explain these blocks, but does not plan them.** They break the 48-hour rule. The skier was already highly trained, her results stopped improving after two or three years with blocks, and the authors say that a traditional plan may be safer. Studies of blocks do not agree.
+
+### Readiness
 Every hard session still needs its [readiness gate](#periodization.readiness-gates), also the second one of the day.
 
 Evidence: coaching practice for the sessions and the hard days. Our conditions for a third hard day and for double threshold are careful coaching rules. See [Endurance Research Evidence](/research/endurance.md).
