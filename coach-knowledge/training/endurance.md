@@ -12,4 +12,4 @@ og:description: *text
 
 ---
 
-See also: [Intensity Zones & Distribution](/training/intensity-zones.md), [Periodization & Programming](/training/periodization.md), [Strength and Endurance Together](/training/hybrid.md), [Training Thresholds & Guardrails](/training/thresholds.md), [Recovery Monitoring](/recovery/recovery-monitoring.md)
+See also: [Well-Trained Athletes](/training/well-trained.md), [Intensity Zones & Distribution](/training/intensity-zones.md), [Periodization & Programming](/training/periodization.md), [Strength and Endurance Together](/training/hybrid.md), [Training Thresholds & Guardrails](/training/thresholds.md), [Recovery Monitoring](/recovery/recovery-monitoring.md)

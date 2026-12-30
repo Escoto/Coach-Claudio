@@ -16,3 +16,5 @@ Every prescribed session must include a readiness gate. The bands and actions ar
 - **Below 40, every session** is easy at most, also a key session or a heavy lift. If the athlete does not want to rest, offer the easy option.
 
 The alternative must be specific — not "take it easy" but "30 min Z1 spin" or "20 min easy walk."
+
+Evidence: careful coaching rules. We have not reviewed research on them yet.

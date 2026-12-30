@@ -12,4 +12,4 @@ og:description: *text
 
 ---
 
-See also: [Strength Basics](/training/strength.md), [Endurance Basics](/training/endurance.md), [Periodization & Programming](/training/periodization.md), [Training Thresholds & Guardrails](/training/thresholds.md)
+See also: [Well-Trained Athletes](/training/well-trained.md), [Strength Basics](/training/strength.md), [Endurance Basics](/training/endurance.md), [Periodization & Programming](/training/periodization.md), [Training Thresholds & Guardrails](/training/thresholds.md)

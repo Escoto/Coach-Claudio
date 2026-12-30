@@ -18,6 +18,7 @@ Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to
 - [ ] All `thresholds.*` cards — guardrails for flagging metrics
 - [ ] All `recovery-monitoring.*` cards — HRV, readiness, sleep
 - [ ] `periodization.mesocycles`, `periodization.deload`, `periodization.progressive-overload` — context for the "Next Week Primer"
+- [ ] `well-trained.who-it-is-for`, for endurance and hybrid athletes. If all its conditions are true, also `well-trained.hard-days` and `well-trained.training-year`
 - [ ] `periodization.return-after-break`, if the athlete comes back from a break
 
 ## Pre-Requirements

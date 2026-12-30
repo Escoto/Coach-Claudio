@@ -42,6 +42,7 @@ Ask about:
 ### Block 3 — Current Fitness & Data
 Ask about:
 - Current training volume (roughly how many hours per week lately)
+- Training volume over the last year (roughly how many hours), and the largest week they handled well
 - Any key benchmarks they know (FTP, race times, 1RM, max HR, resting HR, VO2max)
 - Where they are in their training cycle (building up, maintaining, coming back from a break)
 - How they track training: connected fitness platform (Garmin, Strava, Whoop, Oura), CSV exports, manual logging
