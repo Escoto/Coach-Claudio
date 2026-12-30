@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{ title | striptags }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ target_url }}">
+  <meta http-equiv="refresh" content="0; url={{ pathto(target) }}">
+</head>
+<body><p>This page moved: <a href="{{ pathto(target) }}">{{ title | striptags }}</a></p></body>
+</html>

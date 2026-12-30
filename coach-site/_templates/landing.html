@@ -84,12 +84,7 @@
   <h2>The Knowledge Library</h2>
   <p>Choose how you train to see only the pages for you.</p>
   <div class="library-tools">
-    <div class="who" role="radiogroup" aria-label="Show the pages for">
-      <input type="radio" name="who" id="who-all" checked><label for="who-all">All</label>
-      <input type="radio" name="who" id="who-endurance"><label for="who-endurance">Endurance</label>
-      <input type="radio" name="who" id="who-strength"><label for="who-strength">Strength</label>
-      <input type="radio" name="who" id="who-hybrid"><label for="who-hybrid">Hybrid</label>
-    </div>
+    {% include "athlete-filter.html" %}
     <button type="button" class="library-search search-button__button pst-js-only">
       <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
       <span>Search: Progressive Overload / VO2MAX / Sleep</span>
@@ -143,13 +138,13 @@
           <p><a href="{{ pathto('safety') }}">Safety</a><br>Signs that stop a session.<br><em>1 card</em></p>
         </li>
         <li>
-          <p><a href="{{ pathto('recovery/index') }}">Recovery</a><br>HRV, readiness, sleep, workload and deloads.<br><em>{{ recovery_monitoring }}</em></p>
+          <p><a href="{{ pathto('recovery/recovery-monitoring') }}">Recovery</a><br>HRV, readiness, sleep, workload and deloads.<br><em>{{ recovery_monitoring }}</em></p>
         </li>
         <li>
           <p><a href="{{ pathto('nutrition/index') }}">Nutrition</a><br>Fueling, event nutrition and weight.<br><em>{{ nutrition }}</em></p>
         </li>
         <li>
-          <p><a href="{{ pathto('injury/index') }}">Injury</a><br>Load safety, and early signs of a problem.<br><em>{{ injury_prevention }}</em></p>
+          <p><a href="{{ pathto('injury/injury-prevention') }}">Injury</a><br>Load safety, and early signs of a problem.<br><em>{{ injury_prevention }}</em></p>
         </li>
       </ul>
     </div>

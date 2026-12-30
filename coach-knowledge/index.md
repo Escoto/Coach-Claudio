@@ -11,10 +11,10 @@ og:description: *text
 :maxdepth: 1
 :hidden:
 
-Safety <safety>
 training/index
-recovery/index
 nutrition/index
-injury/index
+Recovery <recovery/recovery-monitoring>
+Safety <safety>
+Injury <injury/injury-prevention>
 research/index
 ```
