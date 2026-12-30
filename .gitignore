@@ -23,3 +23,5 @@ coach-knowledge/_build/
 
 # Design discussion pages, not part of the coach
 notes-architecture/
+
+.gemini/*

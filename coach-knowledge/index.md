@@ -7,7 +7,7 @@ og:description: *text
 ```{title} Coach Claudio Library
 ```
 
-# Training rules with the evidence attached.
+# Training rules with the *evidence attached*.
 
 ```{container} hero-lede
 **Coaching based on real research.** Coach Claudio is an open project that helps AI assistants, such as Claude Code and Codex, plan your training.

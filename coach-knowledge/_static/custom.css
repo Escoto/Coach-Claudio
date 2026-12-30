@@ -47,33 +47,43 @@ section:has(> .hero-rule) > section > h2::before { content: none; }
 section:has(> .hero-rule) > section > p { max-width: 42rem; font-size: 1.15rem; line-height: 1.55; }
 section:has(> .hero-rule) :is(h1, h2) .headerlink { display: none; }
 
-/* Home page: the first screen, in the blue and the navy of the logo */
-section:has(> .hero-rule) { --band: #38bdf8; --ink: #0d1630; }
+/* Home page: the first screen, premium athletic dark mode */
+section:has(> .hero-rule) { 
+  --band: #070e22; 
+  --ink: #ffffff; 
+  --accent: #ccff00; 
+  --card-bg: #121a36; 
+}
 section:has(> .hero-rule) > h1 {
-  margin: 0; padding-top: clamp(2rem, 5vw, 4rem); max-width: 4.85em;  /* breaks: Training / rules with / the evidence / attached. */
-  font-size: clamp(3.4rem, 9.6vw, 9.2rem); line-height: .88; letter-spacing: .004em; color: var(--ink);
+  margin: 0; padding-top: clamp(2rem, 5vw, 4rem); max-width: 5.5em;
+  font-size: clamp(3.4rem, 9.6vw, 9.2rem); line-height: .88; letter-spacing: -0.01em; color: var(--ink);
+}
+section:has(> .hero-rule) > h1 em {
+  font-style: normal;
+  color: var(--accent);
 }
 div.hero-lede { max-width: 38rem; margin: 1.6rem 0 0; padding: 0; }
-.hero-lede p { margin: 0; font-size: 1.25rem; line-height: 1.5; color: var(--ink); }
+.hero-lede p { margin: 0; font-size: 1.25rem; line-height: 1.5; color: #cbd5e1; }
+.hero-lede p strong { color: var(--ink); }
 div.hero-actions { margin: 1.8rem 0 clamp(2.5rem, 6vw, 5rem); padding: 0; }
 .hero-actions p { display: flex; flex-wrap: wrap; gap: .8rem; margin: 0; }
-.hero-actions a { padding: .85rem 1.5rem; border: 2px solid var(--ink); border-radius: 10px; font-size: 1.15rem; font-weight: 700; line-height: 1.2; text-decoration: none; color: var(--ink); transition: transform 140ms var(--coach-ease); }
-.hero-actions a:first-child { background: var(--ink); color: #fff; }
+.hero-actions a { padding: .85rem 1.5rem; border: 2px solid var(--ink); border-radius: 10px; font-size: 1.15rem; font-weight: 700; line-height: 1.2; text-decoration: none; color: var(--ink); transition: all 140ms var(--coach-ease); }
+.hero-actions a:first-child { background: var(--accent); border-color: var(--accent); color: #000; box-shadow: 0 4px 14px rgba(204, 255, 0, 0.25); }
 .hero-actions a:active { transform: scale(.98); }
-.hero-actions a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; box-shadow: none; }
+.hero-actions a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; box-shadow: none; }
 
 /* A rule of the library, with its paper attached. The numbers come from a card and a paper page, see conf.py. */
 div.hero-rule { margin: 0 0 clamp(3rem, 6vw, 5rem); padding: 0; }
 .hero-rule p { margin: 0; }
-div.rule-card { position: relative; z-index: 1; padding: 1.8rem 1.9rem 1.6rem !important; border-radius: 10px; background: var(--pst-color-on-background); }
-.rule-card p:first-child { font-size: 1.05rem; color: var(--pst-color-text-muted); }
-.rule-card p:nth-child(2) { margin: .5rem 0 1rem; font-size: 1.25rem; line-height: 1.4; }
-.rule-card strong { display: block; font: 800 clamp(4rem, 7vw, 5.6rem)/.95 var(--coach-display); }
-.rule-card a { font-weight: 600; }
-div.rule-paper { margin: -.6rem 1.4rem 0 !important; padding: 1.7rem 1.4rem 1.2rem !important; border-radius: 0 0 10px 10px; background: var(--ink); }
-.rule-paper p { font-size: 1rem; line-height: 1.45; color: #dbe6f5; }
-.rule-paper p:first-child { margin-bottom: .2rem; font-size: 1.1rem; font-weight: 700; }
-.rule-paper a, .rule-paper a:hover { color: #7dd3fc; }
+div.rule-card { position: relative; z-index: 1; padding: 1.8rem 1.9rem 1.6rem !important; border-radius: 10px; background: var(--card-bg); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
+.rule-card p:first-child { font-size: 1.05rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; }
+.rule-card p:nth-child(2) { margin: .5rem 0 1rem; font-size: 1.25rem; line-height: 1.4; color: #f8fafc; }
+.rule-card strong { display: block; font: 800 clamp(4rem, 7vw, 5.6rem)/.95 var(--coach-display); color: var(--accent); text-shadow: 0 0 20px rgba(204, 255, 0, 0.15); }
+.rule-card a { font-weight: 600; color: #f8fafc; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+div.rule-paper { margin: -.6rem 1.4rem 0 !important; padding: 1.7rem 1.4rem 1.2rem !important; border-radius: 0 0 10px 10px; background: #000; border: 1px solid rgba(255, 255, 255, 0.05); border-top: none; }
+.rule-paper p { font-size: 1rem; line-height: 1.45; color: #94a3b8; }
+.rule-paper p:first-child { margin-bottom: .2rem; font-size: 1.1rem; font-weight: 700; color: #cbd5e1; }
+.rule-paper a, .rule-paper a:hover { color: #38bdf8; }
 
 @media (min-width: 60rem) {
   section:has(> .hero-rule) { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: 3rem; grid-template-rows: auto auto 1fr; }
@@ -219,8 +229,8 @@ div.sources { margin: 0 0 1.6rem; padding: 0; }
 @media (hover: hover) and (pointer: fine) {
   .library-search:hover, .library-group li:hover { border-color: var(--coach-bar); }
   .library-group li:hover a { color: var(--pst-color-primary); }
-  .hero-actions a:hover { color: var(--ink); background: #fff; }
-  .hero-actions a:first-child:hover { color: #fff; background: #1c2b57; }
+  .hero-actions a:hover { color: #000; background: var(--ink); }
+  .hero-actions a:first-child:hover { color: #000; background: #b3e600; border-color: #b3e600; box-shadow: 0 6px 20px rgba(204, 255, 0, 0.4); }
   .who input:not(:checked) + label:hover { color: var(--pst-color-text-base); }
 }
 @media (prefers-reduced-motion: reduce) {
