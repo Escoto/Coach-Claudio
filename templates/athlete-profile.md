@@ -26,6 +26,8 @@
 
 ## Current Fitness
 - **Recent training volume (hours/week):**
+- **Training volume over the last year (hours):**
+- **Largest week handled well (hours):**
 - **Key benchmarks:**
   - [e.g., FTP, 5K time, 1RM squat, max HR, resting HR]
 - **Current training phase:** base / build / peak / recovery / returning from break

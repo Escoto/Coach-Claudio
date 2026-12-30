@@ -20,4 +20,4 @@ og:description: *text
 
 ---
 
-See also: [Training Thresholds & Guardrails: Intensity Distribution](#thresholds.intensity-distribution), [Training Thresholds & Guardrails: Session Analysis](#thresholds.session-analysis), [Periodization & Programming](/training/periodization.md), [Endurance Basics](/training/endurance.md)
+See also: [Well-Trained Athletes](/training/well-trained.md), [Training Thresholds & Guardrails: Intensity Distribution](#thresholds.intensity-distribution), [Training Thresholds & Guardrails: Session Analysis](#thresholds.session-analysis), [Periodization & Programming](/training/periodization.md), [Endurance Basics](/training/endurance.md)

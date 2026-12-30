@@ -23,6 +23,7 @@ Load, periodization, strength, endurance and how to combine them.
 
 ### [Periodization & Programming](periodization.md)
 
+- [periodization.athlete-first](#periodization.athlete-first): Start from the athlete's own load and experience, not from a study.
 - [periodization.progressive-overload](#periodization.progressive-overload): How fast to add training load.
 - [periodization.load-paradox](#periodization.load-paradox): Too little training is also an injury risk.
 - [periodization.mesocycles](#periodization.mesocycles): Build weeks, deload weeks and training blocks.
@@ -61,6 +62,13 @@ Load, periodization, strength, endurance and how to combine them.
 
 - [endurance.basics](#endurance.basics): Guidance for endurance athletes.
 
+### [Well-Trained Athletes](well-trained.md)
+
+- [well-trained.who-it-is-for](#well-trained.who-it-is-for): When an athlete is ready for these cards. No medal needed.
+- [well-trained.training-year](#well-trained.training-year): How hours grow over the years and change through a season.
+- [well-trained.hard-days](#well-trained.hard-days): How many hard days a week, which sessions, and when double threshold fits.
+- [well-trained.race-weeks](#well-trained.race-weeks): What to cut and what to keep in the last weeks before a race.
+
 ### [Intensity Zones & Distribution](intensity-zones.md)
 
 - [intensity-zones.polarized-model](#intensity-zones.polarized-model): Most work easy, a small part hard.
@@ -98,6 +106,7 @@ strength-sets
 :caption: Endurance Training
 
 endurance
+well-trained
 intensity-zones
 ```
 

@@ -6,6 +6,10 @@ og:description: *text
 ---
 # Periodization & Programming
 
+```{include} cards/periodization/athlete-first.md
+:start-after: "<!-- card -->"
+```
+
 ```{include} cards/periodization/progressive-overload.md
 :start-after: "<!-- card -->"
 ```

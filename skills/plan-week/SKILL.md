@@ -32,6 +32,7 @@ Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to
 - [ ] All `periodization.*` cards — structure, progression, sequencing
 - [ ] `intensity-zones.polarized-model`, for endurance and hybrid athletes
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.deload-triggers`
+- [ ] `well-trained.who-it-is-for`, for every endurance or hybrid athlete. If all its conditions are true, read the other `well-trained.*` cards too. This includes amateurs in the peak weeks before a big race
 - [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For strength work, also the `strength-goals.*` card of the goal and the `strength-sets.*` cards. For a hybrid athlete, read all three topics
 - [ ] The nutrition or injury shelf, if the athlete mentions food, an event or pain
 
@@ -56,24 +57,32 @@ Based on goal dates from the athlete profile and current training state:
 - **Recovery:** post-event or post-overreach. Focus: reduce everything, move for pleasure not performance.
 - **General (no event):** no specific target. Focus: balanced development based on goals.
 
-### 2. Progression Guardrails
+### 2. The Athlete's Own Load
+Follow the `periodization.athlete-first` card. Before you choose the weekly load, write down:
+- The hours of the last full training week and the average of the last 4 weeks.
+- The experience level, the years of regular training and the hours of the last year, from the profile. If a value is missing, ask for it once and continue with what you have.
+
+Set the weekly hours from these values. Use research numbers only as percentages of the athlete's own load, never as hours to reach. In the Coach's Rationale, name the current load that the plan starts from.
+
+### 3. Progression Guardrails
 Apply the progression rules from the `periodization.progressive-overload` and `thresholds.load-progression` cards. Key points:
+- **Important, for every runner:** no planned run is more than 10% longer than the longest run of the last 30 days. Show that longest run and its date in the rationale. If you do not know it, ask the athlete.
 - Max +10% weekly volume vs. previous executed week.
 - No "catch-up" after bad weeks. Maintain or reduce.
 - Post-deload: resume at volume of last full training week.
 - Previous week was zero: ask the athlete where to start, and decide from their background. After a break of two weeks or more, follow the `periodization.return-after-break` card.
 - Respect injury flags from the weekly log. If a body part was flagged, reduce load on it or substitute.
 
-### 3. Session Distribution
+### 4. Session Distribution
 Apply sport-specific guidance from the `strength.*`, `endurance.*` or `hybrid.*` cards and session sequencing from `periodization.session-sequencing`. Allocate based on athlete's sport, available days, and training phase:
 
-**Endurance athletes:** 1-2 key sessions max, remaining Z2 volume, 1-2 rest days, 1-2 complementary strength sessions.
+**Endurance athletes:** 1-2 key sessions max, remaining Z2 volume, 1-2 rest days, 1-2 complementary strength sessions. If the athlete meets `well-trained.who-it-is-for`, plan 2 hard days, or 3 under the conditions in `well-trained.hard-days`.
 
 **Strength athletes:** organized by movement pattern or muscle group split per athlete preference. 1-2 rest days. Optional 1-2 easy cardio sessions for health/recovery.
 
 **Hybrid athletes:** identify week's priority modality, protect priority sessions on high-readiness days, separate conflicting session types per spacing rules in `thresholds.session-spacing`.
 
-### 4. Readiness Gates
+### 5. Readiness Gates
 Apply readiness bands from `thresholds.readiness` and gate logic from `periodization.readiness-gates`. Every session gets a gate:
 - **Key/hard sessions:** "Gate: if morning readiness < 60 (or subjective energy < 3/5), replace with [specific easy alternative]."
 - **Easy/moderate sessions:** "Gate: if readiness < 40, shorten to [specific short Z1 session] or rest."

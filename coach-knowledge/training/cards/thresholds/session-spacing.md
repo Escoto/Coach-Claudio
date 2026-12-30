@@ -11,7 +11,7 @@ sources: pmid-26758673, pmid-40623829, pmid-34052983
 
 | Rule | Value |
 |------|-------|
-| Between threshold/VO2max sessions | Minimum 48 hours |
+| Between threshold/VO2max sessions | Minimum 48 hours. The only exception is a [double threshold day](#well-trained.hard-days), which counts as one hard day. |
 | High-intensity endurance + heavy strength | Minimum 6 hours, ideally 24 |
 | New movements or surfaces | Introduce at 50% expected volume, progress over 2-3 weeks |
 | Post-race/spike recovery window | Elevated injury risk for 7-14 days |
