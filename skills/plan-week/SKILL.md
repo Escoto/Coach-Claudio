@@ -66,7 +66,7 @@ Set the weekly hours from these values. Use research numbers only as percentages
 
 ### 3. Progression Guardrails
 Apply the progression rules from the `periodization.progressive-overload` and `thresholds.load-progression` cards. Key points:
-- **Important, for every runner:** no planned run is more than 10% longer than the longest run of the last 30 days. Show that longest run and its date in the rationale. If you do not know it, ask the athlete.
+- **Important, for every runner:** no planned run is more than 10% longer than the longest run of the last 30 days. Show that longest run and its date in the rationale. If you do not know it, ask the athlete. The only exception is the one bigger step in `periodization.return-after-break`: check each condition, choose the distance from the athlete's history, and say in the rationale that you use it.
 - Max +10% weekly volume vs. previous executed week.
 - No "catch-up" after bad weeks. Maintain or reduce.
 - Post-deload: resume at volume of last full training week.

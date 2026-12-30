@@ -121,7 +121,7 @@ The `garmin-connect` skill explains how to run a query, and what the fields, uni
 | Task | Data |
 |---|---|
 | /onboard | `performance`, `baseline` and `activities` for the last 28 days, and the latest weight, cycling FTP and lactate threshold |
-| /plan-week | `recovery` for the last 7 days and `baseline` for the last 28 days. `activities` for last Monday to Sunday if that week has no saved review. For runners, `activities` for the last 30 days, to find the longest run |
+| /plan-week | `recovery` for the last 7 days and `baseline` for the last 28 days. `activities` for last Monday to Sunday if that week has no saved review. For runners, `activities` for the last 30 days, to find the longest run. After a break, for the last 90 days |
 | /review-session | `activities DATE`, then `activity ID` for the selected session, and `recovery DATE` |
 | /review-week | `activities MON SUN`, `recovery MON SUN`, `performance SUN`, the training status of SUN, and the latest cycling FTP and lactate threshold |
 
