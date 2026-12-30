@@ -1,0 +1,6 @@
+{# The layout of the theme. It also loads the title font early, so that the headline does not change its look. #}
+{% extends "!layout.html" %}
+{% block css %}
+<link rel="preload" as="font" type="font/woff2" href="{{ pathto('_static/fonts/sofia-sans-extra-condensed.woff2', 1) }}" crossorigin />
+{{ super() }}
+{% endblock %}
