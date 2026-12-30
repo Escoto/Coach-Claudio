@@ -19,8 +19,7 @@ for topic in here.glob("*/cards/*"):
     myst_substitutions[topic.name.replace("-", "_")] = f"{count} card" + ("s" if count != 1 else "")
 
 html_theme = "pydata_sphinx_theme"
-html_title = "Coach Claudio Library \u2014 Coach Claudio"
-html_additional_pages = {"index": "landing.html"}
+html_title = "Coach Claudio"
 html_theme_options = {
     "navbar_align": "left",
     "show_toc_level": 1,
@@ -33,10 +32,7 @@ html_theme_options = {
         "icon": "fa-brands fa-github",
     }],
 }
-html_context = {
-    **myst_substitutions,
-    "page_description": "Evidence-based training for endurance, strength and hybrid athletes: load, recovery, nutrition, injury prevention and the research behind it."
-}
+html_context = dict(myst_substitutions)  # the card counts, for landing.html
 
 # No "Show Source" link, and no raw Markdown files on the website.
 html_show_sourcelink = False
@@ -44,8 +40,7 @@ html_copy_source = False
 
 templates_path = ["_templates"]
 html_static_path = ["_static"]
-html_css_files = ["custom.css", "palette-preview.css"]
-html_js_files = ["palette-preview.js"]
+html_css_files = ["custom.css"]
 html_theme_options["logo"] = {
     "text": "Coach Claudio",
     "image_light": "_static/logo.svg",
@@ -61,19 +56,20 @@ ogp_site_url = html_baseurl
 html_extra_path = ["robots.txt"]
 # Without this, the sitemap adds "en/" to each address, and those pages do not exist.
 sitemap_url_scheme = "{link}"
-sitemap_excludes = ["search.html", "genindex.html", "landing.html"]
+sitemap_excludes = ["search.html", "genindex.html"]
 
 
-def no_links_with_home(app, pagename, templatename, context, doctree):
-    """No "Next" link on the home page, and no "Previous" link back to it."""
-    if pagename == "index":
-        context["next"] = None
+def home_page(app, pagename, templatename, context, doctree):
+    """Show index.md with landing.html. No "Next" link on it, and no "Previous" link back to it."""
     if pagename == "safety":
         context["prev"] = None
+    if pagename == "index":
+        context["next"] = None
+        return "landing.html"
 
 
 # The home page repeats these limits and results. If one changes, the build stops:
-# then update index.md, and _static/readiness.js for the readiness check.
+# then update _templates/landing.html, and _static/readiness.js for the readiness check.
 for page, texts in {
     "training/cards/thresholds/readiness.md": ["| Readiness < 40 | Easy at most |", "| Readiness 40-60 | Reduce |", "| Readiness 60-80 | Execute |", "| Readiness > 80 | Key session |"],
     "training/cards/thresholds/acwr.md": ["| < 0.8 | Undertrained |", "| 0.8 - 1.3 | Optimal |", "| 1.3 - 1.5 | Caution |", "| > 1.5 | Warning |"],
@@ -87,4 +83,4 @@ for page, texts in {
 
 
 def setup(app):
-    app.connect("html-page-context", no_links_with_home)
+    app.connect("html-page-context", home_page)

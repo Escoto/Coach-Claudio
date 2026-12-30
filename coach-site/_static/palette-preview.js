@@ -16,14 +16,6 @@ function initPaletteSwitcher() {
     currentPalette = palettes[0];
   }
 
-  // Load palette CSS files (light and dark variables are handled by media queries or html[data-theme] in the css)
-  palettes.forEach(p => {
-    const link = document.createElement('link');
-    link.rel = 'stylesheet';
-    link.href = `_static/palettes/${p}.css`;
-    document.head.appendChild(link);
-  });
-
   function applyPalette(palette) {
     document.documentElement.setAttribute('data-palette', palette);
     localStorage.setItem('coach-palette', palette);
@@ -36,8 +28,10 @@ function initPaletteSwitcher() {
     }
   }
 
+  // Before the page shows, so that the colors do not change while it loads.
   applyPalette(currentPalette);
 
+  document.addEventListener('DOMContentLoaded', () => {
   // Create UI
   const ui = document.createElement('div');
   ui.id = 'palette-preview';
@@ -81,6 +75,7 @@ function initPaletteSwitcher() {
       updateActiveBtn(palette);
     }
   });
+  });
 }
 
-document.addEventListener('DOMContentLoaded', initPaletteSwitcher);
+initPaletteSwitcher();

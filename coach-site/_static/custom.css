@@ -1,21 +1,27 @@
 /* Coach Claudio library colors. --coach-bar is the mark beside each section title. */
-:root {
-  /* Default mapping to palette variables */
-  --pst-color-primary: var(--color-primary);
-  --pst-color-link: var(--color-primary);
-  --pst-color-secondary: var(--color-secondary);
-  --pst-color-link-hover: var(--color-secondary);
-  --pst-color-accent: var(--color-accent);
-  --pst-color-background: var(--color-background);
-  --pst-color-on-background: var(--color-card);
-  --pst-color-surface: var(--color-muted);
-  --pst-color-text-base: var(--color-foreground);
-  --pst-color-text-muted: var(--color-muted-foreground);
-  --pst-color-border: var(--color-border);
-  --coach-bar: var(--color-accent);
+html[data-theme="light"], html:not([data-theme]) {
+  --color-primary: #0369a1; --color-on-primary: #ffffff; --color-secondary: #6d28d9; --color-accent: #6d28d9; --color-on-accent: #ffffff;
+  --color-background: #ffffff; --color-foreground: #222832; --color-card: #ffffff; --color-card-foreground: #222832;
+  --color-muted: #e8eef7; --color-muted-foreground: #48566b; --color-border: #d1d5da; --color-stop: #e5534b;
+  --coach-bar: #7e22ce;
 }
+html[data-theme="dark"] {
+  --color-primary: #38bdf8; --color-on-primary: #0d1630; --color-secondary: #c084fc; --color-accent: #c084fc; --color-on-accent: #0d1630;
+  --color-background: #070e22; --color-foreground: #ced6dd; --color-card: #0d1630; --color-card-foreground: #ced6dd;
+  --color-muted: #16224a; --color-muted-foreground: #9ca4af; --color-border: #48566b; --color-stop: #e5534b;
+  --coach-bar: #b026ff;
+}
+/* The theme uses the colors above. On the home page, a palette file replaces them. */
+html[data-theme="light"], html[data-theme="dark"], html:not([data-theme]) {
+  --pst-color-primary: var(--color-primary); --pst-color-link: var(--color-primary);
+  --pst-color-secondary: var(--color-secondary); --pst-color-link-hover: var(--color-secondary); --pst-color-accent: var(--color-accent);
+  --pst-color-background: var(--color-background); --pst-color-on-background: var(--color-card); --pst-color-surface: var(--color-muted);
+  --pst-color-text-base: var(--color-foreground); --pst-color-text-muted: var(--color-muted-foreground); --pst-color-border: var(--color-border);
+}
+html[data-palette][data-theme] { --coach-bar: var(--color-accent); }
 
-.bd-header { border-bottom: 3px solid; border-image: linear-gradient(90deg, var(--color-primary), var(--color-secondary), var(--color-accent)) 1; }
+.bd-header { border-bottom: 3px solid; border-image: linear-gradient(90deg, #38bdf8, #6366f1, #b026ff) 1; }
+html[data-palette] .bd-header { border-image: linear-gradient(90deg, var(--color-primary), var(--color-secondary), var(--color-accent)) 1; }
 
 /* The font of the header name and of all titles. Licence: _static/fonts/OFL.txt */
 @font-face {
@@ -62,8 +68,7 @@ section:has(> .hero-rule) > h1 {
   font-size: clamp(3.4rem, 9.6vw, 9.2rem); line-height: .88; letter-spacing: -0.01em; color: var(--ink);
 }
 section:has(> .hero-rule) > h1 em {
-  font-style: normal;
-  color: var(--color-accent);
+  font-style: normal;  /* no accent color: in most palettes it is not readable on the hero */
 }
 div.hero-lede { max-width: 38rem; margin: 1.6rem 0 0; padding: 0; }
 .hero-lede p { margin: 0; font-size: 1.25rem; line-height: 1.5; color: var(--ink); opacity: 0.9; }
