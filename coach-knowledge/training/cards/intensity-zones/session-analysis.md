@@ -17,3 +17,5 @@ also: review my workout, intervals
 - Work/rest ratio execution
 - Power/pace consistency across intervals
 - Fade pattern (did later intervals drop off significantly?)
+
+Evidence: coaching practice. This is a checklist for a review, not a result from a study.

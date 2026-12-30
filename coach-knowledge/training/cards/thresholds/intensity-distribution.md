@@ -2,6 +2,7 @@
 id: thresholds.intensity-distribution
 summary: Easy and hard split, RPE and repetition ranges.
 also: 80/20, how hard, sets, reps
+sources: pmid-41843416, pmid-41343037, pmid-35291645, pmid-33433148, pmid-38970765, pmid-36334240
 ---
 <!-- card -->
 
@@ -17,4 +18,4 @@ also: 80/20, how hard, sets, reps
 | Hypertrophy volume | 10-20 sets/muscle/week | Standard range for growth. Beginners and busy athletes also grow with 5-10. |
 | Strength rep range | 3-6 reps | Heavy loads matter, about 80% of 1RM or more. The exact range is a careful coaching rule. |
 
-For the studies on strength, see [Strength Research Evidence](/research/strength.md).
+Evidence: for the studies behind the strength rows, see [Strength Research Evidence](/research/strength.md). We have not reviewed research on the endurance rows (80/20 and the middle zone) yet.

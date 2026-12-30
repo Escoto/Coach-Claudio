@@ -2,6 +2,7 @@
 id: thresholds.readiness
 summary: Readiness, sleep, resting heart rate and HRV limits.
 also: tired, bad sleep, should I rest
+sources: pmid-35708888, pmid-32078168, pmid-39268337, pmid-36136596
 ---
 <!-- card -->
 
@@ -23,4 +24,4 @@ also: tired, bad sleep, should I rest
 
 **Easy** means short Z1 work, such as a 30 min Z1 spin or a 20 min easy walk. For a strength athlete, it means mobility or technique work with very light loads. If the athlete is ill or has a sign from [Safety](/safety.md), that page decides, not this table.
 
-These are careful coaching rules. For the studies on sleep, see [Sleep Research Evidence](/research/sleep.md).
+These are careful coaching rules. For the studies on sleep, see [Sleep Research Evidence](/research/sleep.md). We have not reviewed research on the readiness, resting heart rate and HRV limits yet.

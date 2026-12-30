@@ -12,3 +12,5 @@ also: sore, stiff, asymmetry
 2. Asymmetric fatigue (one leg significantly more tired than the other).
 3. Joint stiffness that does not resolve after warm-up.
 4. Sleep disruption caused by physical discomfort.
+
+Evidence: careful coaching rules. We have not reviewed research on them yet.

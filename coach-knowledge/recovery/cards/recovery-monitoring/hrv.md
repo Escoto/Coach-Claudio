@@ -12,3 +12,5 @@ also: heart rate variability, low HRV
 - 7-day rolling average trend matters more than any single reading.
 - A single low reading is noise. Three consecutive low readings are a signal.
 - HRV suppression + elevated resting HR = strong deload signal.
+
+Evidence: careful coaching rules. We have not reviewed research on them yet.
