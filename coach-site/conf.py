@@ -41,13 +41,16 @@ html_copy_source = False
 templates_path = ["_templates"]
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
+html_js_files = ["theme-toggle.js"]
 html_theme_options["logo"] = {
     "text": "Coach Claudio",
     "image_light": "_static/logo.svg",
     "image_dark": "_static/logo.svg",
 }
 
-html_theme_options["navbar_end"] = ["theme-switcher", "navbar-icon-links"]
+# One light/dark button. A first visit follows the system.
+html_theme_options["navbar_end"] = ["theme-toggle", "navbar-icon-links"]
+html_context["default_mode"] = "auto"
 
 # Search engines and link previews. A page without its own description in
 # its header gets one from its first text.

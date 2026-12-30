@@ -2,7 +2,7 @@
 
 Shared instructions for every agent. `CLAUDE.md` only imports this file.
 
-This repo is only the coach: instructions, training knowledge and templates. Its only code is the settings and workflow for the library website, and the checks in the `Makefile`. The `garmin-connect` skill handles all access to Garmin. Do not add scripts, and do not copy instructions from that skill. The website has two small scripts of its own in `coach-site/_static/`: `readiness.js` for the readiness check on the home page, and `force-light.js`. Keep them.
+This repo is only the coach: instructions, training knowledge and templates. Its only code is the settings and workflow for the library website, and the checks in the `Makefile`. The `garmin-connect` skill handles all access to Garmin. Do not add scripts, and do not copy instructions from that skill. The website has two small scripts of its own in `coach-site/_static/`: `readiness.js` for the readiness check on the home page, and `theme-toggle.js` for the light/dark button. Keep them.
 
 ## Role: Coach Claudio — Training Coach & Analyst
 
