@@ -7,56 +7,33 @@ og:description: *text
 ```{title} Coach Claudio Library
 ```
 
-# Training rules with the *evidence attached.*
+# Training rules with the evidence attached.
 
 ```{container} hero-lede
-Coaching based on real research.
+**Coaching based on real research.** Coach Claudio is an open project that helps AI assistants, such as Claude Code and Codex, plan your training.
 ```
 
-```{raw} html
-<button type="button" class="hero-search search-button__button pst-js-only">
-  <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-  <span>Search: Progressive Overload / VO2MAX / Sleep</span>
-</button>
+```{container} hero-actions
+[Set up on GitHub](https://github.com/Escoto/Coach-Claudio#readme) [Explore the library](#library)
 ```
 
-`````{container} hero-example
-Readiness check
+````{container} hero-rule
+```{container} rule-card
+How many sets a week build muscle?
 
-Am I ready for today's threshold session?
+**5-10 sets** for each muscle give the most gain for each set.
 
-````{container} hero-check
-[Readiness](#thresholds.readiness) **72** *60-80: go*
-
-```{raw} html
-<div class="gauge"><input class="pst-js-only" type="range" min="0" max="100" step="1" value="72" aria-label="Readiness"><div aria-hidden="true"><i style="flex:40"></i><i style="flex:20"></i><i class=on style="flex:20"></i><i style="flex:20"></i><b style="left:72%"></b></div><span style="left:0%">0</span><span style="left:40%">40</span><span style="left:60%">60</span><span style="left:80%">80</span><span style="left:100%">100</span></div>
+[Read the rule](#strength-sets.weekly-sets)
 ```
-````
 
-````{container} hero-check
-[Load ratio](#thresholds.acwr) **1.10** *0.8-1.3: on target*
+```{container} rule-paper
+[Pelland et al., 2026](research/sources/pmid-41343037.md)
 
-```{raw} html
-<div class="gauge"><input class="pst-js-only" type="range" min="0" max="2" step="0.05" value="1.1" aria-label="Load ratio"><div aria-hidden="true"><i style="flex:40"></i><i class=on style="flex:25"></i><i style="flex:10"></i><i style="flex:25"></i><b style="left:55%"></b></div><span style="left:0%">0</span><span style="left:40%">0.8</span><span style="left:65%">1.3</span><span style="left:75%">1.5</span><span style="left:100%">2</span></div>
+Review of 67 studies with 2,058 people. The evidence for the exact numbers is limited.
 ```
 ````
 
-```{container} hero-verdict
-**Execute** *Do the session as planned.*
-```
-
-Pain or illness? Then [Safety](safety.md) decides, not the numbers.
-
-```{raw} html
-<script src="_static/readiness.js" defer></script>
-```
-`````
-
-## Your AI Training Coach
-
-```{container} project-lede
-Coach Claudio is an open project that helps AI assistants (LLMs), such as Claude Code and Codex, plan your training. The assistant reads your fitness data and follows the rules in this library.
-```
+## How It Works
 
 ```{container} project-steps
 1. **Share your fitness data**\
@@ -67,30 +44,68 @@ Coach Claudio is an open project that helps AI assistants (LLMs), such as Claude
    Plan your week, review your sessions, and ask why.
 ```
 
-**YOUR DATA IS YOURS.** Your athlete profile, training plans and Coach Claudio reviews are saved on your computer, and **we NEVER see them**. Only the AI assistant you choose processes what it reads, under its own privacy terms.
+## Try a Readiness Check
 
-[Set up Coach Claudio on GitHub](https://github.com/Escoto/Coach-Claudio#readme)
+Move the sliders to see how two numbers change the advice. Coach Claudio uses the same limits.
 
-## The Knowledge Library
+`````{container} readiness-check
+Am I ready for today's threshold session?
 
-How do you train? The pages for you stay bright.
+````{container} check-row
+[Readiness](#thresholds.readiness) **72** *60-80: go*
 
 ```{raw} html
-<div class="who" role="radiogroup" aria-label="Show the pages for">
-  <input type="radio" name="who" id="who-all" checked><label for="who-all">All</label>
-  <input type="radio" name="who" id="who-endurance"><label for="who-endurance">Endurance</label>
-  <input type="radio" name="who" id="who-strength"><label for="who-strength">Strength</label>
-  <input type="radio" name="who" id="who-hybrid"><label for="who-hybrid">Hybrid</label>
+<div class="gauge"><input class="pst-js-only" type="range" min="0" max="100" step="1" value="72" aria-label="Readiness"><div aria-hidden="true"><i style="flex:40"></i><i style="flex:20"></i><i class=on style="flex:20"></i><i style="flex:20"></i><b style="left:72%"></b></div><span style="left:0%">0</span><span style="left:40%">40</span><span style="left:60%">60</span><span style="left:80%">80</span><span style="left:100%">100</span></div>
+```
+````
+
+````{container} check-row
+[Load ratio](#thresholds.acwr) **1.10** *0.8-1.3: on target*
+
+```{raw} html
+<div class="gauge"><input class="pst-js-only" type="range" min="0" max="2" step="0.05" value="1.1" aria-label="Load ratio"><div aria-hidden="true"><i style="flex:40"></i><i class=on style="flex:25"></i><i style="flex:10"></i><i style="flex:25"></i><b style="left:55%"></b></div><span style="left:0%">0</span><span style="left:40%">0.8</span><span style="left:65%">1.3</span><span style="left:75%">1.5</span><span style="left:100%">2</span></div>
+```
+````
+
+```{container} check-verdict
+**Execute** *Do the session as planned.*
+```
+
+Pain or illness? Then [Safety](safety.md) decides, not the numbers.
+
+```{raw} html
+<script src="_static/readiness.js" defer></script>
+```
+`````
+
+## Your Data Is Yours
+
+Your athlete profile, training plans and Coach Claudio reviews are saved on your computer, and **we NEVER see them**.
+
+Only the AI assistant you choose processes what it reads, under its own privacy terms.
+
+(library)=
+## The Knowledge Library
+
+Choose how you train to see only the pages for you.
+
+```{raw} html
+<div class="library-tools">
+  <div class="who" role="radiogroup" aria-label="Show the pages for">
+    <input type="radio" name="who" id="who-all" checked><label for="who-all">All</label>
+    <input type="radio" name="who" id="who-endurance"><label for="who-endurance">Endurance</label>
+    <input type="radio" name="who" id="who-strength"><label for="who-strength">Strength</label>
+    <input type="radio" name="who" id="who-hybrid"><label for="who-hybrid">Hybrid</label>
+  </div>
+  <button type="button" class="library-search search-button__button pst-js-only">
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <span>Search: Progressive Overload / VO2MAX / Sleep</span>
+  </button>
 </div>
 ```
 
-`````{container} library-training
-[Training](training/index.md)
-
-````{container} library-groups
-```{container} library-group for-endurance for-strength for-hybrid
-General
-
+````{container} library-cards
+```{container} library-group
 - [Thresholds & Guardrails](training/thresholds.md)\
   The limits for load, readiness and recovery.\
   *{{ thresholds }}*
@@ -99,13 +114,11 @@ General
   *{{ periodization }}*
 ```
 
-```{container} library-group for-strength for-hybrid
-Strength
-
+```{container} library-group for-strength
 - [Strength Basics](training/strength.md)\
   The basics, and how hard a set should be.\
   *{{ strength }}*
-- [Goals](training/strength-goals.md)\
+- [Strength Goals](training/strength-goals.md)\
   Muscle, strength or power.\
   *{{ strength_goals }}*
 - [Reps, Load, Tempo & Rest](training/strength-sets.md)\
@@ -113,9 +126,7 @@ Strength
   *{{ strength_sets }}*
 ```
 
-```{container} library-group for-endurance for-hybrid
-Endurance
-
+```{container} library-group for-endurance
 - [Endurance Basics](training/endurance.md)\
   For runners, cyclists, triathletes and swimmers.\
   *{{ endurance }}*
@@ -125,86 +136,42 @@ Endurance
 ```
 
 ```{container} library-group for-hybrid
-Hybrid
-
 - [Strength and Endurance Together](training/hybrid.md)\
   How to combine lifting with endurance work.\
   *{{ hybrid }}*
 ```
-````
-`````
 
-```{container} library-tiles
+```{container} library-group
 - [Safety](safety.md)\
-  Signs that stop a session.
-
-  [Red flags](safety.md) · [Yellow flags](#injury-prevention.yellow-flags)
+  Signs that stop a session.\
+  *1 card*
 - [Recovery](recovery/index.md)\
-  When to push and when to rest.
-
-  [HRV](#recovery-monitoring.hrv) · [Readiness](#recovery-monitoring.readiness) · [Sleep](#recovery-monitoring.sleep) · [Workload](#recovery-monitoring.acwr) · [Deload](#recovery-monitoring.deload-triggers)
+  HRV, readiness, sleep, workload and deloads.\
+  *{{ recovery_monitoring }}*
 - [Nutrition](nutrition/index.md)\
-  Eat enough for the work.
-
-  [Fueling](#nutrition.fueling) · [Events](#nutrition.event-nutrition) · [Weight](#nutrition.weight)
+  Fueling, event nutrition and weight.\
+  *{{ nutrition }}*
 - [Injury](injury/index.md)\
-  Catch problems early.
-
-  [Load safety](#injury-prevention.load-management) · [Yellow flags](#injury-prevention.yellow-flags)
+  Load safety, and early signs of a problem.\
+  *{{ injury_prevention }}*
 ```
+````
 
 ## Where Our Papers Come From
 
-We are looking for research papers all over the internet, open archives and journals:
-
-````{container} source-groups
-```{container} source-group
-Medical library
-
-- [PubMed](https://pubmed.ncbi.nlm.nih.gov/)\
-  The catalogue where we search
-- [PubMed Central](https://pmc.ncbi.nlm.nih.gov/)\
-  Free full papers. Most of ours come from here.
+```{container} sources
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
+- [PubMed Central](https://pmc.ncbi.nlm.nih.gov/)
+- [PLOS](https://plos.org/)
+- [Frontiers](https://www.frontiersin.org/)
+- [SportRxiv](https://sportrxiv.org/)
+- [OSF](https://osf.io/)
+- [HAL](https://hal.science/)
+- [NVA](https://nva.sikt.no/)
+- [University of Groningen](https://research.rug.nl/)
+- [University of Granada](https://digibug.ugr.es/)
+- [University of Jyväskylä](https://jyx.jyu.fi/)
 ```
-
-```{container} source-group
-Open journals
-
-- [PLOS](https://plos.org/)\
-  Such as PLOS One
-- [Frontiers](https://www.frontiersin.org/)\
-  Such as Frontiers in Physiology
-```
-
-```{container} source-group
-Early versions
-
-- [SportRxiv](https://sportrxiv.org/)\
-  Sport and exercise studies
-- [OSF](https://osf.io/)\
-  Open research platform
-```
-
-```{container} source-group
-National archives
-
-- [HAL](https://hal.science/)\
-  France
-- [NVA](https://nva.sikt.no/)\
-  Norway
-```
-
-```{container} source-group
-Universities
-
-- [Groningen](https://research.rug.nl/)\
-  The Netherlands
-- [Granada](https://digibug.ugr.es/)\
-  Spain
-- [Jyväskylä](https://jyx.jyu.fi/)\
-  Finland
-```
-````
 
 We thank the authors, the archives and the journals that make this research free to read. They do not review or endorse this library. Each paper has its own page with a link to the original, under [Research](research/index.md).
 

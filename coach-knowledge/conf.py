@@ -9,12 +9,12 @@ extensions = ["myst_parser", "sphinx_sitemap", "sphinxext.opengraph"]
 # Cards are shown inside their topic pages, so Sphinx does not build them alone.
 exclude_patterns = ["_build", "*/cards", "research/template.md"]
 
-# The home page shows the number of cards for each training page.
+# The home page shows the number of cards for each topic.
 # They are counted at each build: {{ strength_goals }} is "3 cards".
 here = Path(__file__).parent
 myst_enable_extensions = ["substitution"]
 myst_substitutions = {}
-for topic in here.glob("training/cards/*"):
+for topic in here.glob("*/cards/*"):
     count = len(list(topic.glob("*.md")))
     myst_substitutions[topic.name.replace("-", "_")] = f"{count} card" + ("s" if count != 1 else "")
 
@@ -71,16 +71,18 @@ def no_links_with_home(app, pagename, templatename, context, doctree):
         context["prev"] = None
 
 
-# The readiness check on the home page uses these limits. If a card changes, the build stops:
-# then update index.md and _static/readiness.js too.
-for card, rows in {
-    "readiness": ["Readiness < 40 | Easy at most", "Readiness 40-60 | Reduce", "Readiness 60-80 | Execute", "Readiness > 80 | Key session"],
-    "acwr": ["< 0.8 | Undertrained", "0.8 - 1.3 | Optimal", "1.3 - 1.5 | Caution", "> 1.5 | Warning"],
+# The home page repeats these limits and results. If one changes, the build stops:
+# then update index.md, and _static/readiness.js for the readiness check.
+for page, texts in {
+    "training/cards/thresholds/readiness.md": ["| Readiness < 40 | Easy at most |", "| Readiness 40-60 | Reduce |", "| Readiness 60-80 | Execute |", "| Readiness > 80 | Key session |"],
+    "training/cards/thresholds/acwr.md": ["| < 0.8 | Undertrained |", "| 0.8 - 1.3 | Optimal |", "| 1.3 - 1.5 | Caution |", "| > 1.5 | Warning |"],
+    "training/cards/strength-sets/weekly-sets.md": ["| 5-10 | The most gain for each set |"],
+    "research/sources/pmid-41343037.md": ["67 studies with 2,058 people", "Limited for the exact set numbers."],
 }.items():
-    text = (here / f"training/cards/thresholds/{card}.md").read_text(encoding="utf-8")
-    for row in rows:
-        if f"| {row} |" not in text:
-            raise ValueError(f"The readiness check on the home page no longer matches the {card} card: {row}")
+    content = (here / page).read_text(encoding="utf-8")
+    for text in texts:
+        if text not in content:
+            raise ValueError(f"The home page no longer matches {page}: {text}")
 
 
 def setup(app):
