@@ -1,18 +1,21 @@
 /* Coach Claudio library colors. --coach-bar is the mark beside each section title. */
-html[data-theme="dark"] {
-  --pst-color-primary: #38bdf8; --pst-color-link: #38bdf8; --pst-color-secondary: #c084fc;
-  --pst-color-link-hover: #c084fc; --pst-color-accent: #c084fc;
-  --pst-color-background: #070e22; --pst-color-on-background: #0d1630; --pst-color-surface: #16224a;
-  --coach-bar: #b026ff;
-}
-html[data-theme="light"] {
-  --pst-color-primary: #0369a1; --pst-color-link: #0369a1; --pst-color-secondary: #6d28d9;
-  --pst-color-link-hover: #6d28d9; --pst-color-accent: #6d28d9;
-  --pst-color-background: #ffffff; --pst-color-on-background: #ffffff; --pst-color-surface: #e8eef7;
-  --coach-bar: #7e22ce;
+:root {
+  /* Default mapping to palette variables */
+  --pst-color-primary: var(--color-primary);
+  --pst-color-link: var(--color-primary);
+  --pst-color-secondary: var(--color-secondary);
+  --pst-color-link-hover: var(--color-secondary);
+  --pst-color-accent: var(--color-accent);
+  --pst-color-background: var(--color-background);
+  --pst-color-on-background: var(--color-card);
+  --pst-color-surface: var(--color-muted);
+  --pst-color-text-base: var(--color-foreground);
+  --pst-color-text-muted: var(--color-muted-foreground);
+  --pst-color-border: var(--color-border);
+  --coach-bar: var(--color-accent);
 }
 
-.bd-header { border-bottom: 3px solid; border-image: linear-gradient(90deg, #38bdf8, #6366f1, #b026ff) 1; }
+.bd-header { border-bottom: 3px solid; border-image: linear-gradient(90deg, var(--color-primary), var(--color-secondary), var(--color-accent)) 1; }
 
 /* The font of the header name and of all titles. Licence: _static/fonts/OFL.txt */
 @font-face {
@@ -22,10 +25,10 @@ html[data-theme="light"] {
 :root { --coach-ease: cubic-bezier(.23, 1, .32, 1); --coach-display: "Sofia Sans Extra Condensed", "Arial Narrow", "Roboto Condensed", sans-serif; }
 
 /* Header name: COACH CLAUDIO, with a small LIBRARY after it */
-.navbar-brand .logo__title { font: 800 1.75rem/1 var(--coach-display); letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; }
+.navbar-brand .logo__title { font: 800 1.75rem/1 var(--coach-display); letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; color: var(--color-foreground); }
 .navbar-brand .logo__title::after {
   content: "Library"; margin-left: .5rem; font-size: .58em; font-weight: 600;
-  letter-spacing: .12em; color: var(--pst-color-text-muted);
+  letter-spacing: .12em; color: var(--color-muted-foreground);
 }
 @media (max-width: 480px) {
   .navbar-brand .logo__title { font-size: 1.4rem; }
@@ -38,21 +41,21 @@ html[data-theme="light"] {
 .bd-article-container:has(.hero-rule) :is(.bd-header-article, .prev-next-footer) { display: none; }
 .bd-article:has(.hero-rule) { padding: 0 !important; }
 section:has(> .hero-rule), section:has(> .hero-rule) > section {
-  --band: var(--pst-color-background); --gap: clamp(3.75rem, 7vw, 6rem);
+  --band: var(--color-background); --gap: clamp(3.75rem, 7vw, 6rem);
   background: var(--band); box-shadow: 0 0 0 100vmax var(--band); clip-path: inset(0 -100vmax);
 }
-section:has(> .hero-rule) > section { padding: var(--gap) 0; clip-path: inset(-1px -100vmax 0); }  /* 1px over the band above, so no line shows between them */
-section:has(> .hero-rule) > section > h2 { margin: 0 0 1.4rem; padding: 0; font-size: clamp(2.4rem, 4.6vw, 3.6rem); line-height: .95; text-wrap: balance; }
+section:has(> .hero-rule) > section { padding: var(--gap) 0; clip-path: inset(-1px -100vmax 0); }
+section:has(> .hero-rule) > section > h2 { margin: 0 0 1.4rem; padding: 0; font-size: clamp(2.4rem, 4.6vw, 3.6rem); line-height: .95; text-wrap: balance; color: var(--color-foreground); }
 section:has(> .hero-rule) > section > h2::before { content: none; }
-section:has(> .hero-rule) > section > p { max-width: 42rem; font-size: 1.15rem; line-height: 1.55; }
+section:has(> .hero-rule) > section > p { max-width: 42rem; font-size: 1.15rem; line-height: 1.55; color: var(--color-muted-foreground); }
 section:has(> .hero-rule) :is(h1, h2) .headerlink { display: none; }
 
-/* Home page: the first screen, premium athletic dark mode */
-section:has(> .hero-rule) { 
-  --band: #070e22; 
-  --ink: #ffffff; 
-  --accent: #ccff00; 
-  --card-bg: #121a36; 
+/* Home page: the first screen, using the active palette */
+section:has(> .hero-rule) {
+  --band: var(--color-primary);
+  --ink: var(--color-on-primary);
+  --accent: var(--color-accent);
+  --card-bg: var(--color-card);
 }
 section:has(> .hero-rule) > h1 {
   margin: 0; padding-top: clamp(2rem, 5vw, 4rem); max-width: 5.5em;
@@ -60,30 +63,30 @@ section:has(> .hero-rule) > h1 {
 }
 section:has(> .hero-rule) > h1 em {
   font-style: normal;
-  color: var(--accent);
+  color: var(--color-accent);
 }
 div.hero-lede { max-width: 38rem; margin: 1.6rem 0 0; padding: 0; }
-.hero-lede p { margin: 0; font-size: 1.25rem; line-height: 1.5; color: #cbd5e1; }
-.hero-lede p strong { color: var(--ink); }
+.hero-lede p { margin: 0; font-size: 1.25rem; line-height: 1.5; color: var(--ink); opacity: 0.9; }
+.hero-lede p strong { color: var(--ink); opacity: 1; }
 div.hero-actions { margin: 1.8rem 0 clamp(2.5rem, 6vw, 5rem); padding: 0; }
 .hero-actions p { display: flex; flex-wrap: wrap; gap: .8rem; margin: 0; }
 .hero-actions a { padding: .85rem 1.5rem; border: 2px solid var(--ink); border-radius: 10px; font-size: 1.15rem; font-weight: 700; line-height: 1.2; text-decoration: none; color: var(--ink); transition: all 140ms var(--coach-ease); }
-.hero-actions a:first-child { background: var(--accent); border-color: var(--accent); color: #000; box-shadow: 0 4px 14px rgba(204, 255, 0, 0.25); }
+.hero-actions a:first-child { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); }
 .hero-actions a:active { transform: scale(.98); }
-.hero-actions a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; box-shadow: none; }
+.hero-actions a:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; box-shadow: none; }
 
-/* A rule of the library, with its paper attached. The numbers come from a card and a paper page, see conf.py. */
+/* A rule of the library, with its paper attached. */
 div.hero-rule { margin: 0 0 clamp(3rem, 6vw, 5rem); padding: 0; }
 .hero-rule p { margin: 0; }
-div.rule-card { position: relative; z-index: 1; padding: 1.8rem 1.9rem 1.6rem !important; border-radius: 10px; background: var(--card-bg); border: 1px solid rgba(255, 255, 255, 0.1); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); }
-.rule-card p:first-child { font-size: 1.05rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; }
-.rule-card p:nth-child(2) { margin: .5rem 0 1rem; font-size: 1.25rem; line-height: 1.4; color: #f8fafc; }
-.rule-card strong { display: block; font: 800 clamp(4rem, 7vw, 5.6rem)/.95 var(--coach-display); color: var(--accent); text-shadow: 0 0 20px rgba(204, 255, 0, 0.15); }
-.rule-card a { font-weight: 600; color: #f8fafc; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
-div.rule-paper { margin: -.6rem 1.4rem 0 !important; padding: 1.7rem 1.4rem 1.2rem !important; border-radius: 0 0 10px 10px; background: #000; border: 1px solid rgba(255, 255, 255, 0.05); border-top: none; }
-.rule-paper p { font-size: 1rem; line-height: 1.45; color: #94a3b8; }
-.rule-paper p:first-child { margin-bottom: .2rem; font-size: 1.1rem; font-weight: 700; color: #cbd5e1; }
-.rule-paper a, .rule-paper a:hover { color: #38bdf8; }
+div.rule-card { position: relative; z-index: 1; padding: 1.8rem 1.9rem 1.6rem !important; border-radius: 10px; background: var(--card-bg); border: 1px solid var(--color-border); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); }
+.rule-card p:first-child { font-size: 1.05rem; color: var(--color-muted-foreground); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; }
+.rule-card p:nth-child(2) { margin: .5rem 0 1rem; font-size: 1.25rem; line-height: 1.4; color: var(--color-card-foreground); }
+.rule-card strong { display: block; font: 800 clamp(4rem, 7vw, 5.6rem)/.95 var(--coach-display); color: var(--color-accent); text-shadow: 0 0 20px rgba(0, 0, 0, 0.05); }
+.rule-card a { font-weight: 600; color: var(--color-card-foreground); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 4px; }
+div.rule-paper { margin: -.6rem 1.4rem 0 !important; padding: 1.7rem 1.4rem 1.2rem !important; border-radius: 0 0 10px 10px; background: var(--color-background); border: 1px solid var(--color-border); border-top: none; }
+.rule-paper p { font-size: 1rem; line-height: 1.45; color: var(--color-foreground); opacity: 0.95; }
+.rule-paper p:first-child { margin-bottom: .2rem; font-size: 1.1rem; font-weight: 700; color: var(--color-foreground); opacity: 1; }
+.rule-paper a, .rule-paper a:hover { color: var(--color-primary); font-weight: 600; }
 
 @media (min-width: 60rem) {
   section:has(> .hero-rule) { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); column-gap: 3rem; grid-template-rows: auto auto 1fr; }
@@ -117,6 +120,27 @@ div.check-row { margin-bottom: 1.2rem; padding: 0; }
 [data-color="care"] { --mark: var(--care); }
 [data-color="stop"] { --mark: var(--stop); }
 /* The real slider is invisible and lies over the bar. It is wider by half a thumb on each side, so that it matches the marker. */
+/* Gauge Animation: Keyframe for the bar to slide in from 0 on load */
+@keyframes slideGauge {
+  from { width: 0%; }
+}
+/* Ensure the mark also slides */
+@keyframes slideMark {
+  from { left: 0%; }
+}
+.gauge i.on { background: var(--mark, var(--go)); position: relative; overflow: hidden; }
+.gauge i.on::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 0; background: inherit; width: 100%;
+}
+/* Apply animation on load, but disable if reduced motion is preferred */
+@media (prefers-reduced-motion: no-preference) {
+  .readiness-check .gauge i.on {
+    animation: slideGauge 1s var(--coach-ease) forwards;
+  }
+  .readiness-check .gauge b {
+    animation: slideMark 1s var(--coach-ease) forwards;
+  }
+}
 .gauge input { position: absolute; z-index: 1; top: -.7rem; left: -10px; width: calc(100% + 20px); height: 2rem; margin: 0; opacity: 0; cursor: grab; touch-action: pan-y; appearance: none; }
 .gauge input:active { cursor: grabbing; }
 .gauge b { transition: transform 120ms var(--coach-ease); }
@@ -155,11 +179,11 @@ div.project-steps { margin: 0; padding: 0; }
 .project-steps li strong { font: 700 1.8rem/1.2 var(--coach-display); color: var(--pst-color-text-base); }
 
 /* Home page: privacy */
-section:has(> .hero-rule) > #your-data-is-yours { --band: #0d1630; }
-#your-data-is-yours > :is(h2, p) { color: #fff; }
-#your-data-is-yours > p:last-child { margin: 0; color: #b9c7de; }
+section:has(> .hero-rule) > #your-data-is-yours { --band: var(--color-primary); }
+#your-data-is-yours > :is(h2, p) { color: var(--color-on-primary); }
+#your-data-is-yours > p:last-child { margin: 0; color: var(--color-on-primary); opacity: 0.8; }
 @media (min-width: 60rem) {
-  #your-data-is-yours { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); column-gap: 4rem; grid-template-rows: auto 1fr; }
+  #your-data-is-yours { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); column-gap: 4rem; grid-template-rows: auto 1fr; }    
   #your-data-is-yours > h2 { grid-row: 1 / span 2; }
   #your-data-is-yours > p { grid-column: 2; }
 }
@@ -180,7 +204,7 @@ section:has(> .hero-rule) > #your-data-is-yours { --band: #0d1630; }
 .who label { margin: 0; padding: .4rem .9rem; border-radius: 7px; color: var(--pst-color-text-muted); font-weight: 600; cursor: pointer; }
 .who label { transition: background-color 150ms ease, color 150ms ease, transform 140ms var(--coach-ease); }
 .who label:active { transform: scale(.98); }
-.who input:checked + label { background: var(--pst-color-primary); color: #fff; }
+.who input:checked + label { background: var(--pst-color-primary); color: var(--color-on-primary); }
 .who input:focus-visible + label { outline: 3px solid var(--coach-bar); outline-offset: 2px; }
 
 /* All cards are in one grid. The groups exist only for the filter. */
@@ -195,7 +219,7 @@ div.library-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1
 .library-group li a { margin-bottom: .4rem; font: 800 1.7rem/1 var(--coach-display); letter-spacing: .01em; text-decoration: none; color: var(--pst-color-text-base); }
 .library-group li a::after { content: ""; position: absolute; inset: 0; }
 .library-group li em { margin-top: auto; padding-top: .9rem; font-size: .9rem; font-style: normal; font-weight: 600; color: var(--pst-color-secondary); }
-.library-group:last-child li:first-child { box-shadow: inset 5px 0 #e5534b; }  /* Safety */
+.library-group:last-child li:first-child { box-shadow: inset 5px 0 var(--color-stop); }  /* Safety */
 
 /* The filter: pages for other athletes go away, and the pages of this type get the purple border. Hybrid athletes need all pages. */
 body:has(#who-endurance:checked) .library-group:is(.for-strength, .for-hybrid) li,
@@ -217,7 +241,7 @@ div.sources { margin: 0 0 1.6rem; padding: 0; }
 .site-footer { display: grid; grid-template-columns: 1.5fr .9fr .8fr .8fr; gap: 1.8rem; padding: 1.6rem 0; }
 .site-footer p { margin: 0; max-width: 44ch; font-size: .92rem; line-height: 1.5; color: var(--pst-color-text-muted); }
 .site-footer .site-footer__name { margin-bottom: .5rem; font: 800 1.6rem/1 var(--coach-display); letter-spacing: .02em; text-transform: uppercase; color: var(--pst-color-text-base); }
-.site-footer__name span { margin-left: .3rem; font-size: .58em; font-weight: 600; letter-spacing: .12em; color: var(--pst-color-text-muted); }
+.site-footer__name span { margin-left: .3rem; font-size: .58em; font-weight: 600; letter-spacing: .12em; color: var(--pst-color-text-muted); }      
 .site-footer .site-footer__title { margin-bottom: .4rem; font: 700 1.25rem/1.2 var(--coach-display); letter-spacing: .02em; text-transform: uppercase; }
 .site-footer ul { margin: 0; padding: 0; list-style: none; }
 .site-footer [aria-labelledby="footer-library"] ul { display: grid; grid: repeat(3, auto) / auto-flow max-content; column-gap: 1.6rem; }
@@ -229,8 +253,8 @@ div.sources { margin: 0 0 1.6rem; padding: 0; }
 @media (hover: hover) and (pointer: fine) {
   .library-search:hover, .library-group li:hover { border-color: var(--coach-bar); }
   .library-group li:hover a { color: var(--pst-color-primary); }
-  .hero-actions a:hover { color: #000; background: var(--ink); }
-  .hero-actions a:first-child:hover { color: #000; background: #b3e600; border-color: #b3e600; box-shadow: 0 6px 20px rgba(204, 255, 0, 0.4); }
+  .hero-actions a:hover { color: var(--color-primary); background: var(--ink); }
+  .hero-actions a:first-child:hover { opacity: 0.9; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); }     
   .who input:not(:checked) + label:hover { color: var(--pst-color-text-base); }
 }
 @media (prefers-reduced-motion: reduce) {

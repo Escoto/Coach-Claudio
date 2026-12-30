@@ -1,0 +1,41 @@
+/* 2-TechPurple.css
+ * Idea: Tech/Web3 Purple + Gold. Represents modern algorithmic coaching and data value.
+ */
+
+html[data-palette="2-TechPurple"][data-theme="light"] {
+  --color-primary: #8B5CF6;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #7C3AED;
+  --color-on-secondary: #FFFFFF;
+  --color-accent: #D97706; /* Gold/Amber */
+  --color-on-accent: #FFFFFF;
+  --color-background: #F5F3FF;
+  --color-foreground: #2E1065;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #4C1D95;
+  --color-muted: #EDE9FE;
+  --color-muted-foreground: #6D28D9;
+  --color-border: #DDD6FE;
+  --color-go: #16A34A;
+  --color-care: #D97706;
+  --color-stop: #DC2626;
+}
+
+html[data-palette="2-TechPurple"][data-theme="dark"] {
+  --color-primary: #A78BFA;
+  --color-on-primary: #000000;
+  --color-secondary: #C4B5FD;
+  --color-on-secondary: #000000;
+  --color-accent: #FBBF24;
+  --color-on-accent: #000000;
+  --color-background: #0F0F23;
+  --color-foreground: #F8FAFC;
+  --color-card: #1E1D35;
+  --color-card-foreground: #F8FAFC;
+  --color-muted: #27273B;
+  --color-muted-foreground: #94A3B8;
+  --color-border: #4C1D95;
+  --color-go: #4ADE80;
+  --color-care: #FCD34D;
+  --color-stop: #F87171;
+}

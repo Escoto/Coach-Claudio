@@ -44,18 +44,15 @@ html_copy_source = False
 
 templates_path = ["_templates"]
 html_static_path = ["_static"]
-html_css_files = ["custom.css"]
+html_css_files = ["custom.css", "palette-preview.css"]
+html_js_files = ["palette-preview.js"]
 html_theme_options["logo"] = {
     "text": "Coach Claudio",
     "image_light": "_static/logo.svg",
     "image_dark": "_static/logo.svg",
 }
 
-# Light theme only, for now. To bring the dark theme back, delete these three
-# lines and _static/force-light.js. The dark colors are still in custom.css.
-html_context["default_mode"] = "light"
-html_theme_options["navbar_end"] = ["navbar-icon-links"]
-html_js_files = ["force-light.js"]
+html_theme_options["navbar_end"] = ["theme-switcher", "navbar-icon-links"]
 
 # Search engines and link previews. A page without its own description in
 # its header gets one from its first text.

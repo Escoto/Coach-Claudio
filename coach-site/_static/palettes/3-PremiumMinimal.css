@@ -1,0 +1,41 @@
+/* 3-PremiumMinimal.css
+ * Idea: Minimalist Black & White. Strips away noise to focus purely on the evidence and data.
+ */
+
+html[data-palette="3-PremiumMinimal"][data-theme="light"] {
+  --color-primary: #171717;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #404040;
+  --color-on-secondary: #FFFFFF;
+  --color-accent: #A16207; /* Minimal Gold */
+  --color-on-accent: #FFFFFF;
+  --color-background: #FFFFFF;
+  --color-foreground: #171717;
+  --color-card: #FAFAF9;
+  --color-card-foreground: #171717;
+  --color-muted: #F5F5F5;
+  --color-muted-foreground: #525252;
+  --color-border: #E5E5E5;
+  --color-go: #15803D;
+  --color-care: #A16207;
+  --color-stop: #B91C1C;
+}
+
+html[data-palette="3-PremiumMinimal"][data-theme="dark"] {
+  --color-primary: #E5E5E5;
+  --color-on-primary: #171717;
+  --color-secondary: #A3A3A3;
+  --color-on-secondary: #171717;
+  --color-accent: #D4AF37;
+  --color-on-accent: #171717;
+  --color-background: #0A0A0A;
+  --color-foreground: #FAFAF9;
+  --color-card: #171717;
+  --color-card-foreground: #FAFAF9;
+  --color-muted: #262626;
+  --color-muted-foreground: #A3A3A3;
+  --color-border: #404040;
+  --color-go: #22C55E;
+  --color-care: #EAB308;
+  --color-stop: #EF4444;
+}
