@@ -11,7 +11,7 @@ exclude_patterns = ["_build", "*/cards", "research/template.md"]
 
 # The home page shows the number of cards for each topic.
 # They are counted at each build: {{ strength_goals }} is "3 cards".
-here = Path(__file__).parent
+here = Path(__file__).parent.parent / "coach-knowledge"
 myst_enable_extensions = ["substitution"]
 myst_substitutions = {}
 for topic in here.glob("*/cards/*"):
@@ -19,7 +19,8 @@ for topic in here.glob("*/cards/*"):
     myst_substitutions[topic.name.replace("-", "_")] = f"{count} card" + ("s" if count != 1 else "")
 
 html_theme = "pydata_sphinx_theme"
-html_title = "Coach Claudio"
+html_title = "Coach Claudio Library \u2014 Coach Claudio"
+html_additional_pages = {"index": "landing.html"}
 html_theme_options = {
     "navbar_align": "left",
     "show_toc_level": 1,
@@ -32,7 +33,10 @@ html_theme_options = {
         "icon": "fa-brands fa-github",
     }],
 }
-html_context = {}
+html_context = {
+    **myst_substitutions,
+    "page_description": "Evidence-based training for endurance, strength and hybrid athletes: load, recovery, nutrition, injury prevention and the research behind it."
+}
 
 # No "Show Source" link, and no raw Markdown files on the website.
 html_show_sourcelink = False
@@ -60,7 +64,7 @@ ogp_site_url = html_baseurl
 html_extra_path = ["robots.txt"]
 # Without this, the sitemap adds "en/" to each address, and those pages do not exist.
 sitemap_url_scheme = "{link}"
-sitemap_excludes = ["search.html", "genindex.html"]
+sitemap_excludes = ["search.html", "genindex.html", "landing.html"]
 
 
 def no_links_with_home(app, pagename, templatename, context, doctree):
