@@ -1,14 +1,14 @@
 ---
 myst:
   html_meta:
-    description: &text "What the research says about load, reps, sets, tempo, rest and training to failure for strength and muscle growth."
+    description: &text "What the research says about load, reps, sets, tempo, rest, training to failure and sprint speed."
 og:description: *text
 ---
 # Strength Research Evidence
 
 > **Bottom line:** There is no single best way to lift. For maximum strength, heavy loads are clearly better. For muscle growth, many ways work if the sets are hard and there are enough of them. Tempo, rest and failure make small differences. So the Coach chooses by goal, level, time, joints and what the athlete enjoys.
 
-We read all twelve papers in full. For four of them, we read the free version from before the journal review. Each paper has its own page with a summary, the main findings and the limits. Most of the studies are short, and most of the people were young men. Many were new to lifting.
+We read all thirteen papers in full. For four of them, we read the free version from before the journal review. Each paper has its own page with a summary, the main findings and the limits. Most of the studies are short, and most of the people were young men. Many were new to lifting.
 
 This page covers the choices inside a set. Training frequency, exercise choice, complete programs and lifting together with endurance training come later.
 
@@ -82,6 +82,17 @@ This page covers the choices inside a set. Training frequency, exercise choice, 
 - **Challenges:** a [review of 23 studies on rest and strength](https://pubmed.ncbi.nlm.nih.gov/28933024/) says that trained lifters need more than 2 minutes for the most strength, and that 1-2 minutes are enough for untrained people. We read only its abstract.
 - **Applied as:** [Training Thresholds: Intensity Distribution](#thresholds.intensity-distribution) more rest for strength, as a careful coaching rule
 
+### Sprint Speed
+
+**Evidence: coaching practice**
+
+- Leading coaches use very fast sprints with long rests, for example 10-50 m with 2-7 minutes of rest for acceleration -- (Haugen et al., 2019)
+- They leave at least 48 hours between hard sprint sessions. Nobody tested this number -- (Haugen et al., 2019)
+- Heavy leg strength does not automatically make the start faster. A benefit is more probable when strength and sprint training are combined -- (Haugen et al., 2019)
+- Sleds and hills are not clearly better than normal sprints -- (Haugen et al., 2019)
+- **Be careful:** most sprint studies used young team sport athletes, not sprinters.
+- **Applied as:** [Sprint Speed](#strength-goals.sprint)
+
 ## Practical Ranges
 
 | Parameter | What the evidence shows | Coach Claudio uses | Evidence |
@@ -107,6 +118,7 @@ This page covers the choices inside a set. Training frequency, exercise choice, 
 - [](/research/sources/pmid-34043184.md)
 - [](/research/sources/pmid-40692176.md)
 - [](/research/sources/pmid-39205815.md)
+- [](/research/sources/pmid-31754845.md)
 
 ## Links
 
@@ -129,4 +141,5 @@ sources/pmid-29204323
 sources/pmid-34043184
 sources/pmid-40692176
 sources/pmid-39205815
+sources/pmid-31754845
 ```

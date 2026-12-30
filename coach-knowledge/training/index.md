@@ -48,6 +48,7 @@ Load, periodization, strength, endurance and how to combine them.
 - [strength-goals.muscle](#strength-goals.muscle): How to train for muscle growth.
 - [strength-goals.strength](#strength-goals.strength): How to train for maximum strength.
 - [strength-goals.power](#strength-goals.power): How to train for power, jumps and fast force.
+- [strength-goals.sprint](#strength-goals.sprint): How to train sprint speed, with distances, rest and spacing.
 
 ### [Reps, Load, Tempo & Rest](strength-sets.md)
 
