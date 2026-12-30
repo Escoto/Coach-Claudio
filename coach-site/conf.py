@@ -78,7 +78,8 @@ ogp_site_url = html_baseurl
 html_extra_path = ["robots.txt"]
 # Without this, the sitemap adds "en/" to each address, and those pages do not exist.
 sitemap_url_scheme = "{link}"
-sitemap_excludes = ["search.html", "genindex.html"] + [f"{shelf}/index.html" for shelf in one_page_shelves]
+# The home page has two addresses, "/" and "/index.html". home_page() gives search engines only "/".
+sitemap_excludes = ["index.html", "search.html", "genindex.html"] + [f"{shelf}/index.html" for shelf in one_page_shelves]
 
 
 # The evidence levels, from strong to weak. A paper page starts its "Evidence strength" with one of these names.
@@ -128,6 +129,9 @@ def home_page(app, pagename, templatename, context, doctree):
         context["prev"] = None
     if pagename == "index":
         context["next"] = None
+        context["pageurl"] = html_baseurl  # the canonical link
+        context["metatags"] = context["metatags"].replace(f"{html_baseurl}index.html", html_baseurl)  # og:url
+        app.sitemap_links.put(("", None))  # the sitemap: an empty path and no date
         return "landing.html"
     if pagename == "research/index":
         context.update(read_papers())
