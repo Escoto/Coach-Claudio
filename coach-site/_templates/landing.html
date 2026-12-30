@@ -1,18 +1,8 @@
 {% extends "layout.html" %}
 
-{% block extrahead %}
-{{ super() }}
-{# Palette review: delete this block, palette-preview.js and palette-preview.css after the choice. #}
-{%- for name in ["1-TrustNavy", "2-TechPurple", "3-PremiumMinimal", "4-AthleticVolt", "5-AcademicForest"] %}
-<link rel="stylesheet" href="{{ pathto('_static/palettes/' + name + '.css', 1) }}">
-{%- endfor %}
-<link rel="stylesheet" href="{{ pathto('_static/palette-preview.css', 1) }}">
-<script src="{{ pathto('_static/palette-preview.js', 1) }}"></script>
-{% endblock %}
-
 {% block body %}
 <section>
-    <h1>Training rules with the <em>evidence attached</em>.</h1>
+    <h1>Training <br>rules with <br>the <em>evidence <br>attached</em>.</h1>
     <div class="hero-lede">
       <p><strong>Coaching based on real research.</strong> Coach Claudio is an open project that helps AI assistants, such as Claude Code and Codex, plan your training.</p>
     </div>
