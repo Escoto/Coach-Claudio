@@ -117,4 +117,4 @@ This project is licensed under the [GNU General Public License v3.0](LICENSE).
 
 ## Version
 
-v0.3.0
+v0.3.1
