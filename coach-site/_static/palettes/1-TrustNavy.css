@@ -1,0 +1,41 @@
+/* 1-TrustNavy.css 
+ * Idea: Medical/Professional Navy. Trust teal + professional blue for a calm, precise coach that shows evidence. 
+ */
+
+html[data-palette="1-TrustNavy"][data-theme="light"] {
+  --color-primary: #0891B2;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #0284C7;
+  --color-on-secondary: #FFFFFF;
+  --color-accent: #0369A1;
+  --color-on-accent: #FFFFFF;
+  --color-background: #F0FDFA;
+  --color-foreground: #134E4A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #134E4A;
+  --color-muted: #E8F1F6;
+  --color-muted-foreground: #475569;
+  --color-border: #CCFBF1;
+  --color-go: #16A34A;
+  --color-care: #D97706;
+  --color-stop: #DC2626;
+}
+
+html[data-palette="1-TrustNavy"][data-theme="dark"] {
+  --color-primary: #22D3EE;
+  --color-on-primary: #0F172A;
+  --color-secondary: #38BDF8;
+  --color-on-secondary: #0F172A;
+  --color-accent: #7DD3FC;
+  --color-on-accent: #0F172A;
+  --color-background: #020617;
+  --color-foreground: #F8FAFC;
+  --color-card: #0F172A;
+  --color-card-foreground: #F8FAFC;
+  --color-muted: #1E293B;
+  --color-muted-foreground: #94A3B8;
+  --color-border: #1E293B;
+  --color-go: #4ADE80;
+  --color-care: #FBBF24;
+  --color-stop: #F87171;
+}

@@ -1,10 +1,10 @@
 // The readiness check on the home page. Without this script, the page shows a fixed example.
 // The limits come from the thresholds.readiness and thresholds.acwr cards. conf.py checks that they still match.
 (() => {
-  const box = document.querySelector(".hero-example");
+  const box = document.querySelector(".readiness-check");
   if (!box) return;
   const [ready, load] = box.querySelectorAll(".gauge input");
-  const verdict = box.querySelector(".hero-verdict p");
+  const verdict = box.querySelector(".check-verdict p");
 
   // [zone number, words beside the value, color]
   const readyZone = (v) =>
@@ -30,7 +30,7 @@
     const [number, words, color] = zone;
     const value = Number(input.value).toFixed(digits);
     const gauge = input.parentElement;
-    const line = input.closest(".hero-check").querySelector("p");
+    const line = input.closest(".check-row").querySelector("p");
     gauge.dataset.color = color;
     gauge.querySelector("b").style.left = `${(100 * input.value) / input.max}%`;
     gauge.querySelectorAll("i").forEach((part, n) => part.classList.toggle("on", n === number));

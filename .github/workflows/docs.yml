@@ -3,9 +3,9 @@ name: Library site
 on:
   push:
     branches: [main]
-    paths: ["coach-knowledge/**", "Makefile", ".github/workflows/docs.yml"]
+    paths: ["coach-knowledge/**", "coach-site/**", "Makefile", ".github/workflows/docs.yml"]
   pull_request:
-    paths: ["coach-knowledge/**", "Makefile", ".github/workflows/docs.yml"]
+    paths: ["coach-knowledge/**", "coach-site/**", "Makefile", ".github/workflows/docs.yml"]
   workflow_dispatch:
 
 permissions:
@@ -24,8 +24,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: make library-test
-      - run: pip install -r coach-knowledge/requirements.txt
-      - run: sphinx-build -W --keep-going coach-knowledge _site
+      - run: pip install -r coach-site/requirements.txt
+      - run: sphinx-build -W --keep-going -c coach-site coach-knowledge _site
       - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main'
         with:

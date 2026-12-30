@@ -16,10 +16,12 @@ athlete_plan/
 __pycache__/
 
 # Local preview of the library site
-coach-knowledge/_build/
+coach-site/_build/
 
 # Python environment for the local preview
 .venv/
 
 # Design discussion pages, not part of the coach
 notes-architecture/
+
+.gemini/*

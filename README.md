@@ -78,10 +78,11 @@ Coach-Claudio/
   AGENTS.md              # Coaching persona and instructions for every agent
   CLAUDE.md              # Imports AGENTS.md for Claude Code
   coach-knowledge/       # Training knowledge, one card for each idea
-    index.md             # Home page of the library
+    index.md             # The index for Sphinx build
     safety.md            # Signs that stop a session
     training/ recovery/ nutrition/ injury/   # Shelves: index, topic pages, cards/
     research/            # Evidence and papers
+  coach-site/            # Website files for Sphinx
     conf.py              # Settings for the library website
   skills/                # Coaching skills, shared by every agent
   .claude/skills/        # Pointer files so Claude Code finds the skills
@@ -98,11 +99,11 @@ To preview the website on your computer (Linux, macOS or WSL):
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -r coach-knowledge/requirements.txt
-.venv/bin/sphinx-build -W coach-knowledge coach-knowledge/_build/html
+.venv/bin/pip install -r coach-site/requirements.txt
+.venv/bin/sphinx-build -W -c coach-site coach-knowledge coach-site/_build/html
 ```
 
-Then open `coach-knowledge/_build/html/index.html`. Run `make test` after you change a card.
+Then open `coach-site/_build/html/index.html`. Run `make test` after you change a card.
 
 ## Customization
 

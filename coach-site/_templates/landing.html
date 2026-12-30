@@ -1,0 +1,189 @@
+{% extends "layout.html" %}
+
+{% block extrahead %}
+{{ super() }}
+{# Palette review: delete this block, palette-preview.js and palette-preview.css after the choice. #}
+{%- for name in ["1-TrustNavy", "2-TechPurple", "3-PremiumMinimal", "4-AthleticVolt", "5-AcademicForest"] %}
+<link rel="stylesheet" href="{{ pathto('_static/palettes/' + name + '.css', 1) }}">
+{%- endfor %}
+<link rel="stylesheet" href="{{ pathto('_static/palette-preview.css', 1) }}">
+<script src="{{ pathto('_static/palette-preview.js', 1) }}"></script>
+{% endblock %}
+
+{% block body %}
+<section>
+    <h1>Training rules with the <em>evidence attached</em>.</h1>
+    <div class="hero-lede">
+      <p><strong>Coaching based on real research.</strong> Coach Claudio is an open project that helps AI assistants, such as Claude Code and Codex, plan your training.</p>
+    </div>
+    <div class="hero-actions">
+      <p>
+        <a href="https://github.com/Escoto/Coach-Claudio#readme">Set up on GitHub</a>
+        <a href="#library">Explore the library</a>
+      </p>
+    </div>
+    <div class="hero-rule">
+      <div class="rule-card">
+        <p>How many sets a week build muscle?</p>
+        <p><strong>5-10 sets</strong> for each muscle give the most gain for each set.</p>
+        <p><a href="{{ pathto('training/strength-sets') }}#strength-sets-weekly-sets">Read the rule</a></p>
+      </div>
+      <div class="rule-paper">
+        <p><a href="{{ pathto('research/sources/pmid-41343037') }}">Pelland et al., 2026</a></p>
+        <p>Review of 67 studies with 2,058 people. The evidence for the exact numbers is limited.</p>
+      </div>
+    </div>
+
+<section>
+  <h2>How It Works</h2>
+  <div class="project-steps">
+    <ol>
+      <li>
+        <p><strong>Share your fitness data</strong><br>Connect Garmin, import a CSV file, or describe your training in your own words.</p>
+      </li>
+      <li>
+        <p><strong>Coach Claudio checks it</strong><br>It compares your recovery and training load with the limits in the library.</p>
+      </li>
+      <li>
+        <p><strong>Get a plan that fits you</strong><br>Plan your week, review your sessions, and ask why.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <h2>Try a Readiness Check</h2>
+  <p>Move the sliders to see how two numbers change the advice. Coach Claudio uses the same limits.</p>
+  <div class="readiness-check">
+    <p>Am I ready for today's threshold session?</p>
+    <div class="check-row">
+      <p><a href="{{ pathto('training/thresholds') }}#thresholds-readiness">Readiness</a> <strong>72</strong> <em>60-80: go</em></p>
+      <div class="gauge">
+        <input class="pst-js-only" type="range" min="0" max="100" step="1" value="72" aria-label="Readiness">
+        <div aria-hidden="true">
+          <i style="flex:40"></i><i style="flex:20"></i><i class="on" style="flex:20"></i><i style="flex:20"></i><b style="left:72%"></b>
+        </div>
+        <span style="left:0%">0</span><span style="left:40%">40</span><span style="left:60%">60</span><span style="left:80%">80</span><span style="left:100%">100</span>
+      </div>
+    </div>
+    <div class="check-row">
+      <p><a href="{{ pathto('training/thresholds') }}#thresholds-acwr">Load ratio</a> <strong>1.10</strong> <em>0.8-1.3: on target</em></p>
+      <div class="gauge">
+        <input class="pst-js-only" type="range" min="0" max="2" step="0.05" value="1.1" aria-label="Load ratio">
+        <div aria-hidden="true">
+          <i style="flex:40"></i><i class="on" style="flex:25"></i><i style="flex:10"></i><i style="flex:25"></i><b style="left:55%"></b>
+        </div>
+        <span style="left:0%">0</span><span style="left:40%">0.8</span><span style="left:65%">1.3</span><span style="left:75%">1.5</span><span style="left:100%">2</span>
+      </div>
+    </div>
+    <div class="check-verdict">
+      <p><strong>Execute</strong> <em>Do the session as planned.</em></p>
+    </div>
+    <p>Pain or illness? Then <a href="{{ pathto('safety') }}">Safety</a> decides, not the numbers.</p>
+    <script src="{{ pathto('_static/readiness.js', 1) }}" defer></script>
+  </div>
+</section>
+
+<section id="your-data-is-yours">
+  <h2>Your Data Is Yours</h2>
+  <p>Your athlete profile, training plans and Coach Claudio reviews are saved on your computer, and <strong>we NEVER see them</strong>.</p>
+  <p>Only the AI assistant you choose processes what it reads, under its own privacy terms.</p>
+</section>
+
+<section id="library">
+  <h2>The Knowledge Library</h2>
+  <p>Choose how you train to see only the pages for you.</p>
+  <div class="library-tools">
+    <div class="who" role="radiogroup" aria-label="Show the pages for">
+      <input type="radio" name="who" id="who-all" checked><label for="who-all">All</label>
+      <input type="radio" name="who" id="who-endurance"><label for="who-endurance">Endurance</label>
+      <input type="radio" name="who" id="who-strength"><label for="who-strength">Strength</label>
+      <input type="radio" name="who" id="who-hybrid"><label for="who-hybrid">Hybrid</label>
+    </div>
+    <button type="button" class="library-search search-button__button pst-js-only">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <span>Search: Progressive Overload / VO2MAX / Sleep</span>
+    </button>
+  </div>
+  
+  <div class="library-cards">
+    <div class="library-group">
+      <ul>
+        <li>
+          <p><a href="{{ pathto('training/thresholds') }}">Thresholds & Guardrails</a><br>The limits for load, readiness and recovery.<br><em>{{ thresholds }}</em></p>
+        </li>
+        <li>
+          <p><a href="{{ pathto('training/periodization') }}">Periodization</a><br>Build weeks, deloads and the return after a break.<br><em>{{ periodization }}</em></p>
+        </li>
+      </ul>
+    </div>
+    <div class="library-group for-strength">
+      <ul>
+        <li>
+          <p><a href="{{ pathto('training/strength') }}">Strength Basics</a><br>The basics, and how hard a set should be.<br><em>{{ strength }}</em></p>
+        </li>
+        <li>
+          <p><a href="{{ pathto('training/strength-goals') }}">Strength Goals</a><br>Muscle, strength or power.<br><em>{{ strength_goals }}</em></p>
+        </li>
+        <li>
+          <p><a href="{{ pathto('training/strength-sets') }}">Reps, Load, Tempo & Rest</a><br>How to choose what you do in a set.<br><em>{{ strength_sets }}</em></p>
+        </li>
+      </ul>
+    </div>
+    <div class="library-group for-endurance">
+      <ul>
+        <li>
+          <p><a href="{{ pathto('training/endurance') }}">Endurance Basics</a><br>For runners, cyclists, triathletes and swimmers.<br><em>{{ endurance }}</em></p>
+        </li>
+        <li>
+          <p><a href="{{ pathto('training/intensity-zones') }}">Intensity Zones</a><br>How much easy work, and how much hard work.<br><em>{{ intensity_zones }}</em></p>
+        </li>
+      </ul>
+    </div>
+    <div class="library-group for-hybrid">
+      <ul>
+        <li>
+          <p><a href="{{ pathto('training/hybrid') }}">Strength and Endurance Together</a><br>How to combine lifting with endurance work.<br><em>{{ hybrid }}</em></p>
+        </li>
+      </ul>
+    </div>
+    <div class="library-group">
+      <ul>
+        <li>
+          <p><a href="{{ pathto('safety') }}">Safety</a><br>Signs that stop a session.<br><em>1 card</em></p>
+        </li>
+        <li>
+          <p><a href="{{ pathto('recovery/index') }}">Recovery</a><br>HRV, readiness, sleep, workload and deloads.<br><em>{{ recovery_monitoring }}</em></p>
+        </li>
+        <li>
+          <p><a href="{{ pathto('nutrition/index') }}">Nutrition</a><br>Fueling, event nutrition and weight.<br><em>{{ nutrition }}</em></p>
+        </li>
+        <li>
+          <p><a href="{{ pathto('injury/index') }}">Injury</a><br>Load safety, and early signs of a problem.<br><em>{{ injury_prevention }}</em></p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Where Our Papers Come From</h2>
+  <div class="sources">
+    <ul>
+      <li><p><a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a></p></li>
+      <li><p><a href="https://pmc.ncbi.nlm.nih.gov/">PubMed Central</a></p></li>
+      <li><p><a href="https://plos.org/">PLOS</a></p></li>
+      <li><p><a href="https://www.frontiersin.org/">Frontiers</a></p></li>
+      <li><p><a href="https://sportrxiv.org/">SportRxiv</a></p></li>
+      <li><p><a href="https://osf.io/">OSF</a></p></li>
+      <li><p><a href="https://hal.science/">HAL</a></p></li>
+      <li><p><a href="https://nva.sikt.no/">NVA</a></p></li>
+      <li><p><a href="https://research.rug.nl/">University of Groningen</a></p></li>
+      <li><p><a href="https://digibug.ugr.es/">University of Granada</a></p></li>
+      <li><p><a href="https://jyx.jyu.fi/">University of Jyväskylä</a></p></li>
+    </ul>
+  </div>
+  <p>We thank the authors, the archives and the journals that make this research free to read. They do not review or endorse this library. Each paper has its own page with a link to the original, under <a href="{{ pathto('research/index') }}">Research</a>.</p>
+</section>
+</section>
+{% endblock %}
