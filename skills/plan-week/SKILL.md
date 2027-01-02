@@ -29,11 +29,11 @@ Before you generate the plan, complete this checklist.
 Look up card paths in `coach-knowledge/cards-index.md`. Read only the cards that apply.
 
 ### Core (always read)
-- [ ] `safety.red-flags` (`coach-knowledge/safety.md`)
+- [ ] `safety.red-flags` (`coach-knowledge/safety.md`), `injury-prevention.yellow-flags`
 - [ ] `thresholds.load-progression`, `thresholds.intensity-distribution`, `thresholds.readiness`, `thresholds.session-spacing`
 - [ ] `periodization.athlete-first`, `periodization.progressive-overload`, `periodization.mesocycles`, `periodization.session-sequencing`, `periodization.readiness-gates`
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.deload-triggers`
-- [ ] The athlete's primary sport card: `strength.basics`, `endurance.basics` or `hybrid.basics`
+- [ ] The athlete's sport card: `strength.basics` or `endurance.basics`. For a hybrid athlete, read both and `hybrid.basics`
 
 ### Conditional (read when applicable)
 - [ ] `thresholds.acwr`, `recovery-monitoring.acwr` — when workload ratio is available or elevated
@@ -46,7 +46,7 @@ Look up card paths in `coach-knowledge/cards-index.md`. Read only the cards that
 - [ ] `well-trained.who-it-is-for` — for endurance and hybrid athletes; read `well-trained.hard-days`, `well-trained.training-year` and `well-trained.race-weeks` only if all its conditions are true
 - [ ] For strength work (or hybrid gym sessions): `strength.effort`, the `strength-goals.*` card matching the athlete's goal (`muscle`, `strength`, `power` or `sprint`), and `strength-sets.reps-and-load`, `strength-sets.weekly-sets` (add `strength-sets.tempo` and `strength-sets.rest` when prescribing detailed gym blocks)
 - [ ] `thresholds.nutrition`, `periodization.periodized-nutrition` and relevant `nutrition.*` cards — when the athlete mentions fueling, weight or an event
-- [ ] `injury-prevention.yellow-flags`, `injury-prevention.load-management`, `injury-prevention.principle` — when the athlete reports pain, soreness or injury flags
+- [ ] `injury-prevention.load-management`, `injury-prevention.principle` — when the athlete or the last review reports pain, soreness or injury flags
 
 ## Data Gathering
 

@@ -1,26 +1,26 @@
 # Coach Claudio
 
-A training coach for AI agents such as Claude Code and Codex. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
+A training coach for AI agents such as Claude Code, Codex and Gemini CLI. Works for triathletes, runners, cyclists, bodybuilders, and any endurance or strength athlete. Provides weekly planning, session review, and training analysis — driven by your data.
 
 This repository is only the coach. It contains instructions, training knowledge and templates. Its only code builds and checks the library website. It reads Garmin data through the [garmin-connect skill](https://github.com/Escoto/python-garminconnect-skill), a separate project.
 
 ## Quick start
 
-You need [Claude Code](https://code.claude.com/docs) or [Codex](https://chatgpt.com/overview/). Just ask them how to setup this project, all requirements are listed for them here, so, they should be able to guide you trough the set-up.
+You need [Claude Code](https://code.claude.com/docs), [Codex](https://chatgpt.com/overview/) or [Gemini CLI](https://geminicli.com/docs/). Just ask them how to setup this project, all requirements are listed for them here, so, they should be able to guide you trough the set-up.
 
 ```bash
 git clone https://github.com/Escoto/Coach-Claudio.git
 cd Coach-Claudio
-claude
+claude   # or: codex, gemini
 ```
 
 ## How to use
 
-Open the repo in Claude Code or Codex (see [Quick start](#quick-start)). Then:
+Open the repo in Claude Code, Codex or Gemini CLI (see [Quick start](#quick-start)). Then:
 
 1. **Set up your profile.** Run `/onboard`. Coach Claudio helps you create your athlete profile.
 2. **Plan your week.** Run `/plan-week` to plan your next week of training.
-3. **Review your training.** Ask "Review today's workout" or "Review yesterday's workout". If you connected Garmin, Coach gets the data itself. If not, put a CSV/Excel file in `~/.coach-claudio/imports/` or describe the workout. You can ask Codex and Claude for help and setting this up too.
+3. **Review your training.** Ask "Review today's workout" or "Review yesterday's workout". If you connected Garmin, Coach gets the data itself. If not, put a CSV/Excel file in `~/.coach-claudio/imports/` or describe the workout. You can ask Claude, Codex or Gemini for help and setting this up too.
 
 ## Skills
 
@@ -41,7 +41,14 @@ claude plugin marketplace add Escoto/python-garminconnect-skill
 claude plugin install garmin-connect@python-garminconnect-skill
 ```
 
-For Codex, see the plugin README. Then ask Coach to check Garmin access. The plugin's setup skill gives you each step. You sign in to Garmin once, in your own terminal. To update the plugin, see its [README](https://github.com/Escoto/python-garminconnect-skill/blob/main/README.md).
+For Codex, see the plugin README. For Gemini CLI, install the two skills of the plugin:
+
+```text
+gemini skills install https://github.com/Escoto/python-garminconnect-skill.git --path skills/garmin-connect
+gemini skills install https://github.com/Escoto/python-garminconnect-skill.git --path skills/garmin-connect-setup
+```
+
+Then ask Coach to check Garmin access. The plugin's setup skill gives you each step. You sign in to Garmin once, in your own terminal. To update the plugin, see its [README](https://github.com/Escoto/python-garminconnect-skill/blob/main/README.md).
 
 ## Folders
 

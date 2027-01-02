@@ -17,12 +17,12 @@ Look up card paths in `coach-knowledge/cards-index.md`. Read only the cards that
 
 ### Core (always read)
 - [ ] `safety.red-flags` (`coach-knowledge/safety.md`), `injury-prevention.yellow-flags`
-- [ ] `thresholds.readiness`, `thresholds.load-progression`, `thresholds.acwr`, `thresholds.intensity-distribution`
+- [ ] `thresholds.readiness`, `thresholds.load-progression`, `thresholds.acwr`, `thresholds.intensity-distribution`, `thresholds.session-spacing`
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.hrv`, `recovery-monitoring.sleep`, `recovery-monitoring.deload-triggers`, `recovery-monitoring.acwr`
 - [ ] `periodization.mesocycles`, `periodization.deload`, `periodization.progressive-overload` — context for the "Next Week Primer"
 
 ### Conditional (read when applicable)
-- [ ] `thresholds.session-analysis`, `thresholds.session-spacing`, `thresholds.recovery-times` — when flagging specific sessions or tight turnarounds
+- [ ] `thresholds.session-analysis`, `thresholds.recovery-times` — when flagging specific sessions or tight turnarounds
 - [ ] `thresholds.nutrition` — when weight or fueling flags appear
 - [ ] `well-trained.who-it-is-for` — for endurance and hybrid athletes; if all its conditions are true, also `well-trained.hard-days` and `well-trained.training-year`
 - [ ] `periodization.return-after-break` — if the athlete is returning from a break of two weeks or more

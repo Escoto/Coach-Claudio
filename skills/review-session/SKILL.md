@@ -23,8 +23,8 @@ Look up card paths in `coach-knowledge/cards-index.md`. Read only the cards that
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.sleep`
 
 ### Conditional (read by session type)
-- [ ] **Endurance or interval session:** `intensity-zones.session-analysis`, `intensity-zones.cardiac-drift`, and `endurance.basics` (or `hybrid.basics`)
-- [ ] **Strength session:** `strength.session-analysis`, `strength.effort`, `strength.basics` (or `hybrid.basics`), the `strength-goals.*` card for the athlete's goal, and `strength-sets.reps-and-load`, `strength-sets.weekly-sets`
+- [ ] **Endurance or interval session:** `intensity-zones.session-analysis`, `intensity-zones.cardiac-drift`, and `endurance.basics` (for a hybrid athlete, also `hybrid.basics`)
+- [ ] **Strength session:** `strength.session-analysis`, `strength.effort`, `strength.basics` (for a hybrid athlete, also `hybrid.basics`), the `strength-goals.*` card for the athlete's goal, and `strength-sets.reps-and-load`, `strength-sets.weekly-sets`
 - [ ] **Fueling or hydration issue (e.g., > 90 min session or bonk):** `thresholds.nutrition`, `nutrition.event-nutrition`
 
 ## Pre-Requirements
