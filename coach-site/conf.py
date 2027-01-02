@@ -10,7 +10,7 @@ author = "Coach Claudio"
 extensions = ["myst_parser", "sphinx_sitemap", "sphinxext.opengraph"]
 
 # Cards are shown inside their topic pages, so Sphinx does not build them alone.
-exclude_patterns = ["_build", "*/cards", "research/template.md"]
+exclude_patterns = ["_build", "*/cards", "cards-index.md", "research/template.md"]
 
 # The home page shows the number of cards for each topic.
 # They are counted at each build: {{ strength_goals }} is "3 cards".

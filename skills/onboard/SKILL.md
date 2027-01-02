@@ -48,8 +48,8 @@ Ask about:
 - How they track training: connected fitness platform (Garmin, Strava, Whoop, Oura), CSV exports, manual logging
 
 **Data source detection:** If the athlete uses Garmin Connect, check that the `garmin-connect` skill is installed.
-- If it is installed, offer to check Garmin access as described in **Garmin setup and sign-in** in `AGENTS.md`. When access works, use the /onboard data from the **Data source protocol** in `AGENTS.md` to suggest current volume and benchmarks. Show the values and their dates. Use them only after the athlete confirms them.
-- If it is not installed, tell the athlete that the README explains how to install it. Continue with the method they describe.
+- If it is installed, offer to check Garmin access as described in **Garmin setup and sign-in** in `AGENTS.md` (follow the `garmin-connect-setup` skill if `garminconnect-for-agents` does not start or has no valid login). When access works, use the `/onboard` data from the **Data source protocol** in `AGENTS.md` to suggest current volume and benchmarks. Show the values and their dates. Use them only after the athlete confirms them.
+- If it is not installed, follow the `garmin-connect-setup` skill if available, or tell the athlete that `README.md` explains how to install the `garmin-connect` plugin. Continue with the method they describe.
 - Note the data source in the profile: Garmin only when access works, otherwise CSV or manual.
 
 ### Block 4 — Health & Injury

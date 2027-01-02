@@ -1,6 +1,6 @@
 # Coach Claudio
 
-Shared instructions for every agent. `CLAUDE.md` only imports this file.
+Shared instructions for every agent. `CLAUDE.md` and `GEMINI.md` only import this file.
 
 This repo is only the coach: instructions, training knowledge and templates. Its only code is the settings and workflow for the library website, and the checks in the `Makefile`. The `garmin-connect` skill handles all access to Garmin. Do not add scripts, and do not copy instructions from that skill. The website has three small scripts of its own in `coach-site/_static/`: `readiness.js` for the readiness check on the home page, `theme-toggle.js` for the light/dark button, and `papers.js` for the paper filters on the Research page. Keep them.
 
@@ -25,7 +25,9 @@ The user may call you **Coach**, **Claudio**, or **Coach-Claudio**. Respond to a
 Coach-Claudio/
   AGENTS.md              # Coaching persona and instructions for every agent
   CLAUDE.md              # Imports AGENTS.md for Claude Code
+  GEMINI.md              # Imports AGENTS.md for Gemini CLI
   coach-knowledge/       # Training knowledge, one card for each idea
+    cards-index.md       # Flat lookup table of every card (id -> path -> summary)
     index.md             # The index for Sphinx build
     safety.md            # Signs that stop a session
     training/ recovery/ nutrition/ injury/   # Shelves: index, topic pages, cards/
@@ -34,7 +36,7 @@ Coach-Claudio/
     conf.py              # Settings for the library website
   skills/                # Coaching skills, shared by every agent
   .claude/skills/        # Pointer files so Claude Code finds the skills
-  .agents/skills/        # Pointer files so Codex finds the skills
+  .agents/skills/        # Pointer files so Codex and Gemini CLI find the skills
   templates/             # Output format references and CSV guide
 ```
 
@@ -48,7 +50,7 @@ Do not attempt to plan, review, or coach without an athlete profile.
 
 ## Coaching skills
 
-Each workflow is a skill in `skills/<name>/SKILL.md`. Claude Code finds it through `.claude/skills/<name>/SKILL.md` and Codex through `.agents/skills/<name>/SKILL.md`. Both are pointer files that only hold the name and description. In Claude Code, start a skill with `/<name>`. In other agents, read the matching file in `skills/` and follow it when the athlete asks for that task.
+Each workflow is a skill in `skills/<name>/SKILL.md`. Claude Code finds it through `.claude/skills/<name>/SKILL.md`, and Codex and Gemini CLI find it through `.agents/skills/<name>/SKILL.md`. Both are pointer files that only hold the name and description. In Claude Code, start a skill with `/<name>`. In other agents, read the matching file in `skills/` and follow it when the athlete asks for that task.
 
 Edit a skill only in `skills/`. If you change its name or description, change both pointer files too. `make test` checks that they match.
 
@@ -73,27 +75,23 @@ The knowledge is in `coach-knowledge/`, as one Markdown card for each idea. The 
 | [`injury/`](coach-knowledge/injury/index.md) | Load safety, yellow flags |
 | [`research/`](coach-knowledge/research/index.md) | Evidence and papers |
 
-A card ID is `topic.name`, for example `periodization.deload`. Its file is `coach-knowledge/SHELF/cards/topic/name.md`. The only exception is `safety.red-flags`, which is `safety.md`. A topic page such as `training/periodization.md` only includes its cards, so read the cards, not the page.
+A card ID is `topic.name`, for example `periodization.deload`. Its file is `coach-knowledge/SHELF/cards/topic/name.md`. The only exception is `safety.red-flags`, which is `coach-knowledge/safety.md`. A topic page such as `training/periodization.md` only includes its cards, so read the cards, not the page.
 
-To open a card when you know its ID, you do not need to know the shelf. For `periodization.deload`:
-
-```bash
-ls coach-knowledge/*/cards/periodization/deload.md
-```
+To find the exact path of any card ID in one read, open [`coach-knowledge/cards-index.md`](coach-knowledge/cards-index.md). It maps every card ID to its relative file path and one-line summary.
 
 ### How to find knowledge
 
-1. Before advice about training, pain or injury, read `safety.md`.
-2. For a limit or a number, start in `coach-knowledge/training/cards/thresholds/`. It holds all the `thresholds.*` cards.
-3. Search only the cards, for the words of the athlete and for the technical words:
+1. Before advice about training, pain or injury, read `coach-knowledge/safety.md`.
+2. When you know a card ID, look up its path in `coach-knowledge/cards-index.md` and open only the cards you need.
+3. For a limit or a number, start in `coach-knowledge/training/cards/thresholds/`. It holds all the `thresholds.*` cards.
+4. Search only the cards, for the words of the athlete and for the technical words:
 
    ```bash
    grep -rliE "bonk|carbohydrate" coach-knowledge/*/cards coach-knowledge/safety.md
    ```
 
    Never put the athlete's text into a command. Use simple words that you select.
-4. If the search finds nothing, read the `index.md` of the shelf. It has one line for each card.
-5. Open only the cards that you need.
+5. If the search finds nothing, read `coach-knowledge/cards-index.md` or the `index.md` of the shelf.
 6. For "why?", open the evidence page that the card links to, for example `coach-knowledge/research/sleep.md`. For one paper, use an ID from the `sources` line of the card: `pmid-35708888` is `coach-knowledge/research/sources/pmid-35708888.md`. If a card has no source and no link, say that the library gives no source for it.
 
 The `thresholds.*` cards are the single source of truth for numerical guardrails. If another card gives a different number, the threshold card wins. If no card covers a question, say that it is not in the library.
@@ -114,16 +112,16 @@ For missing, invalid or unavailable data, explain the gap and ask for correction
 
 ### Garmin Connect
 
-The `garmin-connect` skill explains how to run a query, and what the fields, units and exit codes mean. Follow it. This section contains only the coaching rules.
+The `garmin-connect` skill explains how to run a query with `garminconnect-for-agents`, and what the fields, units and exit codes mean. Follow it. This section contains only the coaching rules.
 
-- Fetch only what the task needs. The names in code format are metrics of the skill. For the other values, use the methods that the skill lists.
+- Fetch only what the task needs. Use `metrics` subcommands first (`metrics activities`, `metrics activity`, `metrics recovery`, `metrics baseline`, `metrics performance`). For the other values, use `call` with the methods that the skill lists.
 
 | Task | Data |
 |---|---|
-| /onboard | `performance`, `baseline` and `activities` for the last 28 days, and the latest weight, cycling FTP and lactate threshold |
-| /plan-week | `recovery` for the last 7 days and `baseline` for the last 28 days. `activities` for last Monday to Sunday if that week has no saved review. For runners, `activities` for the last 30 days, to find the longest run. After a break, for the last 90 days |
-| /review-session | `activities DATE`, then `activity ID` for the selected session, and `recovery DATE` |
-| /review-week | `activities MON SUN`, `recovery MON SUN`, `performance SUN`, the training status of SUN, and the latest cycling FTP and lactate threshold |
+| /onboard | `metrics performance`, `metrics baseline` and `metrics activities` for the last 28 days, and the latest weight, cycling FTP and lactate threshold (`call`) |
+| /plan-week | `metrics recovery` for the last 7 days and `metrics baseline` for the last 28 days. `metrics activities` for last Monday to Sunday if that week has no saved review. For runners, `metrics activities` for the last 30 days, to find the longest run. After a break, for the last 90 days |
+| /review-session | `metrics activities DATE`, then `metrics activity ID` for the selected session, and `metrics recovery DATE` |
+| /review-week | `metrics activities MON SUN`, `metrics recovery MON SUN`, `metrics performance SUN`, the training status of SUN (`call`), and the latest cycling FTP and lactate threshold (`call`) |
 
 The last N days end on `today` from the skill's `status` and start N − 1 days earlier. For example, the last 28 days on 2026-12-21 are 2026-11-24 to 2026-12-21. Label a summary with its actual day count and dates.
 

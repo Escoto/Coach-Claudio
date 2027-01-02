@@ -15,12 +15,17 @@ The athlete asks to review a specific session. Default to the most recent activi
 
 ## Knowledge Files
 
-Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to search for more.
-- [ ] `safety.red-flags`, `injury-prevention.yellow-flags`
+Look up card paths in `coach-knowledge/cards-index.md`. Read only the cards that apply to the reviewed session.
+
+### Core (always read)
+- [ ] `safety.red-flags` (`coach-knowledge/safety.md`), `injury-prevention.yellow-flags`
 - [ ] `thresholds.session-analysis`, `thresholds.recovery-times`, `thresholds.readiness`
-- [ ] The analysis cards for the session: `strength.session-analysis`, or `intensity-zones.session-analysis` and `intensity-zones.cardiac-drift`
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.sleep`
-- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For strength work, also the `strength-goals.*` card of the goal and the `strength-sets.*` cards. For a hybrid athlete, read all three topics
+
+### Conditional (read by session type)
+- [ ] **Endurance or interval session:** `intensity-zones.session-analysis`, `intensity-zones.cardiac-drift`, and `endurance.basics` (or `hybrid.basics`)
+- [ ] **Strength session:** `strength.session-analysis`, `strength.effort`, `strength.basics` (or `hybrid.basics`), the `strength-goals.*` card for the athlete's goal, and `strength-sets.reps-and-load`, `strength-sets.weekly-sets`
+- [ ] **Fueling or hydration issue (e.g., > 90 min session or bonk):** `thresholds.nutrition`, `nutrition.event-nutrition`
 
 ## Pre-Requirements
 
