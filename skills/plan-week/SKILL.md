@@ -26,15 +26,27 @@ Before you generate the plan, complete this checklist.
 
 ## Knowledge Files
 
-Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to search for more.
-- [ ] `safety.red-flags`
-- [ ] All `thresholds.*` cards — numerical guardrails
-- [ ] All `periodization.*` cards — structure, progression, sequencing
-- [ ] `intensity-zones.polarized-model`, for endurance and hybrid athletes
+Look up card paths in `coach-knowledge/cards-index.md`. Read only the cards that apply.
+
+### Core (always read)
+- [ ] `safety.red-flags` (`coach-knowledge/safety.md`), `injury-prevention.yellow-flags`
+- [ ] `thresholds.load-progression`, `thresholds.intensity-distribution`, `thresholds.readiness`, `thresholds.session-spacing`
+- [ ] `periodization.athlete-first`, `periodization.progressive-overload`, `periodization.mesocycles`, `periodization.session-sequencing`, `periodization.readiness-gates`
 - [ ] `recovery-monitoring.readiness`, `recovery-monitoring.deload-triggers`
-- [ ] `well-trained.who-it-is-for`, for every endurance or hybrid athlete. If all its conditions are true, read the other `well-trained.*` cards too. This includes amateurs in the peak weeks before a big race
-- [ ] The cards for the athlete's sport: `strength.*`, `endurance.*` or `hybrid.*`. For strength work, also the `strength-goals.*` card of the goal and the `strength-sets.*` cards. For a hybrid athlete, read all three topics
-- [ ] The nutrition or injury shelf, if the athlete mentions food, an event or pain
+- [ ] The athlete's sport card: `strength.basics` or `endurance.basics`. For a hybrid athlete, read both and `hybrid.basics`
+
+### Conditional (read when applicable)
+- [ ] `thresholds.acwr`, `recovery-monitoring.acwr` — when workload ratio is available or elevated
+- [ ] `thresholds.recovery-times` — when spacing dense or double sessions
+- [ ] `periodization.intensity-distribution`, `intensity-zones.polarized-model` — for endurance and hybrid athletes
+- [ ] `periodization.deload` — when planning a deload, taper or reactive recovery week
+- [ ] `periodization.load-paradox` — when recent volume is very low or inconsistent
+- [ ] `periodization.post-spike` — after a race or a load spike
+- [ ] `periodization.return-after-break` — when returning from a break of two weeks or more
+- [ ] `well-trained.who-it-is-for` — for endurance and hybrid athletes; read `well-trained.hard-days`, `well-trained.training-year` and `well-trained.race-weeks` only if all its conditions are true
+- [ ] For strength work (or hybrid gym sessions): `strength.effort`, the `strength-goals.*` card matching the athlete's goal (`muscle`, `strength`, `power` or `sprint`), and `strength-sets.reps-and-load`, `strength-sets.weekly-sets` (add `strength-sets.tempo` and `strength-sets.rest` when prescribing detailed gym blocks)
+- [ ] `thresholds.nutrition`, `periodization.periodized-nutrition` and relevant `nutrition.*` cards — when the athlete mentions fueling, weight or an event
+- [ ] `injury-prevention.load-management`, `injury-prevention.principle` — when the athlete or the last review reports pain, soreness or injury flags
 
 ## Data Gathering
 

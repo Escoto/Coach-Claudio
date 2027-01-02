@@ -39,15 +39,17 @@ skills-test:
 	done; \
 	if [ $$fail -eq 0 ]; then echo "OK: skill pointers match"; else exit 1; fi
 
-# Check that each card has a header, an index line, a place on its topic page and known sources.
+# Check that each card has a header, an index line, a place on its topic page, a row in cards-index.md and known sources.
 library-test:
-	@fail=0; k=coach-knowledge; \
+	@fail=0; k=coach-knowledge; count=0; \
 	field() { sed -n "s/^$$1: *//p" "$$2" | head -n 1 | tr -d '\r'; }; \
 	bad() { echo "FAIL $$1"; fail=1; }; \
 	for card in $$k/*/cards/*/*.md $$k/safety.md; do \
+		count=$$((count + 1)); \
 		id=$$(field id $$card); summary=$$(field summary $$card); \
 		[ -n "$$summary" ] && [ -n "$$(field also $$card)" ] || bad "$$card: summary or also is missing"; \
 		grep -qF "($$id)=" $$card || bad "$$card: label ($$id)= is missing"; \
+		grep -qF -- "| \`$$id\` | \`$$card\` | $$summary |" $$k/cards-index.md || bad "$$card: no matching row in $$k/cards-index.md"; \
 		for src in $$(field sources $$card | tr ',' ' '); do \
 			[ -f $$k/research/sources/$$src.md ] || bad "$$card: unknown source $$src"; \
 		done; \
@@ -57,4 +59,6 @@ library-test:
 		grep -qF -- "- [$$id](#$$id): $$summary" $$shelf/index.md || bad "$$card: no matching line in $$shelf/index.md"; \
 		grep -qF "cards/$$topic/$$name.md" $$shelf/$$topic.md || bad "$$card: not included in $$shelf/$$topic.md"; \
 	done; \
+	rows=$$(grep -c '^| `' $$k/cards-index.md); \
+	[ "$$rows" -eq "$$count" ] || bad "$$k/cards-index.md: has $$rows rows, expected $$count"; \
 	if [ $$fail -eq 0 ]; then echo "OK: library cards match"; else exit 1; fi

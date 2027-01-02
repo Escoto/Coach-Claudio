@@ -1,6 +1,6 @@
 ---
 name: review-week
-description: Analyze last weeks effort.
+description: Analyze last week's effort.
 ---
 
 Follow `AGENTS.md` for read-only collection, date matching and approval before any save.
@@ -13,13 +13,19 @@ Your output serves as the factual baseline for the `/plan-week` skill to generat
 
 ## Knowledge Files
 
-Read these cards. `AGENTS.md` explains how a card ID maps to its file and how to search for more.
-- [ ] `safety.red-flags`
-- [ ] All `thresholds.*` cards — guardrails for flagging metrics
-- [ ] All `recovery-monitoring.*` cards — HRV, readiness, sleep
+Look up card paths in `coach-knowledge/cards-index.md`. Read only the cards that apply.
+
+### Core (always read)
+- [ ] `safety.red-flags` (`coach-knowledge/safety.md`), `injury-prevention.yellow-flags`
+- [ ] `thresholds.readiness`, `thresholds.load-progression`, `thresholds.acwr`, `thresholds.intensity-distribution`, `thresholds.session-spacing`
+- [ ] `recovery-monitoring.readiness`, `recovery-monitoring.hrv`, `recovery-monitoring.sleep`, `recovery-monitoring.deload-triggers`, `recovery-monitoring.acwr`
 - [ ] `periodization.mesocycles`, `periodization.deload`, `periodization.progressive-overload` — context for the "Next Week Primer"
-- [ ] `well-trained.who-it-is-for`, for endurance and hybrid athletes. If all its conditions are true, also `well-trained.hard-days` and `well-trained.training-year`
-- [ ] `periodization.return-after-break`, if the athlete comes back from a break
+
+### Conditional (read when applicable)
+- [ ] `thresholds.session-analysis`, `thresholds.recovery-times` — when flagging specific sessions or tight turnarounds
+- [ ] `thresholds.nutrition` — when weight or fueling flags appear
+- [ ] `well-trained.who-it-is-for` — for endurance and hybrid athletes; if all its conditions are true, also `well-trained.hard-days` and `well-trained.training-year`
+- [ ] `periodization.return-after-break` — if the athlete is returning from a break of two weeks or more
 
 ## Pre-Requirements
 
