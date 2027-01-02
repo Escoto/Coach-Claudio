@@ -41,11 +41,10 @@ claude plugin marketplace add Escoto/python-garminconnect-skill
 claude plugin install garmin-connect@python-garminconnect-skill
 ```
 
-For Codex, see the plugin README. For Gemini CLI, install the two skills of the plugin:
+For Codex, see the plugin README. For Gemini CLI, install the plugin as an extension:
 
 ```text
-gemini skills install https://github.com/Escoto/python-garminconnect-skill.git --path skills/garmin-connect
-gemini skills install https://github.com/Escoto/python-garminconnect-skill.git --path skills/garmin-connect-setup
+gemini extensions install https://github.com/Escoto/python-garminconnect-skill
 ```
 
 Then ask Coach to check Garmin access. The plugin's setup skill gives you each step. You sign in to Garmin once, in your own terminal. To update the plugin, see its [README](https://github.com/Escoto/python-garminconnect-skill/blob/main/README.md).
